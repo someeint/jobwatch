@@ -803,35 +803,31 @@
  ],
  "health": {
   "Adobe": {
-   "fails": 5,
+   "fails": 6,
    "last_error": "rate-limited/blocked (HTTP 429) by adobe.wd5.myworkdayjobs.com"
   },
   "Boeing": {
-   "fails": 24,
+   "fails": 25,
    "last_error": "rate-limited/blocked (HTTP 429) by boeing.wd1.myworkdayjobs.com"
   },
   "CrowdStrike": {
-   "fails": 40,
+   "fails": 41,
    "last_error": "rate-limited/blocked (HTTP 429) by crowdstrike.wd5.myworkdayjobs.com"
   },
   "LinkedIn": {
-   "fails": 18,
-   "last_error": "rate-limited/blocked (HTTP 429) by www.linkedin.com - only 20 jobs collected before the block"
-  },
-  "Nordstrom": {
-   "fails": 1,
-   "last_error": "rate-limited/blocked (HTTP 429) by nordstrom.wd501.myworkdayjobs.com"
+   "fails": 19,
+   "last_error": "rate-limited/blocked (HTTP 429) by www.linkedin.com"
   },
   "Salesforce": {
-   "fails": 32,
+   "fails": 33,
    "last_error": "rate-limited/blocked (HTTP 429) by salesforce.wd12.myworkdayjobs.com"
   },
   "T-Mobile": {
-   "fails": 32,
+   "fails": 33,
    "last_error": "rate-limited/blocked (HTTP 429) by tmobile.wd1.myworkdayjobs.com"
   },
   "Zillow": {
-   "fails": 16,
+   "fails": 17,
    "last_error": "rate-limited/blocked (HTTP 429) by zillow.wd5.myworkdayjobs.com"
   }
  },
@@ -1821,8 +1817,6 @@
   "Amazon:10558493": "2026-10-14T19:06:33.226202+00:00",
   "Amazon:10558495": "2026-10-14T19:06:33.226202+00:00",
   "Amazon:10563371": "2026-10-01T15:43:50.514781+00:00",
-  "Amazon:10564225": "2026-09-29T19:08:38.150940+00:00",
-  "Amazon:10564242": "2026-09-29T19:08:38.150940+00:00",
   "Amazon:10564394": "2026-10-12T19:09:44.943756+00:00",
   "Amazon:10565428": "2026-09-30T13:10:35.793108+00:00",
   "Amazon:10565429": "2026-09-30T13:10:35.793108+00:00",
@@ -2469,7 +2463,6 @@
   "Company boards (Greenhouse):chime-8958817002": "2026-11-23T18:29:04.827582+00:00",
   "Company boards (Greenhouse):chime-8958818002": "2026-11-23T18:29:04.827582+00:00",
   "Company boards (Greenhouse):cloudflare-8233538": "2026-10-16T17:28:06.731197+00:00",
-  "Company boards (Greenhouse):cloudflare-8234270": "2026-09-29T18:29:42.364371+00:00",
   "Company boards (Greenhouse):cloudflare-8239352": "2026-10-02T16:42:22.792146+00:00",
   "Company boards (Greenhouse):cloudflare-8244876": "2026-10-01T23:09:21.400666+00:00",
   "Company boards (Greenhouse):cloudflare-8248873": "2026-10-02T20:09:46.624972+00:00",
@@ -2669,7 +2662,6 @@
   "Company boards (Greenhouse):mongodb-8399041": "2026-11-18T22:08:53.001318+00:00",
   "Company boards (Greenhouse):mongodb-8411524": "2026-11-25T12:09:55.163670+00:00",
   "Company boards (Greenhouse):okta-8213755": "2026-10-02T00:09:16.487928+00:00",
-  "Company boards (Greenhouse):okta-8239973": "2026-09-29T18:29:42.364371+00:00",
   "Company boards (Greenhouse):okta-8245295": "2026-10-02T16:42:22.792146+00:00",
   "Company boards (Greenhouse):okta-8245298": "2026-10-02T16:42:22.792146+00:00",
   "Company boards (Greenhouse):okta-8246071": "2026-10-06T20:09:13.575994+00:00",
