@@ -803,39 +803,35 @@
  ],
  "health": {
   "Adobe": {
-   "fails": 8,
+   "fails": 9,
    "last_error": "rate-limited/blocked (HTTP 429) by adobe.wd5.myworkdayjobs.com"
   },
   "Boeing": {
-   "fails": 27,
+   "fails": 28,
    "last_error": "rate-limited/blocked (HTTP 429) by boeing.wd1.myworkdayjobs.com"
   },
   "CrowdStrike": {
-   "fails": 43,
+   "fails": 44,
    "last_error": "rate-limited/blocked (HTTP 429) by crowdstrike.wd5.myworkdayjobs.com"
   },
   "Indeed": {
-   "fails": 2,
-   "last_error": "relay data is 8.9h old (>6h) - Olia's computer/Claude app needs to be online for this to refresh"
+   "fails": 3,
+   "last_error": "relay data is 13.8h old (>6h) - Olia's computer/Claude app needs to be online for this to refresh"
   },
   "LinkedIn": {
-   "fails": 21,
+   "fails": 22,
    "last_error": "rate-limited/blocked (HTTP 429) by www.linkedin.com - only 20 jobs collected before the block"
   },
-  "Nordstrom": {
-   "fails": 2,
-   "last_error": "rate-limited/blocked (HTTP 429) by nordstrom.wd501.myworkdayjobs.com"
-  },
   "Salesforce": {
-   "fails": 35,
+   "fails": 36,
    "last_error": "rate-limited/blocked (HTTP 429) by salesforce.wd12.myworkdayjobs.com"
   },
   "T-Mobile": {
-   "fails": 35,
+   "fails": 36,
    "last_error": "rate-limited/blocked (HTTP 429) by tmobile.wd1.myworkdayjobs.com"
   },
   "Zillow": {
-   "fails": 19,
+   "fails": 20,
    "last_error": "rate-limited/blocked (HTTP 429) by zillow.wd5.myworkdayjobs.com"
   }
  },
@@ -2737,7 +2733,6 @@
   "Company boards (Greenhouse):roblox-8359634": "2026-11-10T12:57:13.375824+00:00",
   "Company boards (Greenhouse):roblox-8383958": "2026-11-17T20:09:09.655155+00:00",
   "Company boards (Greenhouse):rubrik-8222564": "2026-10-13T05:08:50.999681+00:00",
-  "Company boards (Greenhouse):rubrik-8229860": "2026-09-30T07:32:07.248675+00:00",
   "Company boards (Greenhouse):rubrik-8255803": "2026-10-05T14:28:22.130549+00:00",
   "Company boards (Greenhouse):rubrik-8273254": "2026-10-13T18:09:14.696612+00:00",
   "Company boards (Greenhouse):rubrik-8303682": "2026-10-20T16:08:35.355339+00:00",
@@ -2955,7 +2950,6 @@
   "LinkedIn:4382739169": "2026-10-05T06:08:17.320649+00:00",
   "LinkedIn:4390290633": "2026-10-08T18:52:59.131833+00:00",
   "LinkedIn:4390290634": "2026-10-11T18:18:40.637034+00:00",
-  "LinkedIn:4398702301": "2026-09-30T07:32:07.248675+00:00",
   "LinkedIn:4399343356": "2026-10-04T18:44:59.701329+00:00",
   "LinkedIn:4400485004": "2026-10-06T15:09:34.366357+00:00",
   "LinkedIn:4409990063": "2026-11-16T00:58:51.807816+00:00",
@@ -3189,7 +3183,6 @@
   "LinkedIn:4470810212": "2026-10-19T18:09:19.613474+00:00",
   "LinkedIn:4471207845": "2026-09-30T11:09:01.742472+00:00",
   "LinkedIn:4471692448": "2026-10-18T13:47:37.593234+00:00",
-  "LinkedIn:4471994404": "2026-09-30T04:08:43.339051+00:00",
   "LinkedIn:4472099516": "2026-10-14T17:28:21.610702+00:00",
   "LinkedIn:4472160736": "2026-09-30T11:09:01.742472+00:00",
   "LinkedIn:4472179134": "2026-09-30T13:10:35.793108+00:00",
@@ -3239,7 +3232,6 @@
   "LinkedIn:4473459317": "2026-10-04T10:46:44.672100+00:00",
   "LinkedIn:4473489668": "2026-10-05T00:32:59.099187+00:00",
   "LinkedIn:4473591831": "2026-10-21T15:43:38.436536+00:00",
-  "LinkedIn:4473598377": "2026-09-30T04:08:43.339051+00:00",
   "LinkedIn:4473603105": "2026-10-05T00:32:59.099187+00:00",
   "LinkedIn:4473615443": "2026-10-05T14:28:22.130549+00:00",
   "LinkedIn:4473621878": "2026-10-05T14:28:22.130549+00:00",
@@ -3253,8 +3245,6 @@
   "LinkedIn:4473676769": "2026-10-05T21:34:20.019911+00:00",
   "LinkedIn:4473685386": "2026-10-05T21:34:20.019911+00:00",
   "LinkedIn:4473692178": "2026-10-05T21:34:20.019911+00:00",
-  "LinkedIn:4473702330": "2026-09-30T04:08:43.339051+00:00",
-  "LinkedIn:4473705245": "2026-09-30T04:08:43.339051+00:00",
   "LinkedIn:4473790328": "2026-09-30T15:09:05.432295+00:00",
   "LinkedIn:4473793900": "2026-09-30T16:09:21.123030+00:00",
   "LinkedIn:4473797791": "2026-09-30T16:09:21.123030+00:00",
