@@ -803,39 +803,35 @@
  ],
  "health": {
   "Adobe": {
-   "fails": 9,
+   "fails": 10,
    "last_error": "rate-limited/blocked (HTTP 429) by adobe.wd5.myworkdayjobs.com"
   },
   "Boeing": {
-   "fails": 42,
+   "fails": 43,
    "last_error": "rate-limited/blocked (HTTP 429) by boeing.wd1.myworkdayjobs.com"
   },
   "CrowdStrike": {
-   "fails": 58,
+   "fails": 59,
    "last_error": "rate-limited/blocked (HTTP 429) by crowdstrike.wd5.myworkdayjobs.com"
   },
   "LinkedIn": {
-   "fails": 36,
-   "last_error": "rate-limited/blocked (HTTP 429) by www.linkedin.com"
+   "fails": 37,
+   "last_error": "rate-limited/blocked (HTTP 429) by www.linkedin.com - only 10 jobs collected before the block"
   },
-  "Microsoft": {
+  "Nordstrom": {
    "fails": 1,
-   "last_error": "rate-limited/blocked (HTTP 429) by apply.careers.microsoft.com"
+   "last_error": "rate-limited/blocked (HTTP 429) by nordstrom.wd501.myworkdayjobs.com"
   },
   "Salesforce": {
-   "fails": 50,
+   "fails": 51,
    "last_error": "rate-limited/blocked (HTTP 429) by salesforce.wd12.myworkdayjobs.com"
   },
-  "Starbucks": {
-   "fails": 1,
-   "last_error": "rate-limited/blocked (HTTP 429) by apply.starbucks.com"
-  },
   "T-Mobile": {
-   "fails": 4,
+   "fails": 5,
    "last_error": "rate-limited/blocked (HTTP 429) by tmobile.wd1.myworkdayjobs.com"
   },
   "Zillow": {
-   "fails": 34,
+   "fails": 35,
    "last_error": "rate-limited/blocked (HTTP 429) by zillow.wd5.myworkdayjobs.com"
   }
  },
@@ -2207,6 +2203,7 @@
   "Company boards (Ashby):openai-2bdd1b8b-2883-40fb-b006-583959ad4c5f": "2026-10-13T22:09:24.538281+00:00",
   "Company boards (Ashby):openai-2c531790-726c-4d39-b3bd-900c59a09a4d": "2026-11-05T18:09:51.160698+00:00",
   "Company boards (Ashby):openai-30094f74-2213-4251-a924-806cab36a8be": "2026-11-17T18:09:18.390279+00:00",
+  "Company boards (Ashby):openai-30f81604-869b-44f3-bc3a-93b38d5dcf55": "2026-11-30T20:09:35.840928+00:00",
   "Company boards (Ashby):openai-320f6132-7a72-425e-8045-4fd59f99f31c": "2026-11-11T16:10:49.149197+00:00",
   "Company boards (Ashby):openai-3228eed1-9cb3-4330-82c3-19fb3dbb4408": "2026-10-19T17:09:10.922234+00:00",
   "Company boards (Ashby):openai-38e66047-7d81-4347-8e64-2c16bc9a803a": "2026-11-13T17:16:51.257726+00:00",
@@ -4359,6 +4356,7 @@
   "Microsoft:1970393556978441": "2026-10-05T23:08:42.174848+00:00",
   "Microsoft:1970393556981108": "2026-10-09T05:09:13.163967+00:00",
   "Microsoft:1970393556982012": "2026-10-28T17:18:13.210720+00:00",
+  "Microsoft:1970393556984084": "2026-11-30T20:09:35.840928+00:00",
   "Microsoft:1970393556984945": "2026-10-10T02:08:38.187573+00:00",
   "Microsoft:1970393556988739": "2026-10-09T00:27:27.543496+00:00",
   "Microsoft:1970393556999267": "2026-10-27T20:47:12.496631+00:00",
@@ -4447,6 +4445,7 @@
   "Microsoft:1970393557074733": "2026-11-18T17:09:24.076679+00:00",
   "Microsoft:1970393557075444": "2026-11-21T00:19:27.173020+00:00",
   "Microsoft:1970393557075509": "2026-11-25T06:09:49.503637+00:00",
+  "Microsoft:1970393557075511": "2026-11-30T20:09:35.840928+00:00",
   "Microsoft:1970393557076077": "2026-11-30T18:08:48.240256+00:00",
   "Microsoft:1970393557076251": "2026-11-25T22:09:31.006587+00:00",
   "Microsoft:1970393557076499": "2026-11-21T07:24:26.397974+00:00",
