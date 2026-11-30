@@ -803,35 +803,43 @@
  ],
  "health": {
   "Adobe": {
-   "fails": 2,
+   "fails": 3,
    "last_error": "rate-limited/blocked (HTTP 429) by adobe.wd5.myworkdayjobs.com"
   },
+  "Alaska Air Group": {
+   "fails": 1,
+   "last_error": "HTTP 504 from https://prod-search-api.jobsyn.org/api/v1/solr/search"
+  },
   "Boeing": {
-   "fails": 35,
+   "fails": 36,
    "last_error": "rate-limited/blocked (HTTP 429) by boeing.wd1.myworkdayjobs.com"
   },
   "CrowdStrike": {
-   "fails": 51,
+   "fails": 52,
    "last_error": "rate-limited/blocked (HTTP 429) by crowdstrike.wd5.myworkdayjobs.com"
   },
   "LinkedIn": {
-   "fails": 29,
+   "fails": 30,
    "last_error": "rate-limited/blocked (HTTP 429) by www.linkedin.com - only 10 jobs collected before the block"
   },
   "Microsoft": {
-   "fails": 1,
+   "fails": 2,
    "last_error": "rate-limited/blocked (HTTP 429) by apply.careers.microsoft.com"
   },
+  "Nordstrom": {
+   "fails": 1,
+   "last_error": "rate-limited/blocked (HTTP 429) by nordstrom.wd501.myworkdayjobs.com"
+  },
   "Salesforce": {
-   "fails": 43,
+   "fails": 44,
    "last_error": "rate-limited/blocked (HTTP 429) by salesforce.wd12.myworkdayjobs.com"
   },
   "T-Mobile": {
-   "fails": 43,
+   "fails": 44,
    "last_error": "rate-limited/blocked (HTTP 429) by tmobile.wd1.myworkdayjobs.com"
   },
   "Zillow": {
-   "fails": 27,
+   "fails": 28,
    "last_error": "rate-limited/blocked (HTTP 429) by zillow.wd5.myworkdayjobs.com"
   }
  },
@@ -2491,7 +2499,6 @@
   "Company boards (Greenhouse):databricks-8475477002": "2026-10-06T16:11:58.127634+00:00",
   "Company boards (Greenhouse):databricks-8684079002": "2026-10-22T16:09:10.565930+00:00",
   "Company boards (Greenhouse):databricks-8762400002": "2026-11-13T23:09:27.753888+00:00",
-  "Company boards (Greenhouse):databricks-8788190002": "2026-10-01T02:04:40.113291+00:00",
   "Company boards (Greenhouse):databricks-8816435002": "2026-10-01T15:43:50.514781+00:00",
   "Company boards (Greenhouse):databricks-8821953002": "2026-10-02T20:59:08.692661+00:00",
   "Company boards (Greenhouse):databricks-8824179002": "2026-10-07T09:22:56.318458+00:00",
@@ -3089,7 +3096,6 @@
   "LinkedIn:4464887647": "2026-10-04T18:44:59.701329+00:00",
   "LinkedIn:4464888830": "2026-10-05T00:32:59.099187+00:00",
   "LinkedIn:4464890662": "2026-10-04T15:31:01.497479+00:00",
-  "LinkedIn:4464928254": "2026-10-01T02:04:40.113291+00:00",
   "LinkedIn:4464938139": "2026-10-25T13:45:27.018289+00:00",
   "LinkedIn:4464948346": "2026-10-01T19:08:49.260098+00:00",
   "LinkedIn:4465250268": "2026-10-06T15:09:34.366357+00:00",
@@ -3148,7 +3154,6 @@
   "LinkedIn:4471692448": "2026-10-18T13:47:37.593234+00:00",
   "LinkedIn:4472099516": "2026-10-14T17:28:21.610702+00:00",
   "LinkedIn:4472272145": "2026-10-19T01:38:31.003743+00:00",
-  "LinkedIn:4472385169": "2026-10-01T02:04:40.113291+00:00",
   "LinkedIn:4472387318": "2026-10-01T08:49:15.274454+00:00",
   "LinkedIn:4472552569": "2026-10-01T15:43:50.514781+00:00",
   "LinkedIn:4472581368": "2026-10-01T15:43:50.514781+00:00",
@@ -3206,7 +3211,6 @@
   "LinkedIn:4473878218": "2026-10-03T18:20:38.809405+00:00",
   "LinkedIn:4473884041": "2026-10-05T06:08:17.320649+00:00",
   "LinkedIn:4473943279": "2026-10-23T04:52:55.724244+00:00",
-  "LinkedIn:4473976880": "2026-10-01T02:04:40.113291+00:00",
   "LinkedIn:4474016647": "2026-10-06T05:10:10.201438+00:00",
   "LinkedIn:4474023263": "2026-10-12T08:36:15.323940+00:00",
   "LinkedIn:4474040131": "2026-10-06T08:11:29.827578+00:00",
@@ -4575,7 +4579,6 @@
   "Salesforce:JR362074": "2026-10-05T06:08:17.320649+00:00",
   "Salesforce:JR362145": "2026-10-20T02:48:08.507343+00:00",
   "Salesforce:JR362260": "2026-10-06T20:09:13.575994+00:00",
-  "Salesforce:JR362322": "2026-10-01T02:04:40.113291+00:00",
   "Salesforce:JR362360": "2026-10-01T20:34:35.890371+00:00",
   "Salesforce:JR362549": "2026-10-09T05:09:13.163967+00:00",
   "Salesforce:JR362615": "2026-10-05T17:09:04.989402+00:00",
