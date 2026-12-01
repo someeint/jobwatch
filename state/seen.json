@@ -1,10 +1,6 @@
 {
  "alerts": [
   {
-   "s": 96,
-   "t": "2026-09-25T02:46:28.979937+00:00"
-  },
-  {
    "s": 78,
    "t": "2026-09-25T16:09:23.143404+00:00"
   },
@@ -799,59 +795,39 @@
   {
    "s": 75,
    "t": "2026-12-01T00:08:38.535134+00:00"
+  },
+  {
+   "s": 77,
+   "t": "2026-12-01T16:21:24.757348+00:00"
   }
  ],
  "health": {
   "Adobe": {
-   "fails": 16,
+   "fails": 17,
    "last_error": "rate-limited/blocked (HTTP 429) by adobe.wd5.myworkdayjobs.com"
   },
   "Boeing": {
-   "fails": 5,
+   "fails": 6,
    "last_error": "rate-limited/blocked (HTTP 429) by boeing.wd1.myworkdayjobs.com"
   },
-  "City of Seattle (gov)": {
-   "fails": 1,
-   "last_error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=seattle&sort=PostingDate&isDescendingSort=true&page=1 (Caused by"
-  },
-  "City of Tacoma (gov)": {
-   "fails": 1,
-   "last_error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=tacoma&sort=PostingDate&isDescendingSort=true&page=1 (Caused by "
-  },
   "CrowdStrike": {
-   "fails": 3,
+   "fails": 4,
    "last_error": "rate-limited/blocked (HTTP 429) by crowdstrike.wd5.myworkdayjobs.com"
   },
-  "Indeed": {
-   "fails": 1,
-   "last_error": "relay data is 15.4h old (>6h) - Olia's computer/Claude app needs to be online for this to refresh"
-  },
-  "King County (gov)": {
-   "fails": 1,
-   "last_error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=kingcounty&sort=PostingDate&isDescendingSort=true&page=1 (Caused"
-  },
   "LinkedIn": {
-   "fails": 43,
-   "last_error": "rate-limited/blocked (HTTP 429) by www.linkedin.com"
-  },
-  "Nordstrom": {
-   "fails": 1,
-   "last_error": "rate-limited/blocked (HTTP 429) by nordstrom.wd501.myworkdayjobs.com"
+   "fails": 44,
+   "last_error": "rate-limited/blocked (HTTP 429) by www.linkedin.com - only 20 jobs collected before the block"
   },
   "Salesforce": {
-   "fails": 4,
+   "fails": 5,
    "last_error": "rate-limited/blocked (HTTP 429) by salesforce.wd12.myworkdayjobs.com"
   },
-  "Snohomish County (gov)": {
-   "fails": 1,
-   "last_error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=snohomish&sort=PostingDate&isDescendingSort=true&page=1 (Caused "
-  },
   "T-Mobile": {
-   "fails": 11,
+   "fails": 12,
    "last_error": "rate-limited/blocked (HTTP 429) by tmobile.wd1.myworkdayjobs.com"
   },
   "Zillow": {
-   "fails": 5,
+   "fails": 6,
    "last_error": "rate-limited/blocked (HTTP 429) by zillow.wd5.myworkdayjobs.com"
   }
  },
@@ -1024,6 +1000,7 @@
   "65603094fe131a6f": "2026-10-16T03:08:19.301249+00:00",
   "6584db95bbca2be9": "2026-09-19T18:31:08.637985+00:00",
   "6619d223fe483ab3": "2026-10-30T16:10:12.931724+00:00",
+  "6662f5c76abf453a": "2026-12-01T16:21:24.757348+00:00",
   "67135491205333e2": "2026-09-19T18:31:08.637985+00:00",
   "6770ccd8c90572a1": "2026-09-19T18:31:08.637985+00:00",
   "6a5feeda38dad9d6": "2026-09-29T17:08:45.517828+00:00",
@@ -1324,6 +1301,7 @@
   "Indeed:25661fe5c7343724": "2026-10-21T23:44:02.413373+00:00",
   "Indeed:26eecc3f9c14f5f1": "2026-11-04T17:36:19.849810+00:00",
   "Indeed:272dc6154340b285": "2026-11-06T20:08:47.896499+00:00",
+  "Indeed:2e57640de372639b": "2026-12-01T16:21:24.757348+00:00",
   "Indeed:2ebcf7121d857498": "2026-10-02T18:09:10.774871+00:00",
   "Indeed:2eda6bccc4d2c651": "2026-11-19T23:08:49.947651+00:00",
   "Indeed:34431022f305d5f5": "2026-10-02T01:08:58.756463+00:00",
@@ -2534,6 +2512,7 @@
   "Company boards (Greenhouse):databricks-8937105002": "2026-11-11T00:08:50.153493+00:00",
   "Company boards (Greenhouse):databricks-8948986002": "2026-11-20T19:53:41.456357+00:00",
   "Company boards (Greenhouse):databricks-8949593002": "2026-11-19T00:08:54.705917+00:00",
+  "Company boards (Greenhouse):databricks-8950952002": "2026-12-01T16:21:24.757348+00:00",
   "Company boards (Greenhouse):databricks-8958450002": "2026-11-24T10:35:00.012663+00:00",
   "Company boards (Greenhouse):datadog-8226352": "2026-10-20T18:10:11.726414+00:00",
   "Company boards (Greenhouse):datadog-8238495": "2026-10-07T20:09:14.842706+00:00",
@@ -2909,6 +2888,7 @@
   "Indeed:a7c6ea42821b7f81": "2026-10-19T19:09:12.441006+00:00",
   "Indeed:abb4b038135137a4": "2026-10-27T22:11:28.857080+00:00",
   "Indeed:c798ce755916d79d": "2026-11-19T01:08:34.533398+00:00",
+  "Indeed:d3d68177c72173c5": "2026-12-01T16:21:24.757348+00:00",
   "Indeed:d837e5888e983ebe": "2026-11-08T12:41:56.711767+00:00",
   "Indeed:db8e35e5763c7e88": "2026-10-21T01:51:10.940056+00:00",
   "Indeed:dc20b398eaae8f48": "2026-11-19T01:08:34.533398+00:00",
@@ -4355,6 +4335,8 @@
   "LinkedIn:4495251820": "2026-11-26T20:26:40.133401+00:00",
   "LinkedIn:4495291691": "2026-11-26T20:26:40.133401+00:00",
   "LinkedIn:4495522058": "2026-11-26T18:10:05.945132+00:00",
+  "LinkedIn:4496715491": "2026-12-01T16:21:24.757348+00:00",
+  "LinkedIn:4496743301": "2026-12-01T16:21:24.757348+00:00",
   "Microsoft:1970393556858332": "2026-10-27T20:47:12.496631+00:00",
   "Microsoft:1970393556941919": "2026-10-12T23:31:16.059564+00:00",
   "Microsoft:1970393556944777": "2026-10-20T01:47:30.853418+00:00",
