@@ -1,13 +1,22 @@
 {
-  "generated_at": "2026-12-01T15:36:58+00:00",
+  "generated_at": "2026-12-01T16:13:22+00:00",
   "note": "Populated by a Cowork task running a browser on Olia's computer (Indeed blocks GitHub's IPs). Do not hand-edit.",
   "jobs": [
     {
-      "id": "48eb018d8390ad74",
+      "id": "d3d68177c72173c5",
+      "title": "Low Voltage Project Manager",
+      "company": "HardHat Workforce Solutions LLC.",
+      "url": "https://www.indeed.com/viewjob?jk=d3d68177c72173c5",
+      "location": "United States",
+      "snippet": "HardHat Workforce Solutions is seeking an experienced Low Voltage Project Manager for a project in Boise, Idaho.",
+      "remote": false
+    },
+    {
+      "id": "5a473ac6325790ed",
       "title": "Technical Program Manager, New Product Introduction, Google Data Centers",
       "company": "Google",
-      "url": "https://www.indeed.com/viewjob?jk=48eb018d8390ad74",
-      "location": "Kirkland, WA",
+      "url": "https://www.indeed.com/viewjob?jk=5a473ac6325790ed",
+      "location": "Seattle, WA",
       "snippet": "2 years of experience in program management. Familiarity with supply chain, labor forecasting, and logistics program controls. Baby Bonding Leave: 18 weeks.",
       "remote": false
     },
@@ -129,12 +138,12 @@
       "remote": false
     },
     {
-      "id": "7a83a60f26cad2c6",
-      "title": "Senior Program Manager, Transportation Excellence Academy",
-      "company": "Amazon.com Services LLC",
-      "url": "https://www.indeed.com/viewjob?jk=7a83a60f26cad2c6",
-      "location": "Bellevue, WA 98006",
-      "snippet": "Experience owning program strategy, end to end delivery, and communicating results to senior leadership. 5+ years of program or project management experience.",
+      "id": "48eb018d8390ad74",
+      "title": "Technical Program Manager, New Product Introduction, Google Data Centers",
+      "company": "Google",
+      "url": "https://www.indeed.com/viewjob?jk=48eb018d8390ad74",
+      "location": "Kirkland, WA",
+      "snippet": "2 years of experience in program management. Familiarity with supply chain, labor forecasting, and logistics program controls. Baby Bonding Leave: 18 weeks.",
       "remote": false
     },
     {
@@ -156,15 +165,6 @@
       "remote": false
     },
     {
-      "id": "e194652becbba5c9",
-      "title": "KYC Program Manager",
-      "company": "Meta",
-      "url": "https://www.indeed.com/viewjob?jk=e194652becbba5c9",
-      "location": "Seattle, WA 98109",
-      "snippet": "Experience using data analysis or reporting tools to monitor compliance program metrics and surface actionable insights for program improvement.",
-      "remote": false
-    },
-    {
       "id": "c79fb54ebc84a014",
       "title": "Construction Lead III - Offering Relocation Support",
       "company": "Astound",
@@ -179,7 +179,16 @@
       "company": "Salish Networks",
       "url": "https://www.indeed.com/viewjob?jk=49b4ec69af0f1fcf",
       "location": "Tulalip, WA 98271",
-      "snippet": "The Broadband Project Manager is responsible for coordinating and overseeing the Tulalip Tribes 'Fiber to the Premise' Project from transition through final\u2026",
+      "snippet": "The Broadband Project Manager is responsible for coordinating and overseeing the Tulalip Tribes \u2018Fiber to the Premise\u2018 Project from transition through final\u2026",
+      "remote": false
+    },
+    {
+      "id": "6a48bfccae731bcc",
+      "title": "Project Manager - Data Center Construction-Travel",
+      "company": "Team LINX",
+      "url": "https://www.indeed.com/viewjob?jk=6a48bfccae731bcc",
+      "location": "United States",
+      "snippet": "This is a full-time travel role, with travel making up roughly 75% to 100% of your schedule. Projects are long-term assignments, not short trips, and you'll\u2026",
       "remote": false
     },
     {
@@ -210,6 +219,15 @@
       "remote": false
     },
     {
+      "id": "f21808691e94a246",
+      "title": "Senior Director, Business Development",
+      "company": "Housing Connector",
+      "url": "https://www.indeed.com/viewjob?jk=f21808691e94a246",
+      "location": "Seattle, WA 98101",
+      "snippet": "This is a full-time, hybrid role based in the Seattle area, with at least one day per week in our Seattle office.",
+      "remote": false
+    },
+    {
       "id": "a230455ae29231b9",
       "title": "Commercial Property Manager",
       "company": "Elwood Professional",
@@ -219,12 +237,30 @@
       "remote": false
     },
     {
+      "id": "417d4b292bbec289",
+      "title": "Project Administrator",
+      "company": "Parker Staffing Services, LLC",
+      "url": "https://www.indeed.com/viewjob?jk=417d4b292bbec289",
+      "location": "Seattle, WA 98134",
+      "snippet": "Employment Type: Contract 6-12+ months. Schedule: Mon-Fri with Occasional Overtime. As a Project Administrator, you will provide vital support to Project\u2026",
+      "remote": false
+    },
+    {
       "id": "fb8bf93223a02e8c",
       "title": "Estimator/Sales Manager",
       "company": "Instant Auto Body, Inc.",
       "url": "https://www.indeed.com/viewjob?jk=fb8bf93223a02e8c",
       "location": "Seattle, WA",
       "snippet": "Communicate with Operations manager on all issues occurring at locations. Area manager's are responsible for Performance Management, Discipline, Hiring or\u2026",
+      "remote": false
+    },
+    {
+      "id": "4f2f18c68af29015",
+      "title": "Senior Property Manager \u2013 Affordable Housing Lease-Up",
+      "company": "Arboreal Management",
+      "url": "https://www.indeed.com/viewjob?jk=4f2f18c68af29015",
+      "location": "Seattle, WA 98102",
+      "snippet": "Capitol Hill, Seattle, WA | Full-Time | $100,000\u2013$120,000 + Performance Bonus. The property is a Low-Income Housing Tax Credit (LIHTC) community in one of\u2026",
       "remote": false
     },
     {
@@ -255,48 +291,30 @@
       "remote": false
     },
     {
-      "id": "0f32ed78baadc0c2",
-      "title": "Manager - Enterprise Systems",
-      "company": "SEIU 1199NW Training Fund",
-      "url": "https://www.indeed.com/viewjob?jk=0f32ed78baadc0c2",
-      "location": "Renton, WA 98057",
-      "snippet": "Meets or exceeds the Training Fund's manager competencies. Collaborate with vendors and implementation partners on technical design and delivery.",
+      "id": "dbcab41e550c55e6",
+      "title": "Hospital House Supervisor Per Diem Night Shift Capitol Hill",
+      "company": "Kaiser Permanente",
+      "url": "https://www.indeed.com/viewjob?jk=dbcab41e550c55e6",
+      "location": "Seattle, WA 98127",
+      "snippet": "Manages care delivery operations and programs within a twenty-four-hours-a-day, seven-days-a-week operational environment by: supporting large and/or complex\u2026",
       "remote": false
     },
     {
-      "id": "3133dc01db431d23",
-      "title": "Quality Manager",
-      "company": "IDD Aerospace - Safran Group",
-      "url": "https://www.indeed.com/viewjob?jk=3133dc01db431d23",
-      "location": "Redmond, WA",
-      "snippet": "The focus of this position is to manage the quality control and quality functions supporting internal production. Develops and trains internal auditors.",
+      "id": "841e5c1c34bfccac",
+      "title": "HR Coordinator - Nonprofit - Direct Hire",
+      "company": "Temporarily Yours, Inc.",
+      "url": "https://www.indeed.com/viewjob?jk=841e5c1c34bfccac",
+      "location": "Seattle, WA 98112",
+      "snippet": "Support the recruitment process by preparing/posting job listings, screening resumes, conducting phone screens; and other. NO costs or fees to applicants.",
       "remote": false
     },
     {
-      "id": "38ef23928e311b2d",
-      "title": "Executive Assistant to President/CEO",
-      "company": "The Meyer Suite",
-      "url": "https://www.indeed.com/viewjob?jk=38ef23928e311b2d",
-      "location": "Seattle, WA 98121",
-      "snippet": "The Executive Assistant (EA) provides dedicated support to the President and CEO of a Seattle-based business (affordable housing industry); the support includes\u2026",
-      "remote": false
-    },
-    {
-      "id": "4322e0fdbf8fbd92",
-      "title": "Production Planning Manager",
-      "company": "VAUPELL INDUSTRIAL",
-      "url": "https://www.indeed.com/viewjob?jk=4322e0fdbf8fbd92",
-      "location": "Everett, WA 98204",
-      "snippet": "Level factory loading and drive schedule adherence, schedule attainment, throughput, and on-time delivery. Monitor planning KPIs, including forecast accuracy,\u2026",
-      "remote": false
-    },
-    {
-      "id": "aa5dd405cab933c4",
-      "title": "Residential Remodeling Project Manager",
-      "company": "Confidential",
-      "url": "https://www.indeed.com/viewjob?jk=aa5dd405cab933c4",
-      "location": "Seattle, WA 98125",
-      "snippet": "Collaborating with clients, architects, designers, and subcontractors to develop project plans, budgets, and timelines. Experience with Gantt Charts a plus.",
+      "id": "e1b8ae176c6cb92e",
+      "title": "Regional Preconstruction Business Leader",
+      "company": "Trane Technologies",
+      "url": "https://www.indeed.com/viewjob?jk=e1b8ae176c6cb92e",
+      "location": "Bellevue, WA 98008",
+      "snippet": "Demonstrated success leading multidisciplinary technical or project-development teams and delivering business results.",
       "remote": false
     },
     {
@@ -345,15 +363,6 @@
       "remote": false
     },
     {
-      "id": "6f1829c4b682b2d8",
-      "title": "Leasing & Experience Consultant",
-      "company": "Prime Residential Property Management LP",
-      "url": "https://www.indeed.com/viewjob?jk=6f1829c4b682b2d8",
-      "location": "Everett, WA 98203",
-      "snippet": "Target Pay: $22.59 per hour + eligibility for the Onsite Team Bonus Program. You will work as a member of the on-site property management team, providing\u2026",
-      "remote": false
-    },
-    {
       "id": "74c425fb11bbb3c3",
       "title": "Office Manager",
       "company": "Nancy Fritz Designs",
@@ -369,6 +378,15 @@
       "url": "https://www.indeed.com/viewjob?jk=26614f5e20e1cad1",
       "location": "Tukwila, WA 98168",
       "snippet": "This is a hands-on administrative and operations role split between our Tukwila office and the field. You'll keep the day running behind the scenes, ship\u2026",
+      "remote": false
+    },
+    {
+      "id": "6f1829c4b682b2d8",
+      "title": "Leasing & Experience Consultant",
+      "company": "Prime Residential Property Management LP",
+      "url": "https://www.indeed.com/viewjob?jk=6f1829c4b682b2d8",
+      "location": "Everett, WA 98203",
+      "snippet": "Target Pay: $22.59 per hour + eligibility for the Onsite Team Bonus Program. You will work as a member of the on-site property management team, providing\u2026",
       "remote": false
     },
     {
@@ -390,21 +408,21 @@
       "remote": false
     },
     {
+      "id": "fb2b98bbcf91fbb1",
+      "title": "Associate District Sales Manager | Lyric | Enterprise Accounts",
+      "company": "ADP",
+      "url": "https://www.indeed.com/viewjob?jk=fb2b98bbcf91fbb1",
+      "location": "Home, WA",
+      "snippet": "You'll maintain a current prospective business report identifying potential business and activities necessary to close client accounts.",
+      "remote": false
+    },
+    {
       "id": "f6fd730753c9b94c",
       "title": "Marketing Manager (TEMPORARY)",
       "company": "Schuchart Corporation",
       "url": "https://www.indeed.com/viewjob?jk=f6fd730753c9b94c",
       "location": "Seattle, WA 98164",
       "snippet": "Significant experience in strategic marketing leadership, marketing operations , brand management, business development, or a related discipline..",
-      "remote": false
-    },
-    {
-      "id": "08aa2fde24aff552",
-      "title": "Branch Sales Manager",
-      "company": "Great Day Improvements: A Family of Brands",
-      "url": "https://www.indeed.com/viewjob?jk=08aa2fde24aff552",
-      "location": "Seattle, WA 98032",
-      "snippet": "Ability to work evenings and weekends as business needs require. The Branch Sales Manager runs a Champion market as a business. Lead and Develop the Sales Team.",
       "remote": false
     },
     {
@@ -417,24 +435,6 @@
       "remote": false
     },
     {
-      "id": "33b5e8e35a37808f",
-      "title": "Oracle Hyperion Senior Business Consultant",
-      "company": "Aventior",
-      "url": "https://www.indeed.com/viewjob?jk=33b5e8e35a37808f",
-      "location": "United States",
-      "snippet": "A proven ability to work with and influence senior finance executives and business stakeholders. Translate business requirements into Hyperion and Oracle EPM\u2026",
-      "remote": false
-    },
-    {
-      "id": "b6e9841441a851cd",
-      "title": "Electrical Operations Manager",
-      "company": "PCF Construction Group LLC",
-      "url": "https://www.indeed.com/viewjob?jk=b6e9841441a851cd",
-      "location": "Kent, WA 98032",
-      "snippet": "Run daily operations : scheduling, labor allocation, materials, vehicles and equipment. PCF Construction Group LLC \u00b7 Kent, WA (on-site, field-based) \u00b7 Full-time,\u2026",
-      "remote": false
-    },
-    {
       "id": "c2ea360d6b0b4775",
       "title": "Specialist - Program Support",
       "company": "Friends of Youth",
@@ -444,30 +444,21 @@
       "remote": false
     },
     {
-      "id": "77a7f633eafcf23c",
-      "title": "Assistant Manager",
-      "company": "Washington",
-      "url": "https://www.indeed.com/viewjob?jk=77a7f633eafcf23c",
-      "location": "University Place, WA 98466",
-      "snippet": "Supporting scheduling, daily operations , and restaurant performance goals. Helping lead all day-to-day restaurant operations to ensure an exceptional guest\u2026",
+      "id": "9befe42ab52a589c",
+      "title": "Manager, Engineering",
+      "company": "Radiant Global Logistics Inc",
+      "url": "https://www.indeed.com/viewjob?jk=9befe42ab52a589c",
+      "location": "Renton, WA 98057",
+      "snippet": "Serve as technical reviewer and approver for business requirements documents (BRDs) involving the platform. Ability to translate business requests into clear\u2026",
       "remote": false
     },
     {
-      "id": "fc1cde98ff863e58",
-      "title": "Decarbonization Business Development Manager, The Climate Pledge",
-      "company": "Amazon.com Services LLC",
-      "url": "https://www.indeed.com/viewjob?jk=fc1cde98ff863e58",
-      "location": "Seattle, WA",
-      "snippet": "7+ years of business development, partnership management, or sourcing new business experience. Experience building and managing financial models for business\u2026",
-      "remote": false
-    },
-    {
-      "id": "ba39cbd964793c8a",
-      "title": "Senior Privacy Specialist, Devices & Services Trust, Policy, & Responsibility",
-      "company": "Amazon.com Services LLC",
-      "url": "https://www.indeed.com/viewjob?jk=ba39cbd964793c8a",
-      "location": "Bellevue, WA 98006",
-      "snippet": "Conduct change management to ensure business awareness and implementation of privacy requirements and controls. A day in the life. J.D., or Master's degree.",
+      "id": "b6e9841441a851cd",
+      "title": "Electrical Operations Manager",
+      "company": "PCF Construction Group LLC",
+      "url": "https://www.indeed.com/viewjob?jk=b6e9841441a851cd",
+      "location": "Kent, WA 98032",
+      "snippet": "Run daily operations : scheduling, labor allocation, materials, vehicles and equipment. PCF Construction Group LLC \u00b7 Kent, WA (on-site, field-based) \u00b7 Full-time,\u2026",
       "remote": false
     },
     {
@@ -504,6 +495,15 @@
       "url": "https://www.indeed.com/viewjob?jk=92fd6370f83477c4",
       "location": "Everett, WA 98203",
       "snippet": "Experience with power systems, batteries, or electrification technology in mobility, transportation, or marine markets. Ability to travel as needed.",
+      "remote": false
+    },
+    {
+      "id": "fc1cde98ff863e58",
+      "title": "Decarbonization Business Development Manager, The Climate Pledge",
+      "company": "Amazon.com Services LLC",
+      "url": "https://www.indeed.com/viewjob?jk=fc1cde98ff863e58",
+      "location": "Seattle, WA",
+      "snippet": "Bachelor's degree, or 5+ years of education or related field experience. Experience in commercial real estate or lease administration within an industrial,\u2026",
       "remote": false
     },
     {
@@ -588,33 +588,6 @@
       "remote": false
     },
     {
-      "id": "4ac0a9df630d56ff",
-      "title": "Principal Technical Business Development, Academic Research Initiatives (ARI)",
-      "company": "Amazon.com Services LLC",
-      "url": "https://www.indeed.com/viewjob?jk=4ac0a9df630d56ff",
-      "location": "Seattle, WA",
-      "snippet": "Experience as a founder or executive focused on related segments, or as a practice leader or business unit owner. MBA or advanced technical degree (MS/PhD).",
-      "remote": false
-    },
-    {
-      "id": "bfbd12753c3da779",
-      "title": "Sr. Specialist, Sales Operations",
-      "company": "Atlas Staffing",
-      "url": "https://www.indeed.com/viewjob?jk=bfbd12753c3da779",
-      "location": "Spokane, WA 99207",
-      "snippet": "Atlas Staffing is hiring an experienced Senior Sales Operations Specialist for a pharmaceutical manufacturing company. High school diploma or equivalent.",
-      "remote": false
-    },
-    {
-      "id": "bd5408d556d84ec6",
-      "title": "Sr Developer Java",
-      "company": "SYSTEMTEC",
-      "url": "https://www.indeed.com/viewjob?jk=bd5408d556d84ec6",
-      "location": "United States",
-      "snippet": "Candidate will serve as a senior technical resource responsible for developing, enhancing, testing, and supporting complex enterprise applications.",
-      "remote": false
-    },
-    {
       "id": "c1a52da827b4c93e",
       "title": "Compliance Program Manager, Senior",
       "company": "Fred Hutchinson Cancer Center",
@@ -642,12 +615,12 @@
       "remote": false
     },
     {
-      "id": "ae768832c20dbab1",
-      "title": "Senior Director of Crisis Services",
-      "company": "Crisis Connections",
-      "url": "https://www.indeed.com/viewjob?jk=ae768832c20dbab1",
-      "location": "Seattle, WA 98103",
-      "snippet": "The typical schedule is Monday through Friday, with flexibility based on program needs. At least five years of management experience, including substantial\u2026",
+      "id": "91c072419796b7bd",
+      "title": "Affordable Housing Compliance Manager",
+      "company": "Community Roots Housing",
+      "url": "https://www.indeed.com/viewjob?jk=91c072419796b7bd",
+      "location": "Seattle, WA 98122",
+      "snippet": "Benefits: Medical HMO, dental and vision insurance is free for employee only coverage. $1,000 Sign on bonus paid out in increments at 90 days - 6 months - 1\u2026",
       "remote": false
     },
     {
