@@ -802,32 +802,28 @@
   }
  ],
  "health": {
-  "Adobe": {
-   "fails": 9,
-   "last_error": "rate-limited/blocked (HTTP 429) by adobe.wd5.myworkdayjobs.com"
-  },
   "Boeing": {
-   "fails": 28,
+   "fails": 29,
    "last_error": "rate-limited/blocked (HTTP 429) by boeing.wd1.myworkdayjobs.com"
   },
   "CrowdStrike": {
-   "fails": 9,
+   "fails": 10,
    "last_error": "rate-limited/blocked (HTTP 429) by crowdstrike.wd5.myworkdayjobs.com"
   },
   "LinkedIn": {
-   "fails": 6,
+   "fails": 7,
    "last_error": "rate-limited/blocked (HTTP 429) by www.linkedin.com - only 10 jobs collected before the block"
   },
   "Salesforce": {
-   "fails": 8,
+   "fails": 9,
    "last_error": "rate-limited/blocked (HTTP 429) by salesforce.wd12.myworkdayjobs.com"
   },
   "T-Mobile": {
-   "fails": 34,
+   "fails": 35,
    "last_error": "rate-limited/blocked (HTTP 429) by tmobile.wd1.myworkdayjobs.com"
   },
   "Zillow": {
-   "fails": 5,
+   "fails": 6,
    "last_error": "rate-limited/blocked (HTTP 429) by zillow.wd5.myworkdayjobs.com"
   }
  },
@@ -1842,6 +1838,7 @@
   "Adobe:R173701": "2026-11-20T02:41:25.354841+00:00",
   "Adobe:R173814": "2026-12-02T17:08:38.040854+00:00",
   "Adobe:R173828": "2026-12-02T17:08:38.040854+00:00",
+  "Adobe:R173871": "2026-12-03T21:38:51.714931+00:00",
   "Alaska Air Group:AC1571A1EC3C4113818FB2E12BA8D3EF": "2026-11-12T20:09:24.610500+00:00",
   "Amazon:10551350": "2026-10-08T19:09:01.291512+00:00",
   "Amazon:10553710": "2026-10-08T07:30:05.026771+00:00",
@@ -2339,6 +2336,7 @@
   "Company boards (Ashby):openai-f76d120b-7d1b-4e80-aaf8-5d2c6b38a7ca": "2026-10-05T06:08:17.320649+00:00",
   "Company boards (Ashby):openai-f7dbbb26-4880-4cf1-bdf9-b8aefa3572cd": "2026-11-04T16:09:50.571524+00:00",
   "Company boards (Ashby):openai-fa42ad51-0ffa-4ec4-a004-3f24d790a3d4": "2026-10-15T16:05:04.783327+00:00",
+  "Company boards (Ashby):openai-fbf1b934-dd62-4fbc-b36e-aadf697572b8": "2026-12-03T21:38:51.714931+00:00",
   "Company boards (Ashby):openai-fd0a10a9-80e5-48c4-b313-c2403f009761": "2026-10-20T19:10:30.498097+00:00",
   "Company boards (Ashby):ramp-390f4cd0-e0e4-451c-ae28-e6b19861dda9": "2026-11-04T16:09:50.571524+00:00",
   "Company boards (Ashby):ramp-657dedaa-a828-4f4f-ae67-9e976127d907": "2026-11-10T20:09:02.006811+00:00",
