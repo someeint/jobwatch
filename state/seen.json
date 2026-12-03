@@ -803,35 +803,31 @@
  ],
  "health": {
   "Adobe": {
-   "fails": 8,
+   "fails": 9,
    "last_error": "rate-limited/blocked (HTTP 429) by adobe.wd5.myworkdayjobs.com"
   },
   "Boeing": {
-   "fails": 27,
+   "fails": 28,
    "last_error": "rate-limited/blocked (HTTP 429) by boeing.wd1.myworkdayjobs.com"
   },
   "CrowdStrike": {
-   "fails": 8,
+   "fails": 9,
    "last_error": "rate-limited/blocked (HTTP 429) by crowdstrike.wd5.myworkdayjobs.com"
   },
   "LinkedIn": {
-   "fails": 5,
-   "last_error": "rate-limited/blocked (HTTP 429) by www.linkedin.com"
-  },
-  "Nordstrom": {
-   "fails": 1,
-   "last_error": "rate-limited/blocked (HTTP 429) by nordstrom.wd501.myworkdayjobs.com"
+   "fails": 6,
+   "last_error": "rate-limited/blocked (HTTP 429) by www.linkedin.com - only 10 jobs collected before the block"
   },
   "Salesforce": {
-   "fails": 7,
+   "fails": 8,
    "last_error": "rate-limited/blocked (HTTP 429) by salesforce.wd12.myworkdayjobs.com"
   },
   "T-Mobile": {
-   "fails": 33,
+   "fails": 34,
    "last_error": "rate-limited/blocked (HTTP 429) by tmobile.wd1.myworkdayjobs.com"
   },
   "Zillow": {
-   "fails": 4,
+   "fails": 5,
    "last_error": "rate-limited/blocked (HTTP 429) by zillow.wd5.myworkdayjobs.com"
   }
  },
@@ -2361,6 +2357,7 @@
   "Company boards (Ashby):replit-8b638123-4596-4eba-b240-cf526392a20d": "2026-11-17T21:08:50.794615+00:00",
   "Company boards (Ashby):replit-9b211cc2-dcb2-4902-b84f-a5a2d5d0705f": "2026-11-18T19:09:13.450380+00:00",
   "Company boards (Ashby):replit-a8aa0921-38e1-4015-bb95-a08b090e218e": "2026-10-27T19:12:10.632653+00:00",
+  "Company boards (Ashby):snowflake-0b830c52-5bdc-4149-8937-9a78e011fcbe": "2026-12-03T21:12:50.673699+00:00",
   "Company boards (Ashby):snowflake-0f4d6a2f-f88c-4cdf-9994-bd138413301c": "2026-10-16T20:09:53.312802+00:00",
   "Company boards (Ashby):snowflake-1817e4bb-be4a-45ac-8a9f-60b314f0962a": "2026-11-11T19:09:56.521236+00:00",
   "Company boards (Ashby):snowflake-2c1ede0e-02c9-4f74-b084-fc1f5ccd83e2": "2026-10-14T19:06:33.226202+00:00",
@@ -2601,6 +2598,7 @@
   "Company boards (Greenhouse):figma-6235005004": "2026-10-27T18:32:42.558929+00:00",
   "Company boards (Greenhouse):figma-6235320004": "2026-10-28T23:42:01.229138+00:00",
   "Company boards (Greenhouse):figma-6261622004": "2026-11-17T19:09:06.477742+00:00",
+  "Company boards (Greenhouse):figma-6276865004": "2026-12-03T21:12:50.673699+00:00",
   "Company boards (Greenhouse):flexport-8160591": "2026-10-15T18:41:25.302041+00:00",
   "Company boards (Greenhouse):flexport-8214366": "2026-10-10T17:08:37.983619+00:00",
   "Company boards (Greenhouse):flexport-8364510": "2026-11-10T04:35:55.750448+00:00",
@@ -2829,6 +2827,7 @@
   "Company boards (Greenhouse):stripe-8368621": "2026-11-10T17:48:39.834606+00:00",
   "Company boards (Greenhouse):stripe-8368638": "2026-11-10T17:48:39.834606+00:00",
   "Company boards (Greenhouse):stripe-8386606": "2026-12-01T05:34:34.432314+00:00",
+  "Company boards (Greenhouse):stripe-8404118": "2026-12-03T21:12:50.673699+00:00",
   "Company boards (Greenhouse):stripe-8404667": "2026-11-24T00:12:10.289587+00:00",
   "Company boards (Greenhouse):stripe-8415328": "2026-12-01T19:08:54.702773+00:00",
   "Company boards (Greenhouse):stripe-8415849": "2026-11-30T23:09:03.640082+00:00",
