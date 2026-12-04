@@ -802,36 +802,32 @@
   }
  ],
  "health": {
-  "Adobe": {
-   "fails": 3,
-   "last_error": "rate-limited/blocked (HTTP 429) by adobe.wd5.myworkdayjobs.com"
-  },
   "Boeing": {
-   "fails": 39,
+   "fails": 40,
    "last_error": "rate-limited/blocked (HTTP 429) by boeing.wd1.myworkdayjobs.com"
   },
   "CrowdStrike": {
-   "fails": 20,
+   "fails": 21,
    "last_error": "rate-limited/blocked (HTTP 429) by crowdstrike.wd5.myworkdayjobs.com"
   },
   "Indeed": {
-   "fails": 8,
-   "last_error": "relay data is 24.2h old (>6h) - Olia's computer/Claude app needs to be online for this to refresh"
+   "fails": 9,
+   "last_error": "relay data is 24.9h old (>6h) - Olia's computer/Claude app needs to be online for this to refresh"
   },
   "LinkedIn": {
-   "fails": 17,
+   "fails": 18,
    "last_error": "rate-limited/blocked (HTTP 429) by www.linkedin.com - only 10 jobs collected before the block"
   },
   "Salesforce": {
-   "fails": 19,
+   "fails": 20,
    "last_error": "rate-limited/blocked (HTTP 429) by salesforce.wd12.myworkdayjobs.com"
   },
   "T-Mobile": {
-   "fails": 45,
+   "fails": 46,
    "last_error": "rate-limited/blocked (HTTP 429) by tmobile.wd1.myworkdayjobs.com"
   },
   "Zillow": {
-   "fails": 16,
+   "fails": 17,
    "last_error": "rate-limited/blocked (HTTP 429) by zillow.wd5.myworkdayjobs.com"
   }
  },
@@ -2316,6 +2312,7 @@
   "Company boards (Ashby):openai-a89e4102-f422-4388-99b7-fcb04e5faa14": "2026-12-04T15:08:50.285966+00:00",
   "Company boards (Ashby):openai-ae41b4e9-17cf-4dc2-a285-4b734dbb99af": "2026-12-01T19:08:54.702773+00:00",
   "Company boards (Ashby):openai-b1a5980d-1c52-4af5-8596-5951b584ca37": "2026-10-15T06:32:13.275540+00:00",
+  "Company boards (Ashby):openai-b65bed61-32f9-470a-a857-51efc4c2cf40": "2026-12-04T20:09:37.692357+00:00",
   "Company boards (Ashby):openai-bb214940-46ad-4441-9d8d-d8df894a6c49": "2026-12-03T19:22:27.375561+00:00",
   "Company boards (Ashby):openai-c0586c46-6b10-482f-af1c-a5b7eb196b3b": "2026-11-10T12:57:13.375824+00:00",
   "Company boards (Ashby):openai-c233b365-dcda-4104-b6c1-793cf20c2b1b": "2026-11-24T05:58:35.228423+00:00",
@@ -2396,6 +2393,7 @@
   "Company boards (Greenhouse):affirm-8048121003": "2026-10-30T15:13:06.054317+00:00",
   "Company boards (Greenhouse):affirm-8182228003": "2026-11-10T21:09:13.911995+00:00",
   "Company boards (Greenhouse):affirm-8199159003": "2026-11-13T19:09:59.510231+00:00",
+  "Company boards (Greenhouse):affirm-8222343003": "2026-12-04T20:09:37.692357+00:00",
   "Company boards (Greenhouse):airbnb-8231975": "2026-10-06T20:09:13.575994+00:00",
   "Company boards (Greenhouse):airbnb-8242459": "2026-10-08T07:30:05.026771+00:00",
   "Company boards (Greenhouse):airbnb-8259920": "2026-10-07T19:06:50.961237+00:00",
@@ -2491,6 +2489,9 @@
   "Company boards (Greenhouse):brex-8957625002": "2026-11-23T18:29:04.827582+00:00",
   "Company boards (Greenhouse):brex-8957627002": "2026-11-23T18:29:04.827582+00:00",
   "Company boards (Greenhouse):brex-8957629002": "2026-11-23T18:29:04.827582+00:00",
+  "Company boards (Greenhouse):brex-8971763002": "2026-12-04T20:09:37.692357+00:00",
+  "Company boards (Greenhouse):brex-8972920002": "2026-12-04T20:09:37.692357+00:00",
+  "Company boards (Greenhouse):brex-8972923002": "2026-12-04T20:09:37.692357+00:00",
   "Company boards (Greenhouse):carta-8032568003": "2026-10-28T23:42:01.229138+00:00",
   "Company boards (Greenhouse):carta-8046185003": "2026-10-27T18:32:42.558929+00:00",
   "Company boards (Greenhouse):carta-8203811003": "2026-11-13T23:09:27.753888+00:00",
