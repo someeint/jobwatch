@@ -802,32 +802,28 @@
   }
  ],
  "health": {
-  "Adobe": {
-   "fails": 14,
-   "last_error": "rate-limited/blocked (HTTP 429) by adobe.wd5.myworkdayjobs.com"
-  },
   "Boeing": {
-   "fails": 7,
+   "fails": 8,
    "last_error": "rate-limited/blocked (HTTP 429) by boeing.wd1.myworkdayjobs.com"
   },
   "CrowdStrike": {
-   "fails": 35,
+   "fails": 36,
    "last_error": "rate-limited/blocked (HTTP 429) by crowdstrike.wd5.myworkdayjobs.com"
   },
   "Indeed": {
-   "fails": 10,
-   "last_error": "relay data is 24.9h old (>6h) - Olia's computer/Claude app needs to be online for this to refresh"
+   "fails": 11,
+   "last_error": "relay data is 25.9h old (>6h) - Olia's computer/Claude app needs to be online for this to refresh"
   },
   "LinkedIn": {
-   "fails": 32,
+   "fails": 33,
    "last_error": "rate-limited/blocked (HTTP 429) by www.linkedin.com - only 20 jobs collected before the block"
   },
-  "T-Mobile": {
-   "fails": 60,
-   "last_error": "rate-limited/blocked (HTTP 429) by tmobile.wd1.myworkdayjobs.com"
+  "Microsoft": {
+   "fails": 1,
+   "last_error": "rate-limited/blocked (HTTP 429) by apply.careers.microsoft.com"
   },
   "Zillow": {
-   "fails": 31,
+   "fails": 32,
    "last_error": "rate-limited/blocked (HTTP 429) by zillow.wd5.myworkdayjobs.com"
   }
  },
@@ -2661,8 +2657,6 @@
   "Company boards (Greenhouse):lyft-8952093002": "2026-11-19T21:09:10.238247+00:00",
   "Company boards (Greenhouse):lyft-8971623002": "2026-12-04T17:24:01.250544+00:00",
   "Company boards (Greenhouse):lyft-8971629002": "2026-12-04T09:09:25.273451+00:00",
-  "Company boards (Greenhouse):mongodb-8213746": "2026-10-06T22:09:37.971260+00:00",
-  "Company boards (Greenhouse):mongodb-8213748": "2026-10-06T22:09:37.971260+00:00",
   "Company boards (Greenhouse):mongodb-8229901": "2026-10-12T14:25:12.244782+00:00",
   "Company boards (Greenhouse):mongodb-8267061": "2026-10-12T14:25:12.244782+00:00",
   "Company boards (Greenhouse):mongodb-8267063": "2026-10-12T14:25:12.244782+00:00",
@@ -3110,9 +3104,7 @@
   "LinkedIn:4473591831": "2026-10-21T15:43:38.436536+00:00",
   "LinkedIn:4473943279": "2026-10-23T04:52:55.724244+00:00",
   "LinkedIn:4474023263": "2026-10-12T08:36:15.323940+00:00",
-  "LinkedIn:4474084912": "2026-10-06T22:09:37.971260+00:00",
   "LinkedIn:4474359623": "2026-10-20T20:10:00.889007+00:00",
-  "LinkedIn:4474412245": "2026-10-06T22:09:37.971260+00:00",
   "LinkedIn:4474419383": "2026-10-06T23:52:55.846499+00:00",
   "LinkedIn:4474460034": "2026-10-07T19:06:50.961237+00:00",
   "LinkedIn:4474462859": "2026-10-07T19:06:50.961237+00:00",
@@ -3147,10 +3139,7 @@
   "LinkedIn:4476211377": "2026-10-09T00:09:06.497235+00:00",
   "LinkedIn:4476212572": "2026-10-08T23:09:04.285235+00:00",
   "LinkedIn:4476216589": "2026-10-08T23:09:04.285235+00:00",
-  "LinkedIn:4476367956": "2026-10-06T22:09:37.971260+00:00",
-  "LinkedIn:4476382546": "2026-10-06T22:09:37.971260+00:00",
   "LinkedIn:4476388209": "2026-10-07T16:41:18.237442+00:00",
-  "LinkedIn:4476392314": "2026-10-06T22:09:37.971260+00:00",
   "LinkedIn:4476481864": "2026-11-05T10:26:10.858473+00:00",
   "LinkedIn:4476488462": "2026-10-14T17:28:21.610702+00:00",
   "LinkedIn:4476496247": "2026-10-14T17:28:21.610702+00:00",
@@ -4290,7 +4279,6 @@
   "Microsoft:1970393557024804": "2026-10-14T20:53:02.374355+00:00",
   "Microsoft:1970393557024891": "2026-10-20T01:47:30.853418+00:00",
   "Microsoft:1970393557025691": "2026-10-14T04:08:45.519736+00:00",
-  "Microsoft:1970393557025852": "2026-10-06T22:09:37.971260+00:00",
   "Microsoft:1970393557026066": "2026-10-14T23:30:29.942629+00:00",
   "Microsoft:1970393557026112": "2026-10-16T18:26:28.839702+00:00",
   "Microsoft:1970393557026551": "2026-10-14T23:30:29.942629+00:00",
@@ -4621,7 +4609,12 @@
   "T-Mobile:REQ381683": "2026-11-19T01:08:34.533398+00:00",
   "T-Mobile:REQ381692": "2026-11-19T01:08:34.533398+00:00",
   "T-Mobile:REQ381743": "2026-11-21T21:02:02.746371+00:00",
+  "T-Mobile:REQ381902": "2026-12-05T23:08:30.617204+00:00",
+  "T-Mobile:REQ382176": "2026-12-05T23:08:30.617204+00:00",
   "T-Mobile:REQ382341": "2026-11-20T02:41:25.354841+00:00",
+  "T-Mobile:REQ382647": "2026-12-05T23:08:30.617204+00:00",
+  "T-Mobile:REQ382729": "2026-12-05T23:08:30.617204+00:00",
+  "T-Mobile:REQ382731": "2026-12-05T23:08:30.617204+00:00",
   "T-Mobile:REQ383048": "2026-11-20T02:41:25.354841+00:00",
   "T-Mobile:REQ383584": "2026-11-20T02:41:25.354841+00:00",
   "Zillow:P751716": "2026-11-26T23:09:09.433113+00:00"
