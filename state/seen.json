@@ -803,39 +803,31 @@
  ],
  "health": {
   "Adobe": {
-   "fails": 3,
+   "fails": 4,
    "last_error": "rate-limited/blocked (HTTP 429) by adobe.wd5.myworkdayjobs.com"
   },
   "Boeing": {
-   "fails": 43,
+   "fails": 44,
    "last_error": "rate-limited/blocked (HTTP 429) by boeing.wd1.myworkdayjobs.com"
   },
   "CrowdStrike": {
-   "fails": 24,
+   "fails": 25,
    "last_error": "rate-limited/blocked (HTTP 429) by crowdstrike.wd5.myworkdayjobs.com"
   },
   "LinkedIn": {
-   "fails": 21,
-   "last_error": "rate-limited/blocked (HTTP 429) by www.linkedin.com - only 20 jobs collected before the block"
-  },
-  "Microsoft": {
-   "fails": 1,
-   "last_error": "rate-limited/blocked (HTTP 429) by apply.careers.microsoft.com"
+   "fails": 22,
+   "last_error": "rate-limited/blocked (HTTP 429) by www.linkedin.com - only 10 jobs collected before the block"
   },
   "Salesforce": {
-   "fails": 23,
+   "fails": 24,
    "last_error": "rate-limited/blocked (HTTP 429) by salesforce.wd12.myworkdayjobs.com"
   },
-  "Starbucks": {
-   "fails": 1,
-   "last_error": "rate-limited/blocked (HTTP 429) by apply.starbucks.com"
-  },
   "T-Mobile": {
-   "fails": 49,
+   "fails": 50,
    "last_error": "rate-limited/blocked (HTTP 429) by tmobile.wd1.myworkdayjobs.com"
   },
   "Zillow": {
-   "fails": 20,
+   "fails": 21,
    "last_error": "rate-limited/blocked (HTTP 429) by zillow.wd5.myworkdayjobs.com"
   }
  },
@@ -1868,7 +1860,6 @@
   "Amazon:10558495": "2026-10-14T19:06:33.226202+00:00",
   "Amazon:10564394": "2026-10-12T19:09:44.943756+00:00",
   "Amazon:10567450": "2026-10-15T16:05:04.783327+00:00",
-  "Amazon:10569926": "2026-10-06T00:09:54.844388+00:00",
   "Amazon:10570016": "2026-10-06T05:10:10.201438+00:00",
   "Amazon:10571385": "2026-10-07T02:47:40.902067+00:00",
   "Amazon:10572068": "2026-10-07T19:06:50.961237+00:00",
@@ -2098,6 +2089,8 @@
   "Amazon:10620634": "2026-12-04T00:34:15.271110+00:00",
   "Amazon:10620677": "2026-12-04T09:09:25.273451+00:00",
   "Amazon:10621228": "2026-12-04T18:08:50.821850+00:00",
+  "Amazon:10621579": "2026-12-05T01:58:53.031757+00:00",
+  "Amazon:10621580": "2026-12-05T01:58:53.031757+00:00",
   "Boeing:JR2026510311": "2026-10-16T17:28:06.731197+00:00",
   "Boeing:JR2026512782": "2026-11-21T00:19:27.173020+00:00",
   "Boeing:JR2026515431": "2026-10-23T14:13:33.243839+00:00",
@@ -2230,6 +2223,7 @@
   "Company boards (Ashby):cohere-d28fbc03-cb09-49da-84b9-e12c16182695": "2026-11-19T04:23:53.000564+00:00",
   "Company boards (Ashby):notion-0d000633-4a69-4dae-ab5f-da19b5ab8cc0": "2026-12-01T22:56:02.782960+00:00",
   "Company boards (Ashby):notion-11ea8ad6-b380-4041-a4cc-40eeccddffef": "2026-11-06T16:12:37.062790+00:00",
+  "Company boards (Ashby):notion-1c58623e-73f8-43c7-a342-1475c2eab7af": "2026-12-05T01:58:53.031757+00:00",
   "Company boards (Ashby):notion-20490f51-73af-402e-b25c-47ee10b9b055": "2026-11-13T16:26:24.658224+00:00",
   "Company boards (Ashby):notion-2598a1ed-5164-40fd-be3a-28aa5e72f083": "2026-12-02T05:09:28.315287+00:00",
   "Company boards (Ashby):notion-3129e7bd-f717-47d3-9fdd-c4df026bbf20": "2026-10-19T19:09:12.441006+00:00",
@@ -2250,7 +2244,6 @@
   "Company boards (Ashby):openai-0cf4a8f4-a57a-494b-aad8-4df8ac096939": "2026-11-20T20:09:09.310045+00:00",
   "Company boards (Ashby):openai-0dc614c9-4eec-475f-b215-5480fe41317a": "2026-11-05T19:50:27.386727+00:00",
   "Company boards (Ashby):openai-0fca3b36-8aaa-491a-be87-09efacfeca5e": "2026-10-29T14:20:05.066021+00:00",
-  "Company boards (Ashby):openai-12d722f9-79da-4d92-a34b-52619146f5da": "2026-10-06T00:09:54.844388+00:00",
   "Company boards (Ashby):openai-1566f1cb-dd46-4753-a8e3-7890c55882a3": "2026-11-20T03:08:25.485477+00:00",
   "Company boards (Ashby):openai-18b4427e-b168-475e-a1e2-92a86c73f0f0": "2026-10-30T19:09:41.703774+00:00",
   "Company boards (Ashby):openai-1a17baf0-8b00-4020-acfa-fd530f20881f": "2026-11-19T23:08:49.947651+00:00",
@@ -2434,7 +2427,6 @@
   "Company boards (Greenhouse):airbnb-8434756": "2026-12-02T17:08:38.040854+00:00",
   "Company boards (Greenhouse):anthropic-5390992008": "2026-10-19T17:09:10.922234+00:00",
   "Company boards (Greenhouse):anthropic-5394780008": "2026-10-07T16:41:18.237442+00:00",
-  "Company boards (Greenhouse):anthropic-5398328008": "2026-10-06T00:09:54.844388+00:00",
   "Company boards (Greenhouse):anthropic-5442842008": "2026-10-13T22:09:24.538281+00:00",
   "Company boards (Greenhouse):anthropic-5443902008": "2026-10-06T21:09:29.745691+00:00",
   "Company boards (Greenhouse):anthropic-5444778008": "2026-10-06T20:09:13.575994+00:00",
@@ -2709,7 +2701,6 @@
   "Company boards (Greenhouse):mongodb-8411524": "2026-11-25T12:09:55.163670+00:00",
   "Company boards (Greenhouse):mongodb-8418031": "2026-12-01T17:09:03.928937+00:00",
   "Company boards (Greenhouse):okta-8246071": "2026-10-06T20:09:13.575994+00:00",
-  "Company boards (Greenhouse):okta-8247018": "2026-10-06T00:09:54.844388+00:00",
   "Company boards (Greenhouse):okta-8248427": "2026-10-20T01:47:30.853418+00:00",
   "Company boards (Greenhouse):okta-8256066": "2026-10-07T16:41:18.237442+00:00",
   "Company boards (Greenhouse):okta-8258400": "2026-10-06T15:09:34.366357+00:00",
@@ -2880,6 +2871,7 @@
   "Company boards (Greenhouse):twitch-8967575002": "2026-12-02T21:08:22.392812+00:00",
   "Company boards (Greenhouse):twitch-8969114002": "2026-12-02T21:08:22.392812+00:00",
   "Company boards (Greenhouse):twitch-8969122002": "2026-12-02T21:08:22.392812+00:00",
+  "Company boards (Lever):hive-12bcbdf4-21b9-42d5-98c5-3c4c945e65ca": "2026-12-05T01:58:53.031757+00:00",
   "Company boards (Lever):hive-26937957-8c78-4835-bc10-bdb3c8d78931": "2026-10-22T18:11:07.015221+00:00",
   "Company boards (Lever):hive-2a9865a6-7673-46ee-807c-113b1eac78f3": "2026-10-22T18:11:07.015221+00:00",
   "Company boards (Lever):hive-2b9ab23d-28e8-4b1a-a22c-b2accaeaba01": "2026-10-22T18:11:07.015221+00:00",
@@ -3158,7 +3150,6 @@
   "LinkedIn:4474489254": "2026-10-19T14:03:20.543143+00:00",
   "LinkedIn:4474522704": "2026-10-25T13:45:27.018289+00:00",
   "LinkedIn:4474539510": "2026-10-25T13:45:27.018289+00:00",
-  "LinkedIn:4474636918": "2026-10-06T01:52:31.710162+00:00",
   "LinkedIn:4474668100": "2026-10-06T05:10:10.201438+00:00",
   "LinkedIn:4474862348": "2026-10-08T23:09:04.285235+00:00",
   "LinkedIn:4474875766": "2026-10-09T03:00:43.290470+00:00",
@@ -3183,8 +3174,6 @@
   "LinkedIn:4475715441": "2026-10-08T05:09:07.746706+00:00",
   "LinkedIn:4475715442": "2026-10-08T05:09:07.746706+00:00",
   "LinkedIn:4475747290": "2026-10-08T05:09:07.746706+00:00",
-  "LinkedIn:4475892670": "2026-10-06T00:09:54.844388+00:00",
-  "LinkedIn:4475897785": "2026-10-06T00:09:54.844388+00:00",
   "LinkedIn:4475979116": "2026-10-09T01:09:46.668444+00:00",
   "LinkedIn:4475993368": "2026-10-08T18:52:59.131833+00:00",
   "LinkedIn:4476001575": "2026-10-12T11:18:44.744142+00:00",
@@ -3193,8 +3182,6 @@
   "LinkedIn:4476038482": "2026-10-14T17:28:21.610702+00:00",
   "LinkedIn:4476051392": "2026-10-13T03:46:36.728560+00:00",
   "LinkedIn:4476075549": "2026-10-12T23:08:47.288403+00:00",
-  "LinkedIn:4476100660": "2026-10-06T00:09:54.844388+00:00",
-  "LinkedIn:4476106052": "2026-10-06T00:09:54.844388+00:00",
   "LinkedIn:4476180585": "2026-10-27T16:19:05.095066+00:00",
   "LinkedIn:4476195031": "2026-10-06T15:09:34.366357+00:00",
   "LinkedIn:4476198010": "2026-10-06T15:09:34.366357+00:00",
@@ -4665,7 +4652,6 @@
   "T-Mobile:REQ372297": "2026-10-23T20:34:49.233535+00:00",
   "T-Mobile:REQ372777": "2026-10-08T18:52:59.131833+00:00",
   "T-Mobile:REQ374442": "2026-10-14T15:09:56.081492+00:00",
-  "T-Mobile:REQ374629": "2026-10-06T01:52:31.710162+00:00",
   "T-Mobile:REQ374677": "2026-11-05T18:09:51.160698+00:00",
   "T-Mobile:REQ374934": "2026-10-22T20:51:49.303795+00:00",
   "T-Mobile:REQ375940": "2026-10-06T23:08:55.375212+00:00",
