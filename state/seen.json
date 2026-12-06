@@ -803,39 +803,31 @@
  ],
  "health": {
   "Adobe": {
-   "fails": 3,
+   "fails": 4,
    "last_error": "rate-limited/blocked (HTTP 429) by adobe.wd5.myworkdayjobs.com"
   },
   "Boeing": {
-   "fails": 11,
+   "fails": 12,
    "last_error": "rate-limited/blocked (HTTP 429) by boeing.wd1.myworkdayjobs.com"
   },
   "CrowdStrike": {
-   "fails": 1,
+   "fails": 2,
    "last_error": "rate-limited/blocked (HTTP 429) by crowdstrike.wd5.myworkdayjobs.com"
   },
   "LinkedIn": {
-   "fails": 36,
-   "last_error": "rate-limited/blocked (HTTP 429) by www.linkedin.com - only 20 jobs collected before the block"
-  },
-  "Microsoft": {
-   "fails": 1,
-   "last_error": "rate-limited/blocked (HTTP 429) by apply.careers.microsoft.com"
+   "fails": 37,
+   "last_error": "rate-limited/blocked (HTTP 429) by www.linkedin.com"
   },
   "Nordstrom": {
-   "fails": 3,
+   "fails": 4,
    "last_error": "rate-limited/blocked (HTTP 429) by nordstrom.wd501.myworkdayjobs.com"
   },
-  "Starbucks": {
-   "fails": 1,
-   "last_error": "rate-limited/blocked (HTTP 429) by apply.starbucks.com"
-  },
   "T-Mobile": {
-   "fails": 3,
+   "fails": 4,
    "last_error": "rate-limited/blocked (HTTP 429) by tmobile.wd1.myworkdayjobs.com"
   },
   "Zillow": {
-   "fails": 1,
+   "fails": 2,
    "last_error": "rate-limited/blocked (HTTP 429) by zillow.wd5.myworkdayjobs.com"
   }
  },
@@ -2908,9 +2900,11 @@
   "Indeed:33335f510d62fa81": "2026-11-20T07:09:20.386736+00:00",
   "Indeed:3495aa78395eb450": "2026-11-20T05:09:15.124352+00:00",
   "Indeed:3b8a1ed61007b4cf": "2026-10-23T06:13:20.388436+00:00",
+  "Indeed:3cdaac6b44fdcba0": "2026-12-06T02:08:47.819840+00:00",
   "Indeed:3f38595dae328810": "2026-11-22T11:08:12.608899+00:00",
   "Indeed:4255f684c2d3f133": "2026-11-11T00:08:50.153493+00:00",
   "Indeed:46c0abb0af4b100b": "2026-11-10T17:48:39.834606+00:00",
+  "Indeed:4c66fa6e7c8bd2be": "2026-12-06T02:08:47.819840+00:00",
   "Indeed:51f32048bde0bfd2": "2026-10-30T20:10:01.686285+00:00",
   "Indeed:5596d3bf3baecf8e": "2026-11-18T16:31:38.243200+00:00",
   "Indeed:5c4bf31c6ecb9ee2": "2026-10-09T00:09:06.497235+00:00",
