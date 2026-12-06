@@ -803,35 +803,27 @@
  ],
  "health": {
   "Adobe": {
-   "fails": 14,
+   "fails": 15,
    "last_error": "rate-limited/blocked (HTTP 429) by adobe.wd5.myworkdayjobs.com"
   },
   "Boeing": {
-   "fails": 22,
+   "fails": 23,
    "last_error": "rate-limited/blocked (HTTP 429) by boeing.wd1.myworkdayjobs.com"
   },
   "CrowdStrike": {
-   "fails": 12,
+   "fails": 13,
    "last_error": "rate-limited/blocked (HTTP 429) by crowdstrike.wd5.myworkdayjobs.com"
   },
   "LinkedIn": {
-   "fails": 47,
-   "last_error": "rate-limited/blocked (HTTP 429) by www.linkedin.com"
+   "fails": 48,
+   "last_error": "rate-limited/blocked (HTTP 429) by www.linkedin.com - only 10 jobs collected before the block"
   },
   "Microsoft": {
-   "fails": 3,
+   "fails": 4,
    "last_error": "rate-limited/blocked (HTTP 429) by apply.careers.microsoft.com"
   },
-  "Nordstrom": {
-   "fails": 1,
-   "last_error": "rate-limited/blocked (HTTP 429) by nordstrom.wd501.myworkdayjobs.com"
-  },
-  "T-Mobile": {
-   "fails": 14,
-   "last_error": "rate-limited/blocked (HTTP 429) by tmobile.wd1.myworkdayjobs.com"
-  },
   "Zillow": {
-   "fails": 12,
+   "fails": 13,
    "last_error": "rate-limited/blocked (HTTP 429) by zillow.wd5.myworkdayjobs.com"
   }
  },
@@ -4591,6 +4583,7 @@
   "T-Mobile:REQ374442": "2026-10-14T15:09:56.081492+00:00",
   "T-Mobile:REQ374677": "2026-11-05T18:09:51.160698+00:00",
   "T-Mobile:REQ374934": "2026-10-22T20:51:49.303795+00:00",
+  "T-Mobile:REQ375940": "2026-12-06T12:09:10.251446+00:00",
   "T-Mobile:REQ376132": "2026-10-14T19:06:33.226202+00:00",
   "T-Mobile:REQ378747": "2026-11-13T23:09:27.753888+00:00",
   "T-Mobile:REQ379133": "2026-11-20T02:41:25.354841+00:00",
