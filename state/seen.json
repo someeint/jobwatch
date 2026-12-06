@@ -803,31 +803,27 @@
  ],
  "health": {
   "Adobe": {
-   "fails": 24,
+   "fails": 25,
    "last_error": "rate-limited/blocked (HTTP 429) by adobe.wd5.myworkdayjobs.com"
   },
-  "Boeing": {
-   "fails": 32,
-   "last_error": "rate-limited/blocked (HTTP 429) by boeing.wd1.myworkdayjobs.com"
-  },
   "CrowdStrike": {
-   "fails": 22,
+   "fails": 23,
    "last_error": "rate-limited/blocked (HTTP 429) by crowdstrike.wd5.myworkdayjobs.com"
   },
   "LinkedIn": {
-   "fails": 57,
+   "fails": 58,
    "last_error": "rate-limited/blocked (HTTP 429) by www.linkedin.com"
   },
-  "Nordstrom": {
+  "Microsoft": {
    "fails": 1,
-   "last_error": "rate-limited/blocked (HTTP 429) by nordstrom.wd501.myworkdayjobs.com"
+   "last_error": "rate-limited/blocked (HTTP 429) by apply.careers.microsoft.com"
   },
   "T-Mobile": {
-   "fails": 9,
+   "fails": 10,
    "last_error": "rate-limited/blocked (HTTP 429) by tmobile.wd1.myworkdayjobs.com"
   },
   "Zillow": {
-   "fails": 5,
+   "fails": 6,
    "last_error": "rate-limited/blocked (HTTP 429) by zillow.wd5.myworkdayjobs.com"
   }
  },
@@ -1864,7 +1860,6 @@
   "Amazon:10558495": "2026-10-14T19:06:33.226202+00:00",
   "Amazon:10564394": "2026-10-12T19:09:44.943756+00:00",
   "Amazon:10567450": "2026-10-15T16:05:04.783327+00:00",
-  "Amazon:10572393": "2026-10-07T20:09:14.842706+00:00",
   "Amazon:10572525": "2026-10-07T21:09:26.560531+00:00",
   "Amazon:10572573": "2026-10-07T21:35:08.199738+00:00",
   "Amazon:10572761": "2026-10-08T01:17:28.797446+00:00",
@@ -2551,7 +2546,6 @@
   "Company boards (Greenhouse):databricks-8958450002": "2026-11-24T10:35:00.012663+00:00",
   "Company boards (Greenhouse):databricks-8969701002": "2026-12-03T17:26:12.751076+00:00",
   "Company boards (Greenhouse):datadog-8226352": "2026-10-20T18:10:11.726414+00:00",
-  "Company boards (Greenhouse):datadog-8238495": "2026-10-07T20:09:14.842706+00:00",
   "Company boards (Greenhouse):datadog-8247250": "2026-10-19T17:09:10.922234+00:00",
   "Company boards (Greenhouse):datadog-8247435": "2026-10-08T14:49:43.189216+00:00",
   "Company boards (Greenhouse):datadog-8268065": "2026-10-15T16:05:04.783327+00:00",
@@ -3046,7 +3040,6 @@
   "LinkedIn:4467809394": "2026-10-12T13:29:23.437019+00:00",
   "LinkedIn:4467859218": "2026-10-09T13:20:32.181115+00:00",
   "LinkedIn:4467916180": "2026-10-30T18:08:58.806463+00:00",
-  "LinkedIn:4467919261": "2026-10-07T20:09:14.842706+00:00",
   "LinkedIn:4467997565": "2026-10-12T06:21:40.457410+00:00",
   "LinkedIn:4468042916": "2026-10-12T10:09:28.915026+00:00",
   "LinkedIn:4468051090": "2026-10-11T18:18:40.637034+00:00",
