@@ -802,28 +802,32 @@
   }
  ],
  "health": {
+  "Adobe": {
+   "fails": 1,
+   "last_error": "rate-limited/blocked (HTTP 429) by adobe.wd5.myworkdayjobs.com"
+  },
   "Boeing": {
-   "fails": 8,
+   "fails": 9,
    "last_error": "rate-limited/blocked (HTTP 429) by boeing.wd1.myworkdayjobs.com"
   },
   "CrowdStrike": {
-   "fails": 36,
+   "fails": 37,
    "last_error": "rate-limited/blocked (HTTP 429) by crowdstrike.wd5.myworkdayjobs.com"
   },
-  "Indeed": {
-   "fails": 11,
-   "last_error": "relay data is 25.9h old (>6h) - Olia's computer/Claude app needs to be online for this to refresh"
-  },
   "LinkedIn": {
-   "fails": 33,
-   "last_error": "rate-limited/blocked (HTTP 429) by www.linkedin.com - only 20 jobs collected before the block"
+   "fails": 34,
+   "last_error": "rate-limited/blocked (HTTP 429) by www.linkedin.com"
   },
-  "Microsoft": {
+  "Nordstrom": {
    "fails": 1,
-   "last_error": "rate-limited/blocked (HTTP 429) by apply.careers.microsoft.com"
+   "last_error": "rate-limited/blocked (HTTP 429) by nordstrom.wd501.myworkdayjobs.com"
+  },
+  "T-Mobile": {
+   "fails": 1,
+   "last_error": "rate-limited/blocked (HTTP 429) by tmobile.wd1.myworkdayjobs.com"
   },
   "Zillow": {
-   "fails": 32,
+   "fails": 33,
    "last_error": "rate-limited/blocked (HTTP 429) by zillow.wd5.myworkdayjobs.com"
   }
  },
@@ -2201,7 +2205,6 @@
   "Boeing:JR2026531177": "2026-12-05T16:08:51.875031+00:00",
   "City of Seattle (gov):5451530": "2026-11-19T16:09:59.091415+00:00",
   "City of Seattle (gov):5467576": "2026-11-05T18:09:51.160698+00:00",
-  "City of Seattle (gov):5507608": "2026-10-06T23:52:55.846499+00:00",
   "City of Seattle (gov):5508974": "2026-10-08T01:17:28.797446+00:00",
   "City of Seattle (gov):5526452": "2026-10-23T07:03:31.616583+00:00",
   "City of Seattle (gov):5527279": "2026-10-23T20:34:49.233535+00:00",
@@ -2422,8 +2425,6 @@
   "Company boards (Greenhouse):anthropic-5390992008": "2026-10-19T17:09:10.922234+00:00",
   "Company boards (Greenhouse):anthropic-5394780008": "2026-10-07T16:41:18.237442+00:00",
   "Company boards (Greenhouse):anthropic-5442842008": "2026-10-13T22:09:24.538281+00:00",
-  "Company boards (Greenhouse):anthropic-5445316008": "2026-10-06T23:52:55.846499+00:00",
-  "Company boards (Greenhouse):anthropic-5445366008": "2026-10-06T23:08:55.375212+00:00",
   "Company boards (Greenhouse):anthropic-5446029008": "2026-10-08T01:17:28.797446+00:00",
   "Company boards (Greenhouse):anthropic-5446607008": "2026-10-09T23:06:20.709021+00:00",
   "Company boards (Greenhouse):anthropic-5447368008": "2026-10-16T14:09:44.625346+00:00",
@@ -3056,7 +3057,6 @@
   "LinkedIn:4464667139": "2026-10-25T13:45:27.018289+00:00",
   "LinkedIn:4464814607": "2026-10-25T00:02:42.689736+00:00",
   "LinkedIn:4464938139": "2026-10-25T13:45:27.018289+00:00",
-  "LinkedIn:4465356246": "2026-10-06T23:52:55.846499+00:00",
   "LinkedIn:4465982787": "2026-10-07T16:41:18.237442+00:00",
   "LinkedIn:4465983987": "2026-10-08T14:49:43.189216+00:00",
   "LinkedIn:4465984813": "2026-10-07T16:41:18.237442+00:00",
@@ -3105,7 +3105,6 @@
   "LinkedIn:4473943279": "2026-10-23T04:52:55.724244+00:00",
   "LinkedIn:4474023263": "2026-10-12T08:36:15.323940+00:00",
   "LinkedIn:4474359623": "2026-10-20T20:10:00.889007+00:00",
-  "LinkedIn:4474419383": "2026-10-06T23:52:55.846499+00:00",
   "LinkedIn:4474460034": "2026-10-07T19:06:50.961237+00:00",
   "LinkedIn:4474462859": "2026-10-07T19:06:50.961237+00:00",
   "LinkedIn:4474489254": "2026-10-19T14:03:20.543143+00:00",
@@ -3113,7 +3112,6 @@
   "LinkedIn:4474539510": "2026-10-25T13:45:27.018289+00:00",
   "LinkedIn:4474862348": "2026-10-08T23:09:04.285235+00:00",
   "LinkedIn:4474875766": "2026-10-09T03:00:43.290470+00:00",
-  "LinkedIn:4475118779": "2026-10-06T23:52:55.846499+00:00",
   "LinkedIn:4475128808": "2026-10-07T02:47:40.902067+00:00",
   "LinkedIn:4475139855": "2026-10-07T02:47:40.902067+00:00",
   "LinkedIn:4475277026": "2026-10-09T23:06:20.709021+00:00",
@@ -3145,7 +3143,6 @@
   "LinkedIn:4476496247": "2026-10-14T17:28:21.610702+00:00",
   "LinkedIn:4476496248": "2026-11-05T10:26:10.858473+00:00",
   "LinkedIn:4476498631": "2026-10-14T01:38:35.698664+00:00",
-  "LinkedIn:4476500712": "2026-10-06T23:52:55.846499+00:00",
   "LinkedIn:4476512598": "2026-10-07T02:47:40.902067+00:00",
   "LinkedIn:4476515516": "2026-10-07T19:06:50.961237+00:00",
   "LinkedIn:4476522855": "2026-10-07T02:47:40.902067+00:00",
@@ -4599,7 +4596,6 @@
   "T-Mobile:REQ374442": "2026-10-14T15:09:56.081492+00:00",
   "T-Mobile:REQ374677": "2026-11-05T18:09:51.160698+00:00",
   "T-Mobile:REQ374934": "2026-10-22T20:51:49.303795+00:00",
-  "T-Mobile:REQ375940": "2026-10-06T23:08:55.375212+00:00",
   "T-Mobile:REQ376132": "2026-10-14T19:06:33.226202+00:00",
   "T-Mobile:REQ378747": "2026-11-13T23:09:27.753888+00:00",
   "T-Mobile:REQ379133": "2026-11-20T02:41:25.354841+00:00",
