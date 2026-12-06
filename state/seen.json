@@ -803,31 +803,35 @@
  ],
  "health": {
   "Adobe": {
-   "fails": 4,
+   "fails": 5,
    "last_error": "rate-limited/blocked (HTTP 429) by adobe.wd5.myworkdayjobs.com"
   },
   "Boeing": {
-   "fails": 12,
+   "fails": 13,
    "last_error": "rate-limited/blocked (HTTP 429) by boeing.wd1.myworkdayjobs.com"
   },
   "CrowdStrike": {
-   "fails": 2,
+   "fails": 3,
    "last_error": "rate-limited/blocked (HTTP 429) by crowdstrike.wd5.myworkdayjobs.com"
   },
   "LinkedIn": {
-   "fails": 37,
+   "fails": 38,
    "last_error": "rate-limited/blocked (HTTP 429) by www.linkedin.com"
   },
+  "Microsoft": {
+   "fails": 1,
+   "last_error": "rate-limited/blocked (HTTP 429) by apply.careers.microsoft.com"
+  },
   "Nordstrom": {
-   "fails": 4,
+   "fails": 5,
    "last_error": "rate-limited/blocked (HTTP 429) by nordstrom.wd501.myworkdayjobs.com"
   },
   "T-Mobile": {
-   "fails": 4,
+   "fails": 5,
    "last_error": "rate-limited/blocked (HTTP 429) by tmobile.wd1.myworkdayjobs.com"
   },
   "Zillow": {
-   "fails": 2,
+   "fails": 3,
    "last_error": "rate-limited/blocked (HTTP 429) by zillow.wd5.myworkdayjobs.com"
   }
  },
@@ -1864,7 +1868,6 @@
   "Amazon:10558495": "2026-10-14T19:06:33.226202+00:00",
   "Amazon:10564394": "2026-10-12T19:09:44.943756+00:00",
   "Amazon:10567450": "2026-10-15T16:05:04.783327+00:00",
-  "Amazon:10571385": "2026-10-07T02:47:40.902067+00:00",
   "Amazon:10572068": "2026-10-07T19:06:50.961237+00:00",
   "Amazon:10572070": "2026-10-07T19:06:50.961237+00:00",
   "Amazon:10572081": "2026-10-07T19:06:50.961237+00:00",
@@ -2868,7 +2871,6 @@
   "Company boards (Lever):zoox-9794061d-dde9-42d1-996a-8e21d5ac2433": "2026-11-24T15:44:35.826403+00:00",
   "Company boards (Lever):zoox-9e5326f4-d879-465f-8118-4584b1ba6018": "2026-11-06T20:08:47.896499+00:00",
   "Company boards (Lever):zoox-a5483274-c09e-4338-b2e4-cf0b373655d1": "2026-11-05T22:08:26.613248+00:00",
-  "Company boards (Lever):zoox-a83974b3-444c-40f2-9551-12c3414be6a7": "2026-10-07T02:47:40.902067+00:00",
   "Company boards (Lever):zoox-aee9fb25-2129-4bf8-9d59-65e71ecba5cb": "2026-10-18T19:15:27.915907+00:00",
   "Company boards (Lever):zoox-ccddfb39-ba95-485c-b18e-b9c3cb08dcec": "2026-10-21T00:10:36.337647+00:00",
   "Company boards (Lever):zoox-d5926930-cbe2-4cfc-b0a1-d2e8ea54e398": "2026-11-23T18:29:04.827582+00:00",
@@ -3115,8 +3117,6 @@
   "LinkedIn:4474539510": "2026-10-25T13:45:27.018289+00:00",
   "LinkedIn:4474862348": "2026-10-08T23:09:04.285235+00:00",
   "LinkedIn:4474875766": "2026-10-09T03:00:43.290470+00:00",
-  "LinkedIn:4475128808": "2026-10-07T02:47:40.902067+00:00",
-  "LinkedIn:4475139855": "2026-10-07T02:47:40.902067+00:00",
   "LinkedIn:4475277026": "2026-10-09T23:06:20.709021+00:00",
   "LinkedIn:4475485752": "2026-10-07T21:09:26.560531+00:00",
   "LinkedIn:4475621607": "2026-10-12T11:18:44.744142+00:00",
@@ -3146,11 +3146,8 @@
   "LinkedIn:4476496247": "2026-10-14T17:28:21.610702+00:00",
   "LinkedIn:4476496248": "2026-11-05T10:26:10.858473+00:00",
   "LinkedIn:4476498631": "2026-10-14T01:38:35.698664+00:00",
-  "LinkedIn:4476512598": "2026-10-07T02:47:40.902067+00:00",
   "LinkedIn:4476515516": "2026-10-07T19:06:50.961237+00:00",
-  "LinkedIn:4476522855": "2026-10-07T02:47:40.902067+00:00",
   "LinkedIn:4476525233": "2026-10-08T21:10:48.498897+00:00",
-  "LinkedIn:4476526728": "2026-10-07T02:47:40.902067+00:00",
   "LinkedIn:4476552625": "2026-10-07T09:22:56.318458+00:00",
   "LinkedIn:4476553615": "2026-10-07T09:22:56.318458+00:00",
   "LinkedIn:4476599957": "2026-10-29T14:20:05.066021+00:00",
@@ -4273,7 +4270,6 @@
   "Microsoft:1970393557021845": "2026-10-20T18:10:11.726414+00:00",
   "Microsoft:1970393557022454": "2026-10-07T21:09:26.560531+00:00",
   "Microsoft:1970393557022498": "2026-10-13T22:09:24.538281+00:00",
-  "Microsoft:1970393557023048": "2026-10-07T02:47:40.902067+00:00",
   "Microsoft:1970393557023087": "2026-10-07T16:41:18.237442+00:00",
   "Microsoft:1970393557023140": "2026-10-08T19:09:01.291512+00:00",
   "Microsoft:1970393557024804": "2026-10-14T20:53:02.374355+00:00",
