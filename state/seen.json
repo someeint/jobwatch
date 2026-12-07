@@ -1,10 +1,6 @@
 {
  "alerts": [
   {
-   "s": 78,
-   "t": "2026-09-30T15:09:05.432295+00:00"
-  },
-  {
    "s": 77,
    "t": "2026-09-30T15:09:05.432295+00:00"
   },
@@ -799,35 +795,55 @@
   {
    "s": 78,
    "t": "2026-12-07T15:41:37.158126+00:00"
+  },
+  {
+   "s": 76,
+   "t": "2026-12-07T23:08:19.444402+00:00"
   }
  ],
  "health": {
   "Adobe": {
-   "fails": 1,
+   "fails": 2,
    "last_error": "rate-limited/blocked (HTTP 429) by adobe.wd5.myworkdayjobs.com"
   },
   "Boeing": {
-   "fails": 14,
+   "fails": 15,
    "last_error": "rate-limited/blocked (HTTP 429) by boeing.wd1.myworkdayjobs.com"
   },
+  "City of Seattle (gov)": {
+   "fails": 1,
+   "last_error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=seattle&sort=PostingDate&isDescendingSort=true&page=1 (Caused by"
+  },
+  "City of Tacoma (gov)": {
+   "fails": 1,
+   "last_error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=tacoma&sort=PostingDate&isDescendingSort=true&page=1 (Caused by "
+  },
   "CrowdStrike": {
-   "fails": 4,
+   "fails": 5,
    "last_error": "rate-limited/blocked (HTTP 429) by crowdstrike.wd5.myworkdayjobs.com"
   },
-  "LinkedIn": {
-   "fails": 72,
-   "last_error": "rate-limited/blocked (HTTP 429) by www.linkedin.com - only 10 jobs collected before the block"
-  },
-  "Starbucks": {
+  "King County (gov)": {
    "fails": 1,
-   "last_error": "rate-limited/blocked (HTTP 429) by apply.starbucks.com"
+   "last_error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=kingcounty&sort=PostingDate&isDescendingSort=true&page=1 (Caused"
+  },
+  "LinkedIn": {
+   "fails": 73,
+   "last_error": "rate-limited/blocked (HTTP 429) by www.linkedin.com"
+  },
+  "Nordstrom": {
+   "fails": 1,
+   "last_error": "rate-limited/blocked (HTTP 429) by nordstrom.wd501.myworkdayjobs.com"
+  },
+  "Snohomish County (gov)": {
+   "fails": 1,
+   "last_error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=snohomish&sort=PostingDate&isDescendingSort=true&page=1 (Caused "
   },
   "T-Mobile": {
-   "fails": 24,
+   "fails": 25,
    "last_error": "rate-limited/blocked (HTTP 429) by tmobile.wd1.myworkdayjobs.com"
   },
   "Zillow": {
-   "fails": 20,
+   "fails": 21,
    "last_error": "rate-limited/blocked (HTTP 429) by zillow.wd5.myworkdayjobs.com"
   }
  },
@@ -1283,6 +1299,7 @@
   "Company boards (Greenhouse):dropbox-8411603": "2026-12-04T00:34:15.271110+00:00",
   "Company boards (Greenhouse):dropbox-8430006": "2026-12-02T15:41:22.050190+00:00",
   "Company boards (Greenhouse):gitlab-8907028002": "2026-10-22T01:56:36.745076+00:00",
+  "Company boards (Greenhouse):gitlab-8974092002": "2026-12-07T23:08:19.444402+00:00",
   "Company boards (Greenhouse):instacart-8205692": "2026-09-20T01:42:03.941384+00:00",
   "Company boards (Greenhouse):instacart-8249751": "2026-10-02T19:09:02.722183+00:00",
   "Company boards (Greenhouse):instacart-8443065": "2026-12-03T19:22:27.375561+00:00",
@@ -1716,6 +1733,7 @@
   "c2403bf4e11d1ef2": "2026-09-26T14:33:23.963059+00:00",
   "c27400d2435997f1": "2026-09-19T18:31:08.637985+00:00",
   "c2a55655b35d1530": "2026-09-19T18:31:08.637985+00:00",
+  "c332582389375ab5": "2026-12-07T23:08:19.444402+00:00",
   "c3627438025ba49a": "2026-11-03T20:09:14.296688+00:00",
   "c413d25c00261aed": "2026-09-21T19:34:41.546264+00:00",
   "c5dcdd963751d8b3": "2026-10-26T20:08:47.006004+00:00",
@@ -2090,6 +2108,7 @@
   "Amazon:10621652": "2026-12-06T07:08:39.493143+00:00",
   "Amazon:10622235": "2026-12-07T18:09:40.342501+00:00",
   "Amazon:10622615": "2026-12-07T21:08:43.286225+00:00",
+  "Amazon:10622716": "2026-12-07T23:08:19.444402+00:00",
   "Boeing:JR2026510311": "2026-10-16T17:28:06.731197+00:00",
   "Boeing:JR2026512782": "2026-11-21T00:19:27.173020+00:00",
   "Boeing:JR2026515431": "2026-10-23T14:13:33.243839+00:00",
@@ -2125,7 +2144,6 @@
   "Boeing:JR2026525628": "2026-11-19T01:08:34.533398+00:00",
   "Boeing:JR2026525650": "2026-11-03T22:09:07.629550+00:00",
   "Boeing:JR2026525822": "2026-11-04T22:51:38.774403+00:00",
-  "Boeing:JR2026525865": "2026-10-08T22:09:41.079857+00:00",
   "Boeing:JR2026525880": "2026-11-13T18:09:39.962995+00:00",
   "Boeing:JR2026525947": "2026-10-20T19:10:30.498097+00:00",
   "Boeing:JR2026526022": "2026-10-29T20:10:38.298445+00:00",
@@ -2614,6 +2632,7 @@
   "Company boards (Greenhouse):instacart-8412535": "2026-11-23T22:08:44.730325+00:00",
   "Company boards (Greenhouse):instacart-8443067": "2026-12-03T19:22:27.375561+00:00",
   "Company boards (Greenhouse):instacart-8444238": "2026-12-04T00:34:15.271110+00:00",
+  "Company boards (Greenhouse):instacart-8458414": "2026-12-07T23:08:19.444402+00:00",
   "Company boards (Greenhouse):lyft-8900191002": "2026-10-20T20:40:42.562556+00:00",
   "Company boards (Greenhouse):lyft-8900349002": "2026-10-20T20:40:42.562556+00:00",
   "Company boards (Greenhouse):lyft-8902977002": "2026-10-21T15:43:38.436536+00:00",
@@ -2630,6 +2649,7 @@
   "Company boards (Greenhouse):lyft-8948773002": "2026-11-17T20:09:09.655155+00:00",
   "Company boards (Greenhouse):lyft-8948820002": "2026-11-18T20:08:59.124149+00:00",
   "Company boards (Greenhouse):lyft-8952093002": "2026-11-19T21:09:10.238247+00:00",
+  "Company boards (Greenhouse):lyft-8971621002": "2026-12-07T23:08:19.444402+00:00",
   "Company boards (Greenhouse):lyft-8971623002": "2026-12-04T17:24:01.250544+00:00",
   "Company boards (Greenhouse):lyft-8971627002": "2026-12-07T19:08:00.440557+00:00",
   "Company boards (Greenhouse):lyft-8971629002": "2026-12-04T09:09:25.273451+00:00",
@@ -2709,6 +2729,7 @@
   "Company boards (Greenhouse):reddit-8337323": "2026-11-05T02:54:28.200176+00:00",
   "Company boards (Greenhouse):reddit-8404171": "2026-12-02T21:08:22.392812+00:00",
   "Company boards (Greenhouse):reddit-8404176": "2026-12-02T21:08:22.392812+00:00",
+  "Company boards (Greenhouse):reddit-8411902": "2026-12-07T23:08:19.444402+00:00",
   "Company boards (Greenhouse):reddit-8417622": "2026-11-30T21:08:32.243481+00:00",
   "Company boards (Greenhouse):reddit-8441378": "2026-12-03T17:26:12.751076+00:00",
   "Company boards (Greenhouse):reddit-8456475": "2026-12-07T15:41:37.158126+00:00",
@@ -4484,6 +4505,7 @@
   "Salesforce:JR369892": "2026-12-05T10:21:20.545089+00:00",
   "Salesforce:JR370016": "2026-12-05T10:21:20.545089+00:00",
   "Salesforce:JR370070": "2026-12-02T17:08:38.040854+00:00",
+  "Salesforce:JR370341": "2026-12-07T23:08:19.444402+00:00",
   "Salesforce:JR370485": "2026-12-05T10:21:20.545089+00:00",
   "Salesforce:JR370559": "2026-12-05T10:21:20.545089+00:00",
   "Starbucks:481081088872": "2026-10-09T03:00:43.290470+00:00",
