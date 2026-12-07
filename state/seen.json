@@ -803,27 +803,35 @@
  ],
  "health": {
   "Adobe": {
-   "fails": 33,
+   "fails": 34,
    "last_error": "rate-limited/blocked (HTTP 429) by adobe.wd5.myworkdayjobs.com"
   },
   "Boeing": {
-   "fails": 8,
+   "fails": 9,
    "last_error": "rate-limited/blocked (HTTP 429) by boeing.wd1.myworkdayjobs.com"
   },
-  "Indeed": {
+  "CrowdStrike": {
    "fails": 1,
-   "last_error": "relay data is 14.5h old (>6h) - Olia's computer/Claude app needs to be online for this to refresh"
+   "last_error": "rate-limited/blocked (HTTP 429) by crowdstrike.wd5.myworkdayjobs.com"
+  },
+  "Indeed": {
+   "fails": 2,
+   "last_error": "relay data is 15.8h old (>6h) - Olia's computer/Claude app needs to be online for this to refresh"
   },
   "LinkedIn": {
-   "fails": 66,
-   "last_error": "rate-limited/blocked (HTTP 429) by www.linkedin.com"
+   "fails": 67,
+   "last_error": "rate-limited/blocked (HTTP 429) by www.linkedin.com - only 10 jobs collected before the block"
+  },
+  "Nordstrom": {
+   "fails": 1,
+   "last_error": "rate-limited/blocked (HTTP 429) by nordstrom.wd501.myworkdayjobs.com"
   },
   "T-Mobile": {
-   "fails": 18,
+   "fails": 19,
    "last_error": "rate-limited/blocked (HTTP 429) by tmobile.wd1.myworkdayjobs.com"
   },
   "Zillow": {
-   "fails": 14,
+   "fails": 15,
    "last_error": "rate-limited/blocked (HTTP 429) by zillow.wd5.myworkdayjobs.com"
   }
  },
@@ -2349,6 +2357,7 @@
   "Company boards (Ashby):snowflake-0f4d6a2f-f88c-4cdf-9994-bd138413301c": "2026-10-16T20:09:53.312802+00:00",
   "Company boards (Ashby):snowflake-1817e4bb-be4a-45ac-8a9f-60b314f0962a": "2026-11-11T19:09:56.521236+00:00",
   "Company boards (Ashby):snowflake-2c1ede0e-02c9-4f74-b084-fc1f5ccd83e2": "2026-10-14T19:06:33.226202+00:00",
+  "Company boards (Ashby):snowflake-2c400fc5-2a0b-44ae-a6ab-501bb942f50f": "2026-12-07T16:57:50.703181+00:00",
   "Company boards (Ashby):snowflake-34f83a57-280d-4ee6-9f99-bcc06d8ab4ea": "2026-11-06T19:09:34.476156+00:00",
   "Company boards (Ashby):snowflake-68da37c5-7a00-4ddb-810b-63954efb1ed6": "2026-10-15T16:05:04.783327+00:00",
   "Company boards (Ashby):snowflake-6a3ddb3d-916e-4d67-ab69-246d4e74cd2b": "2026-10-28T00:05:07.188381+00:00",
@@ -2675,6 +2684,7 @@
   "Company boards (Greenhouse):okta-8351028": "2026-11-04T23:08:42.321866+00:00",
   "Company boards (Greenhouse):okta-8351037": "2026-11-10T18:09:30.210296+00:00",
   "Company boards (Greenhouse):okta-8379112": "2026-11-30T14:58:39.142617+00:00",
+  "Company boards (Greenhouse):okta-8411878": "2026-12-07T16:57:50.703181+00:00",
   "Company boards (Greenhouse):okta-8430603": "2026-12-02T22:09:07.162678+00:00",
   "Company boards (Greenhouse):okta-8431497": "2026-12-02T21:43:21.097104+00:00",
   "Company boards (Greenhouse):okta-8431566": "2026-12-01T19:08:54.702773+00:00",
@@ -2786,6 +2796,7 @@
   "Company boards (Greenhouse):stripe-8421413": "2026-11-27T21:08:56.257123+00:00",
   "Company boards (Greenhouse):stripe-8431441": "2026-12-04T19:19:37.366476+00:00",
   "Company boards (Greenhouse):stripe-8435342": "2026-12-02T00:19:11.977447+00:00",
+  "Company boards (Greenhouse):stripe-8439330": "2026-12-07T16:57:50.703181+00:00",
   "Company boards (Greenhouse):stripe-8440260": "2026-12-03T17:26:12.751076+00:00",
   "Company boards (Greenhouse):toast-8246146": "2026-10-09T20:10:23.691425+00:00",
   "Company boards (Greenhouse):toast-8259263": "2026-10-21T22:08:35.999291+00:00",
@@ -4482,6 +4493,7 @@
   "Salesforce:JR369643": "2026-11-30T23:09:03.640082+00:00",
   "Salesforce:JR369756": "2026-11-30T23:09:03.640082+00:00",
   "Salesforce:JR369787": "2026-11-30T23:09:03.640082+00:00",
+  "Salesforce:JR369798": "2026-12-07T16:57:50.703181+00:00",
   "Salesforce:JR369892": "2026-12-05T10:21:20.545089+00:00",
   "Salesforce:JR370016": "2026-12-05T10:21:20.545089+00:00",
   "Salesforce:JR370070": "2026-12-02T17:08:38.040854+00:00",
