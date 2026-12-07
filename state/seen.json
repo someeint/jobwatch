@@ -803,35 +803,31 @@
  ],
  "health": {
   "Adobe": {
-   "fails": 36,
+   "fails": 37,
    "last_error": "rate-limited/blocked (HTTP 429) by adobe.wd5.myworkdayjobs.com"
   },
   "Boeing": {
-   "fails": 11,
+   "fails": 12,
    "last_error": "rate-limited/blocked (HTTP 429) by boeing.wd1.myworkdayjobs.com"
   },
   "CrowdStrike": {
-   "fails": 1,
+   "fails": 2,
    "last_error": "rate-limited/blocked (HTTP 429) by crowdstrike.wd5.myworkdayjobs.com"
   },
-  "Indeed": {
-   "fails": 4,
-   "last_error": "relay data is 17.9h old (>6h) - Olia's computer/Claude app needs to be online for this to refresh"
-  },
   "LinkedIn": {
-   "fails": 69,
+   "fails": 70,
    "last_error": "rate-limited/blocked (HTTP 429) by www.linkedin.com - only 10 jobs collected before the block"
   },
-  "Nordstrom": {
+  "Microsoft": {
    "fails": 1,
-   "last_error": "rate-limited/blocked (HTTP 429) by nordstrom.wd501.myworkdayjobs.com"
+   "last_error": "rate-limited/blocked (HTTP 429) by apply.careers.microsoft.com"
   },
   "T-Mobile": {
-   "fails": 21,
+   "fails": 22,
    "last_error": "rate-limited/blocked (HTTP 429) by tmobile.wd1.myworkdayjobs.com"
   },
   "Zillow": {
-   "fails": 17,
+   "fails": 18,
    "last_error": "rate-limited/blocked (HTTP 429) by zillow.wd5.myworkdayjobs.com"
   }
  },
@@ -1865,7 +1861,6 @@
   "Adobe:R173828": "2026-12-02T17:08:38.040854+00:00",
   "Adobe:R173871": "2026-12-03T21:38:51.714931+00:00",
   "Alaska Air Group:AC1571A1EC3C4113818FB2E12BA8D3EF": "2026-11-12T20:09:24.610500+00:00",
-  "Amazon:10551350": "2026-10-08T19:09:01.291512+00:00",
   "Amazon:10558493": "2026-10-14T19:06:33.226202+00:00",
   "Amazon:10558495": "2026-10-14T19:06:33.226202+00:00",
   "Amazon:10564394": "2026-10-12T19:09:44.943756+00:00",
@@ -2286,6 +2281,7 @@
   "Company boards (Ashby):openai-6ebd3534-d65b-4d90-ba96-6a54de31409d": "2026-10-29T21:12:49.428006+00:00",
   "Company boards (Ashby):openai-70eba6e4-73e0-4cf9-a0d5-e49caeca9d7b": "2026-11-19T04:23:53.000564+00:00",
   "Company boards (Ashby):openai-73a111f9-e83d-4cce-9148-2a32ccf1d251": "2026-11-04T17:36:19.849810+00:00",
+  "Company boards (Ashby):openai-76583c87-78ea-4886-906d-81b0a9c05bfe": "2026-12-07T20:08:25.016859+00:00",
   "Company boards (Ashby):openai-76709e27-2fe8-4930-ac87-76a8ef484a67": "2026-11-24T17:06:00.336106+00:00",
   "Company boards (Ashby):openai-78822bd3-039e-4eb6-8957-75bc86e6c341": "2026-11-24T05:58:35.228423+00:00",
   "Company boards (Ashby):openai-7b70517d-8c96-4c4a-8e4a-37859cf68747": "2026-10-27T23:10:50.594432+00:00",
@@ -2980,6 +2976,7 @@
   "LinkedIn:4455908300": "2026-12-04T19:19:37.366476+00:00",
   "LinkedIn:4455909895": "2026-10-24T14:51:29.462787+00:00",
   "LinkedIn:4455918806": "2026-11-15T23:08:41.373598+00:00",
+  "LinkedIn:4455921289": "2026-12-07T20:08:25.016859+00:00",
   "LinkedIn:4455938416": "2026-12-06T14:08:57.632960+00:00",
   "LinkedIn:4455942968": "2026-11-20T10:30:17.846870+00:00",
   "LinkedIn:4455996184": "2026-10-25T04:28:26.178242+00:00",
@@ -4183,7 +4180,6 @@
   "Microsoft:1970393556945411": "2026-11-03T22:27:00.143094+00:00",
   "Microsoft:1970393556956273": "2026-10-24T01:50:30.312822+00:00",
   "Microsoft:1970393556978143": "2026-10-16T18:26:28.839702+00:00",
-  "Microsoft:1970393556978171": "2026-10-08T19:09:01.291512+00:00",
   "Microsoft:1970393556981108": "2026-10-09T05:09:13.163967+00:00",
   "Microsoft:1970393556982012": "2026-10-28T17:18:13.210720+00:00",
   "Microsoft:1970393556984084": "2026-11-30T20:09:35.840928+00:00",
@@ -4194,7 +4190,6 @@
   "Microsoft:1970393557016409": "2026-10-12T22:10:17.785465+00:00",
   "Microsoft:1970393557021845": "2026-10-20T18:10:11.726414+00:00",
   "Microsoft:1970393557022498": "2026-10-13T22:09:24.538281+00:00",
-  "Microsoft:1970393557023140": "2026-10-08T19:09:01.291512+00:00",
   "Microsoft:1970393557024804": "2026-10-14T20:53:02.374355+00:00",
   "Microsoft:1970393557024891": "2026-10-20T01:47:30.853418+00:00",
   "Microsoft:1970393557025691": "2026-10-14T04:08:45.519736+00:00",
@@ -4282,7 +4277,6 @@
   "Microsoft:1970393557130722": "2026-12-07T19:08:00.440557+00:00",
   "Nordstrom:R-872034": "2026-10-28T17:18:13.210720+00:00",
   "Nordstrom:R-885233": "2026-10-08T21:10:48.498897+00:00",
-  "Nordstrom:R-885254": "2026-10-08T19:09:01.291512+00:00",
   "Nordstrom:R-886450": "2026-10-12T21:10:32.370165+00:00",
   "Nordstrom:R-886720": "2026-10-12T22:10:17.785465+00:00",
   "Nordstrom:R-886831": "2026-10-14T13:57:32.909364+00:00",
@@ -4356,6 +4350,7 @@
   "Salesforce:JR363268": "2026-10-15T19:08:30.526361+00:00",
   "Salesforce:JR363337": "2026-10-09T06:17:43.822286+00:00",
   "Salesforce:JR363422": "2026-10-20T15:48:08.656395+00:00",
+  "Salesforce:JR363434": "2026-12-07T20:08:25.016859+00:00",
   "Salesforce:JR363488": "2026-10-14T20:53:02.374355+00:00",
   "Salesforce:JR363491": "2026-10-13T15:09:34.606892+00:00",
   "Salesforce:JR363583": "2026-10-20T15:48:08.656395+00:00",
