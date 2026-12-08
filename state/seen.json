@@ -803,35 +803,27 @@
  ],
  "health": {
   "Adobe": {
-   "fails": 8,
+   "fails": 9,
    "last_error": "rate-limited/blocked (HTTP 429) by adobe.wd5.myworkdayjobs.com"
   },
   "Boeing": {
-   "fails": 4,
+   "fails": 5,
    "last_error": "rate-limited/blocked (HTTP 429) by boeing.wd1.myworkdayjobs.com"
   },
   "CrowdStrike": {
-   "fails": 15,
+   "fails": 16,
    "last_error": "rate-limited/blocked (HTTP 429) by crowdstrike.wd5.myworkdayjobs.com"
   },
   "LinkedIn": {
-   "fails": 83,
-   "last_error": "rate-limited/blocked (HTTP 429) by www.linkedin.com - only 10 jobs collected before the block"
-  },
-  "Nordstrom": {
-   "fails": 2,
-   "last_error": "rate-limited/blocked (HTTP 429) by nordstrom.wd501.myworkdayjobs.com"
-  },
-  "Starbucks": {
-   "fails": 1,
-   "last_error": "rate-limited/blocked (HTTP 429) by apply.starbucks.com"
+   "fails": 84,
+   "last_error": "rate-limited/blocked (HTTP 429) by www.linkedin.com"
   },
   "T-Mobile": {
-   "fails": 35,
+   "fails": 36,
    "last_error": "rate-limited/blocked (HTTP 429) by tmobile.wd1.myworkdayjobs.com"
   },
   "Zillow": {
-   "fails": 31,
+   "fails": 32,
    "last_error": "rate-limited/blocked (HTTP 429) by zillow.wd5.myworkdayjobs.com"
   }
  },
@@ -2320,6 +2312,7 @@
   "Company boards (Ashby):openai-8d332d03-1f38-40e3-85be-b4c99231a896": "2026-11-03T20:09:14.296688+00:00",
   "Company boards (Ashby):openai-8f2d7c1e-7a76-4145-9a9d-b71a12ef9ad4": "2026-11-10T04:35:55.750448+00:00",
   "Company boards (Ashby):openai-8fb1615c-34bf-47c4-a1d1-b7b2f836bbd3": "2026-11-05T02:54:28.200176+00:00",
+  "Company boards (Ashby):openai-95e2b31d-8b07-4b66-8e17-8204743447f2": "2026-12-08T19:08:19.537171+00:00",
   "Company boards (Ashby):openai-970e547c-5eda-4ab3-8a4d-c080a18eb4ac": "2026-11-20T19:53:41.456357+00:00",
   "Company boards (Ashby):openai-9747412d-a23d-48ba-bddd-ad1247c360f5": "2026-10-09T21:10:49.319537+00:00",
   "Company boards (Ashby):openai-98cdff28-940d-48e8-b1d7-a0df38dd16d8": "2026-10-27T20:10:20.041652+00:00",
