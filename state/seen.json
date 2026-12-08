@@ -1,10 +1,6 @@
 {
  "alerts": [
   {
-   "s": 81,
-   "t": "2026-10-01T19:08:49.260098+00:00"
-  },
-  {
    "s": 76,
    "t": "2026-10-01T19:08:49.260098+00:00"
   },
@@ -799,31 +795,35 @@
   {
    "s": 76,
    "t": "2026-12-08T18:46:19.630031+00:00"
+  },
+  {
+   "s": 83,
+   "t": "2026-12-08T20:08:15.632994+00:00"
   }
  ],
  "health": {
   "Adobe": {
-   "fails": 9,
+   "fails": 10,
    "last_error": "rate-limited/blocked (HTTP 429) by adobe.wd5.myworkdayjobs.com"
   },
   "Boeing": {
-   "fails": 5,
+   "fails": 6,
    "last_error": "rate-limited/blocked (HTTP 429) by boeing.wd1.myworkdayjobs.com"
   },
   "CrowdStrike": {
-   "fails": 16,
+   "fails": 17,
    "last_error": "rate-limited/blocked (HTTP 429) by crowdstrike.wd5.myworkdayjobs.com"
   },
   "LinkedIn": {
-   "fails": 84,
-   "last_error": "rate-limited/blocked (HTTP 429) by www.linkedin.com"
+   "fails": 85,
+   "last_error": "rate-limited/blocked (HTTP 429) by www.linkedin.com - only 20 jobs collected before the block"
   },
   "T-Mobile": {
-   "fails": 36,
+   "fails": 37,
    "last_error": "rate-limited/blocked (HTTP 429) by tmobile.wd1.myworkdayjobs.com"
   },
   "Zillow": {
-   "fails": 32,
+   "fails": 33,
    "last_error": "rate-limited/blocked (HTTP 429) by zillow.wd5.myworkdayjobs.com"
   }
  },
@@ -1106,6 +1106,7 @@
   "9a04f5b8f726cae2": "2026-10-30T19:09:41.703774+00:00",
   "9a0fbb453ad7c422": "2026-09-19T18:31:08.637985+00:00",
   "9aba9453317b203e": "2026-09-19T18:31:08.637985+00:00",
+  "9b5e0177e23dcc56": "2026-12-08T20:08:15.632994+00:00",
   "9baf9658b1fa43fd": "2026-10-02T00:11:05.693902+00:00",
   "9c86118925fd2ed9": "2026-09-19T18:31:08.637985+00:00",
   "9d8a9a5669f705d9": "2026-09-19T18:31:08.637985+00:00",
@@ -1585,6 +1586,7 @@
   "LinkedIn:4498907149": "2026-12-05T19:08:23.193846+00:00",
   "LinkedIn:4499476414": "2026-12-08T15:08:28.907072+00:00",
   "LinkedIn:4500007633": "2026-12-08T17:08:47.419717+00:00",
+  "LinkedIn:4500022080": "2026-12-08T20:08:15.632994+00:00",
   "Microsoft:1970393556924491": "2026-10-05T23:08:42.174848+00:00",
   "Microsoft:1970393556929416": "2026-09-19T18:31:08.637985+00:00",
   "Microsoft:1970393556941469": "2026-09-19T18:31:08.637985+00:00",
@@ -2734,6 +2736,7 @@
   "Company boards (Greenhouse):reddit-8404176": "2026-12-02T21:08:22.392812+00:00",
   "Company boards (Greenhouse):reddit-8411902": "2026-12-07T23:08:19.444402+00:00",
   "Company boards (Greenhouse):reddit-8414916": "2026-12-08T17:08:47.419717+00:00",
+  "Company boards (Greenhouse):reddit-8415027": "2026-12-08T20:08:15.632994+00:00",
   "Company boards (Greenhouse):reddit-8417622": "2026-11-30T21:08:32.243481+00:00",
   "Company boards (Greenhouse):reddit-8434657": "2026-12-08T17:08:47.419717+00:00",
   "Company boards (Greenhouse):reddit-8441378": "2026-12-03T17:26:12.751076+00:00",
