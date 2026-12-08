@@ -803,23 +803,35 @@
  ],
  "health": {
   "Adobe": {
-   "fails": 11,
+   "fails": 12,
    "last_error": "rate-limited/blocked (HTTP 429) by adobe.wd5.myworkdayjobs.com"
   },
   "Boeing": {
-   "fails": 7,
+   "fails": 8,
    "last_error": "rate-limited/blocked (HTTP 429) by boeing.wd1.myworkdayjobs.com"
   },
+  "CrowdStrike": {
+   "fails": 1,
+   "last_error": "rate-limited/blocked (HTTP 429) by crowdstrike.wd5.myworkdayjobs.com"
+  },
   "LinkedIn": {
-   "fails": 86,
-   "last_error": "rate-limited/blocked (HTTP 429) by www.linkedin.com - only 20 jobs collected before the block"
+   "fails": 87,
+   "last_error": "rate-limited/blocked (HTTP 429) by www.linkedin.com"
+  },
+  "Microsoft": {
+   "fails": 1,
+   "last_error": "rate-limited/blocked (HTTP 429) by apply.careers.microsoft.com"
+  },
+  "Starbucks": {
+   "fails": 1,
+   "last_error": "rate-limited/blocked (HTTP 429) by apply.starbucks.com"
   },
   "T-Mobile": {
-   "fails": 38,
+   "fails": 39,
    "last_error": "rate-limited/blocked (HTTP 429) by tmobile.wd1.myworkdayjobs.com"
   },
   "Zillow": {
-   "fails": 34,
+   "fails": 35,
    "last_error": "rate-limited/blocked (HTTP 429) by zillow.wd5.myworkdayjobs.com"
   }
  },
@@ -2289,7 +2301,6 @@
   "Company boards (Ashby):openai-609cb338-a168-42c1-8e77-5837826136b1": "2026-10-22T19:09:14.663053+00:00",
   "Company boards (Ashby):openai-616ef2ce-3790-432d-9a6d-32abb2f52ff9": "2026-10-15T18:41:25.302041+00:00",
   "Company boards (Ashby):openai-646bf721-c634-4863-ae3c-35e56701d9e0": "2026-11-04T16:09:50.571524+00:00",
-  "Company boards (Ashby):openai-66b7c776-aa50-4e86-aec1-5c8e07868522": "2026-10-09T21:10:49.319537+00:00",
   "Company boards (Ashby):openai-680833a1-01e4-4689-917c-71a4f00ff86c": "2026-11-12T22:09:40.539572+00:00",
   "Company boards (Ashby):openai-681d205f-5b03-4d4d-a024-5ae7815bfde5": "2026-11-10T19:12:34.667575+00:00",
   "Company boards (Ashby):openai-695f73a5-00f5-416a-8939-78571263819b": "2026-11-14T05:16:14.084710+00:00",
@@ -2311,7 +2322,6 @@
   "Company boards (Ashby):openai-8fb1615c-34bf-47c4-a1d1-b7b2f836bbd3": "2026-11-05T02:54:28.200176+00:00",
   "Company boards (Ashby):openai-95e2b31d-8b07-4b66-8e17-8204743447f2": "2026-12-08T19:08:19.537171+00:00",
   "Company boards (Ashby):openai-970e547c-5eda-4ab3-8a4d-c080a18eb4ac": "2026-11-20T19:53:41.456357+00:00",
-  "Company boards (Ashby):openai-9747412d-a23d-48ba-bddd-ad1247c360f5": "2026-10-09T21:10:49.319537+00:00",
   "Company boards (Ashby):openai-98cdff28-940d-48e8-b1d7-a0df38dd16d8": "2026-10-27T20:10:20.041652+00:00",
   "Company boards (Ashby):openai-a00fce27-16ef-47f0-a584-a1ea37adbc96": "2026-11-12T06:08:47.645531+00:00",
   "Company boards (Ashby):openai-a1f5372d-a912-479d-8d12-7fc22298083d": "2026-11-19T23:08:49.947651+00:00",
@@ -2350,6 +2360,7 @@
   "Company boards (Ashby):openai-fa42ad51-0ffa-4ec4-a004-3f24d790a3d4": "2026-10-15T16:05:04.783327+00:00",
   "Company boards (Ashby):openai-fbf1b934-dd62-4fbc-b36e-aadf697572b8": "2026-12-03T21:38:51.714931+00:00",
   "Company boards (Ashby):openai-fd0a10a9-80e5-48c4-b313-c2403f009761": "2026-10-20T19:10:30.498097+00:00",
+  "Company boards (Ashby):ramp-20e8c294-5cbb-45b4-ad1d-61adb804c516": "2026-12-08T22:08:44.638197+00:00",
   "Company boards (Ashby):ramp-390f4cd0-e0e4-451c-ae28-e6b19861dda9": "2026-11-04T16:09:50.571524+00:00",
   "Company boards (Ashby):ramp-657dedaa-a828-4f4f-ae67-9e976127d907": "2026-11-10T20:09:02.006811+00:00",
   "Company boards (Ashby):ramp-8be55ffc-d512-4ef3-a14d-3a4cb29a60d4": "2026-10-16T18:09:35.459946+00:00",
@@ -2461,6 +2472,7 @@
   "Company boards (Greenhouse):anthropic-5485582008": "2026-11-18T00:08:40.583513+00:00",
   "Company boards (Greenhouse):anthropic-5485591008": "2026-11-20T18:44:29.378076+00:00",
   "Company boards (Greenhouse):anthropic-5486656008": "2026-11-19T16:09:59.091415+00:00",
+  "Company boards (Greenhouse):anthropic-5487213008": "2026-12-08T22:08:44.638197+00:00",
   "Company boards (Greenhouse):anthropic-5491480008": "2026-11-23T21:09:11.575695+00:00",
   "Company boards (Greenhouse):anthropic-5491573008": "2026-11-22T20:24:41.919533+00:00",
   "Company boards (Greenhouse):anthropic-5496157008": "2026-12-01T01:30:07.365960+00:00",
@@ -2769,7 +2781,6 @@
   "Company boards (Greenhouse):rubrik-8401400": "2026-11-23T10:23:18.794662+00:00",
   "Company boards (Greenhouse):rubrik-8406183": "2026-11-23T16:40:29.113176+00:00",
   "Company boards (Greenhouse):samsara-8175608": "2026-12-07T22:08:28.116728+00:00",
-  "Company boards (Greenhouse):samsara-8256425": "2026-10-09T21:10:49.319537+00:00",
   "Company boards (Greenhouse):samsara-8261809": "2026-10-09T23:06:20.709021+00:00",
   "Company boards (Greenhouse):samsara-8327792": "2026-11-12T00:17:51.591466+00:00",
   "Company boards (Greenhouse):samsara-8331168": "2026-11-18T18:09:00.991046+00:00",
@@ -2821,6 +2832,7 @@
   "Company boards (Greenhouse):stripe-8435342": "2026-12-02T00:19:11.977447+00:00",
   "Company boards (Greenhouse):stripe-8439330": "2026-12-07T16:57:50.703181+00:00",
   "Company boards (Greenhouse):stripe-8440260": "2026-12-03T17:26:12.751076+00:00",
+  "Company boards (Greenhouse):stripe-8458015": "2026-12-08T22:08:44.638197+00:00",
   "Company boards (Greenhouse):stripe-8461461": "2026-12-08T17:08:47.419717+00:00",
   "Company boards (Greenhouse):toast-8259263": "2026-10-21T22:08:35.999291+00:00",
   "Company boards (Greenhouse):toast-8279405": "2026-10-13T19:09:22.295594+00:00",
