@@ -803,31 +803,39 @@
  ],
  "health": {
   "Adobe": {
-   "fails": 19,
+   "fails": 20,
    "last_error": "rate-limited/blocked (HTTP 429) by adobe.wd5.myworkdayjobs.com"
   },
   "Boeing": {
-   "fails": 15,
+   "fails": 16,
    "last_error": "rate-limited/blocked (HTTP 429) by boeing.wd1.myworkdayjobs.com"
   },
   "CrowdStrike": {
-   "fails": 8,
+   "fails": 9,
    "last_error": "rate-limited/blocked (HTTP 429) by crowdstrike.wd5.myworkdayjobs.com"
   },
   "LinkedIn": {
-   "fails": 94,
-   "last_error": "rate-limited/blocked (HTTP 429) by www.linkedin.com"
+   "fails": 95,
+   "last_error": "rate-limited/blocked (HTTP 429) by www.linkedin.com - only 10 jobs collected before the block"
+  },
+  "Microsoft": {
+   "fails": 1,
+   "last_error": "rate-limited/blocked (HTTP 429) by apply.careers.microsoft.com"
   },
   "Nordstrom": {
-   "fails": 1,
+   "fails": 2,
    "last_error": "rate-limited/blocked (HTTP 429) by nordstrom.wd501.myworkdayjobs.com"
   },
-  "T-Mobile": {
+  "Starbucks": {
    "fails": 1,
+   "last_error": "rate-limited/blocked (HTTP 429) by apply.starbucks.com"
+  },
+  "T-Mobile": {
+   "fails": 2,
    "last_error": "rate-limited/blocked (HTTP 429) by tmobile.wd1.myworkdayjobs.com"
   },
   "Zillow": {
-   "fails": 42,
+   "fails": 43,
    "last_error": "rate-limited/blocked (HTTP 429) by zillow.wd5.myworkdayjobs.com"
   }
  },
@@ -2584,6 +2592,7 @@
   "Company boards (Greenhouse):datadog-8417250": "2026-11-25T17:10:02.372702+00:00",
   "Company boards (Greenhouse):datadog-8435295": "2026-12-07T22:08:28.116728+00:00",
   "Company boards (Greenhouse):datadog-8435328": "2026-12-08T15:08:28.907072+00:00",
+  "Company boards (Greenhouse):datadog-8435668": "2026-12-09T05:08:35.598471+00:00",
   "Company boards (Greenhouse):datadog-8435670": "2026-12-04T10:39:32.754232+00:00",
   "Company boards (Greenhouse):datadog-8437261": "2026-12-04T15:08:50.285966+00:00",
   "Company boards (Greenhouse):datadog-8438308": "2026-12-08T15:53:45.056343+00:00",
@@ -3118,7 +3127,6 @@
   "LinkedIn:4476830459": "2026-10-11T06:09:05.151966+00:00",
   "LinkedIn:4476833389": "2026-10-11T05:09:06.152469+00:00",
   "LinkedIn:4476892833": "2026-10-10T08:08:52.068083+00:00",
-  "LinkedIn:4476896246": "2026-10-10T05:08:35.263429+00:00",
   "LinkedIn:4476904114": "2026-11-20T16:09:54.186964+00:00",
   "LinkedIn:4477019942": "2026-10-15T06:32:13.275540+00:00",
   "LinkedIn:4477067769": "2026-10-15T11:59:23.453726+00:00",
