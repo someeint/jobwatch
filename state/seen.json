@@ -803,35 +803,35 @@
  ],
  "health": {
   "Adobe": {
-   "fails": 7,
+   "fails": 8,
    "last_error": "rate-limited/blocked (HTTP 429) by adobe.wd5.myworkdayjobs.com"
   },
   "Boeing": {
-   "fails": 8,
+   "fails": 9,
    "last_error": "rate-limited/blocked (HTTP 429) by boeing.wd1.myworkdayjobs.com"
   },
   "CrowdStrike": {
-   "fails": 20,
+   "fails": 21,
    "last_error": "rate-limited/blocked (HTTP 429) by crowdstrike.wd5.myworkdayjobs.com"
   },
   "LinkedIn": {
-   "fails": 106,
-   "last_error": "rate-limited/blocked (HTTP 429) by www.linkedin.com"
+   "fails": 107,
+   "last_error": "rate-limited/blocked (HTTP 429) by www.linkedin.com - only 20 jobs collected before the block"
   },
   "Microsoft": {
-   "fails": 3,
+   "fails": 4,
    "last_error": "rate-limited/blocked (HTTP 429) by apply.careers.microsoft.com"
   },
   "Starbucks": {
-   "fails": 1,
+   "fails": 2,
    "last_error": "rate-limited/blocked (HTTP 429) by apply.starbucks.com"
   },
   "T-Mobile": {
-   "fails": 9,
+   "fails": 10,
    "last_error": "rate-limited/blocked (HTTP 429) by tmobile.wd1.myworkdayjobs.com"
   },
   "Zillow": {
-   "fails": 54,
+   "fails": 55,
    "last_error": "rate-limited/blocked (HTTP 429) by zillow.wd5.myworkdayjobs.com"
   }
  },
@@ -2496,6 +2496,7 @@
   "Company boards (Greenhouse):asana-8335920": "2026-11-09T17:59:50.930977+00:00",
   "Company boards (Greenhouse):asana-8335947": "2026-11-05T18:09:51.160698+00:00",
   "Company boards (Greenhouse):asana-8375451": "2026-11-16T16:00:57.589874+00:00",
+  "Company boards (Greenhouse):asana-8375542": "2026-12-09T16:08:46.887906+00:00",
   "Company boards (Greenhouse):asana-8383867": "2026-11-12T19:26:44.915890+00:00",
   "Company boards (Greenhouse):asana-8383870": "2026-11-12T19:26:44.915890+00:00",
   "Company boards (Greenhouse):asana-8442315": "2026-12-03T17:26:12.751076+00:00",
@@ -4507,6 +4508,7 @@
   "Salesforce:JR370485": "2026-12-05T10:21:20.545089+00:00",
   "Salesforce:JR370559": "2026-12-05T10:21:20.545089+00:00",
   "Salesforce:JR370728": "2026-12-08T01:08:45.401429+00:00",
+  "Salesforce:JR371431": "2026-12-09T16:08:46.887906+00:00",
   "Starbucks:481081171846": "2026-10-13T17:35:56.440883+00:00",
   "Starbucks:481081337754": "2026-10-16T19:09:23.952362+00:00",
   "Starbucks:481081377529": "2026-10-29T07:13:02.030150+00:00",
