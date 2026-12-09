@@ -802,24 +802,28 @@
   }
  ],
  "health": {
-  "Adobe": {
+  "Boeing": {
    "fails": 1,
-   "last_error": "rate-limited/blocked (HTTP 429) by adobe.wd5.myworkdayjobs.com"
+   "last_error": "rate-limited/blocked (HTTP 429) by boeing.wd1.myworkdayjobs.com"
   },
   "CrowdStrike": {
-   "fails": 12,
+   "fails": 13,
    "last_error": "rate-limited/blocked (HTTP 429) by crowdstrike.wd5.myworkdayjobs.com"
   },
   "LinkedIn": {
-   "fails": 98,
-   "last_error": "rate-limited/blocked (HTTP 429) by www.linkedin.com - only 20 jobs collected before the block"
+   "fails": 99,
+   "last_error": "rate-limited/blocked (HTTP 429) by www.linkedin.com"
+  },
+  "Microsoft": {
+   "fails": 1,
+   "last_error": "rate-limited/blocked (HTTP 429) by apply.careers.microsoft.com"
   },
   "T-Mobile": {
-   "fails": 1,
+   "fails": 2,
    "last_error": "rate-limited/blocked (HTTP 429) by tmobile.wd1.myworkdayjobs.com"
   },
   "Zillow": {
-   "fails": 46,
+   "fails": 47,
    "last_error": "rate-limited/blocked (HTTP 429) by zillow.wd5.myworkdayjobs.com"
   }
  },
@@ -3110,7 +3114,6 @@
   "LinkedIn:4476813949": "2026-10-11T18:18:40.637034+00:00",
   "LinkedIn:4476830459": "2026-10-11T06:09:05.151966+00:00",
   "LinkedIn:4476833389": "2026-10-11T05:09:06.152469+00:00",
-  "LinkedIn:4476892833": "2026-10-10T08:08:52.068083+00:00",
   "LinkedIn:4476904114": "2026-11-20T16:09:54.186964+00:00",
   "LinkedIn:4477019942": "2026-10-15T06:32:13.275540+00:00",
   "LinkedIn:4477067769": "2026-10-15T11:59:23.453726+00:00",
