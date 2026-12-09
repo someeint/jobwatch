@@ -803,31 +803,35 @@
  ],
  "health": {
   "Adobe": {
-   "fails": 11,
+   "fails": 12,
    "last_error": "rate-limited/blocked (HTTP 429) by adobe.wd5.myworkdayjobs.com"
   },
   "Boeing": {
-   "fails": 12,
+   "fails": 13,
    "last_error": "rate-limited/blocked (HTTP 429) by boeing.wd1.myworkdayjobs.com"
   },
   "CrowdStrike": {
-   "fails": 24,
+   "fails": 25,
    "last_error": "rate-limited/blocked (HTTP 429) by crowdstrike.wd5.myworkdayjobs.com"
   },
   "LinkedIn": {
-   "fails": 110,
-   "last_error": "rate-limited/blocked (HTTP 429) by www.linkedin.com"
+   "fails": 111,
+   "last_error": "rate-limited/blocked (HTTP 429) by www.linkedin.com - only 20 jobs collected before the block"
+  },
+  "Microsoft": {
+   "fails": 1,
+   "last_error": "rate-limited/blocked (HTTP 429) by apply.careers.microsoft.com"
   },
   "Nordstrom": {
-   "fails": 1,
+   "fails": 2,
    "last_error": "rate-limited/blocked (HTTP 429) by nordstrom.wd501.myworkdayjobs.com"
   },
   "T-Mobile": {
-   "fails": 13,
+   "fails": 14,
    "last_error": "rate-limited/blocked (HTTP 429) by tmobile.wd1.myworkdayjobs.com"
   },
   "Zillow": {
-   "fails": 58,
+   "fails": 59,
    "last_error": "rate-limited/blocked (HTTP 429) by zillow.wd5.myworkdayjobs.com"
   }
  },
@@ -2120,6 +2124,7 @@
   "Amazon:10624020": "2026-12-09T01:08:07.746057+00:00",
   "Amazon:10624196": "2026-12-09T07:58:48.430914+00:00",
   "Amazon:10624584": "2026-12-09T18:12:45.597888+00:00",
+  "Amazon:10624762": "2026-12-09T20:12:45.158721+00:00",
   "Amazon:10624784": "2026-12-09T19:12:51.888733+00:00",
   "Boeing:JR2026510311": "2026-10-16T17:28:06.731197+00:00",
   "Boeing:JR2026512782": "2026-11-21T00:19:27.173020+00:00",
@@ -2558,6 +2563,7 @@
   "Company boards (Greenhouse):cloudflare-8415455": "2026-11-30T23:09:03.640082+00:00",
   "Company boards (Greenhouse):cloudflare-8415925": "2026-12-02T21:08:22.392812+00:00",
   "Company boards (Greenhouse):cloudflare-8417031": "2026-11-27T17:10:28.060509+00:00",
+  "Company boards (Greenhouse):cloudflare-8439673": "2026-12-09T20:12:45.158721+00:00",
   "Company boards (Greenhouse):cloudflare-8456718": "2026-12-09T10:08:34.489939+00:00",
   "Company boards (Greenhouse):cloudflare-8462205": "2026-12-09T10:08:34.489939+00:00",
   "Company boards (Greenhouse):cloudflare-8462429": "2026-12-09T10:08:34.489939+00:00",
@@ -2931,6 +2937,7 @@
   "Indeed:1bb75b47b33043ea": "2026-11-20T00:08:33.125408+00:00",
   "Indeed:1d670864ab91f540": "2026-11-21T22:09:22.649750+00:00",
   "Indeed:209f828012edbfe2": "2026-11-08T05:29:30.377408+00:00",
+  "Indeed:26ce62749ab6f62d": "2026-12-09T20:12:45.158721+00:00",
   "Indeed:28b48a2ac7532e03": "2026-10-30T20:52:47.802732+00:00",
   "Indeed:3055f6c5e6724edc": "2026-10-11T16:08:40.182338+00:00",
   "Indeed:32de4fdffe02a8ef": "2026-12-09T17:08:43.655271+00:00",
@@ -4497,6 +4504,7 @@
   "Salesforce:JR369146": "2026-11-25T10:12:21.358265+00:00",
   "Salesforce:JR369213": "2026-11-21T21:02:02.746371+00:00",
   "Salesforce:JR369214": "2026-12-05T10:21:20.545089+00:00",
+  "Salesforce:JR369308": "2026-12-09T20:12:45.158721+00:00",
   "Salesforce:JR369370": "2026-11-30T23:09:03.640082+00:00",
   "Salesforce:JR369390": "2026-12-08T15:08:28.907072+00:00",
   "Salesforce:JR369394": "2026-12-07T15:41:37.158126+00:00",
