@@ -1,10 +1,6 @@
 {
  "alerts": [
   {
-   "s": 88,
-   "t": "2026-10-01T20:34:35.890371+00:00"
-  },
-  {
    "s": 80,
    "t": "2026-10-02T00:09:16.487928+00:00"
   },
@@ -799,39 +795,43 @@
   {
    "s": 76,
    "t": "2026-12-09T01:08:07.746057+00:00"
+  },
+  {
+   "s": 84,
+   "t": "2026-12-09T15:08:11.376157+00:00"
   }
  ],
  "health": {
   "Adobe": {
-   "fails": 6,
+   "fails": 7,
    "last_error": "rate-limited/blocked (HTTP 429) by adobe.wd5.myworkdayjobs.com"
   },
   "Boeing": {
-   "fails": 7,
+   "fails": 8,
    "last_error": "rate-limited/blocked (HTTP 429) by boeing.wd1.myworkdayjobs.com"
   },
   "CrowdStrike": {
-   "fails": 19,
+   "fails": 20,
    "last_error": "rate-limited/blocked (HTTP 429) by crowdstrike.wd5.myworkdayjobs.com"
   },
   "LinkedIn": {
-   "fails": 105,
-   "last_error": "rate-limited/blocked (HTTP 429) by www.linkedin.com - only 20 jobs collected before the block"
+   "fails": 106,
+   "last_error": "rate-limited/blocked (HTTP 429) by www.linkedin.com"
   },
   "Microsoft": {
-   "fails": 2,
+   "fails": 3,
    "last_error": "rate-limited/blocked (HTTP 429) by apply.careers.microsoft.com"
   },
-  "Nordstrom": {
-   "fails": 3,
-   "last_error": "rate-limited/blocked (HTTP 429) by nordstrom.wd501.myworkdayjobs.com"
+  "Starbucks": {
+   "fails": 1,
+   "last_error": "rate-limited/blocked (HTTP 429) by apply.starbucks.com"
   },
   "T-Mobile": {
-   "fails": 8,
+   "fails": 9,
    "last_error": "rate-limited/blocked (HTTP 429) by tmobile.wd1.myworkdayjobs.com"
   },
   "Zillow": {
-   "fails": 53,
+   "fails": 54,
    "last_error": "rate-limited/blocked (HTTP 429) by zillow.wd5.myworkdayjobs.com"
   }
  },
@@ -930,6 +930,7 @@
   "35d7f61d36dc47e3": "2026-11-13T16:26:24.658224+00:00",
   "35e082c9434e733b": "2026-12-04T22:09:12.928159+00:00",
   "36c7d2be94cfa327": "2026-09-22T20:05:39.582823+00:00",
+  "36f6d05c94fd8f05": "2026-12-09T15:08:11.376157+00:00",
   "37526fe2881fe8ec": "2026-09-19T18:31:08.637985+00:00",
   "379a54a8fb69e9d5": "2026-09-19T18:31:08.637985+00:00",
   "382c0310182e611e": "2026-09-19T18:31:08.637985+00:00",
@@ -1296,6 +1297,7 @@
   "Company boards (Greenhouse):dropbox-8356674": "2026-11-10T21:09:13.911995+00:00",
   "Company boards (Greenhouse):dropbox-8411603": "2026-12-04T00:34:15.271110+00:00",
   "Company boards (Greenhouse):dropbox-8430006": "2026-12-02T15:41:22.050190+00:00",
+  "Company boards (Greenhouse):dropbox-8430521": "2026-12-09T15:08:11.376157+00:00",
   "Company boards (Greenhouse):gitlab-8907028002": "2026-10-22T01:56:36.745076+00:00",
   "Company boards (Greenhouse):gitlab-8974092002": "2026-12-07T23:08:19.444402+00:00",
   "Company boards (Greenhouse):instacart-8205692": "2026-09-20T01:42:03.941384+00:00",
@@ -2609,6 +2611,7 @@
   "Company boards (Greenhouse):dropbox-8386763": "2026-12-03T17:26:12.751076+00:00",
   "Company boards (Greenhouse):dropbox-8411604": "2026-12-02T21:08:22.392812+00:00",
   "Company boards (Greenhouse):dropbox-8430013": "2026-12-02T15:41:22.050190+00:00",
+  "Company boards (Greenhouse):dropbox-8430522": "2026-12-09T15:08:11.376157+00:00",
   "Company boards (Greenhouse):duolingo-8883563002": "2026-10-12T16:54:32.569743+00:00",
   "Company boards (Greenhouse):duolingo-8933285002": "2026-11-06T16:12:37.062790+00:00",
   "Company boards (Greenhouse):duolingo-8971726002": "2026-12-04T00:34:15.271110+00:00",
