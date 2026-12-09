@@ -802,28 +802,36 @@
   }
  ],
  "health": {
-  "Boeing": {
+  "Adobe": {
    "fails": 1,
+   "last_error": "rate-limited/blocked (HTTP 429) by adobe.wd5.myworkdayjobs.com"
+  },
+  "Boeing": {
+   "fails": 2,
    "last_error": "rate-limited/blocked (HTTP 429) by boeing.wd1.myworkdayjobs.com"
   },
   "CrowdStrike": {
-   "fails": 13,
+   "fails": 14,
    "last_error": "rate-limited/blocked (HTTP 429) by crowdstrike.wd5.myworkdayjobs.com"
   },
   "LinkedIn": {
-   "fails": 99,
-   "last_error": "rate-limited/blocked (HTTP 429) by www.linkedin.com"
+   "fails": 100,
+   "last_error": "rate-limited/blocked (HTTP 429) by www.linkedin.com - only 10 jobs collected before the block"
   },
   "Microsoft": {
-   "fails": 1,
+   "fails": 2,
    "last_error": "rate-limited/blocked (HTTP 429) by apply.careers.microsoft.com"
   },
+  "Starbucks": {
+   "fails": 1,
+   "last_error": "rate-limited/blocked (HTTP 429) by apply.starbucks.com"
+  },
   "T-Mobile": {
-   "fails": 2,
+   "fails": 3,
    "last_error": "rate-limited/blocked (HTTP 429) by tmobile.wd1.myworkdayjobs.com"
   },
   "Zillow": {
-   "fails": 47,
+   "fails": 48,
    "last_error": "rate-limited/blocked (HTTP 429) by zillow.wd5.myworkdayjobs.com"
   }
  },
@@ -2243,6 +2251,7 @@
   "Company boards (Ashby):notion-a13fa271-f819-4421-b5fa-a9777672758e": "2026-11-06T17:54:34.410016+00:00",
   "Company boards (Ashby):notion-a9b33d2b-cfef-435f-8fff-5b79aad19d3b": "2026-11-13T11:31:13.694505+00:00",
   "Company boards (Ashby):notion-b393c25a-2ce7-458d-800a-bf9e75ed070b": "2026-10-19T06:47:11.321072+00:00",
+  "Company boards (Ashby):notion-c64a2cda-4c84-45bd-823d-f9141c316733": "2026-12-09T10:08:34.489939+00:00",
   "Company boards (Ashby):notion-d7679f6b-c58b-40e6-8a0c-18f47808f7e7": "2026-11-30T21:08:32.243481+00:00",
   "Company boards (Ashby):notion-da9a9a45-10e3-4c6a-916f-f89ee4cf29a4": "2026-11-17T21:08:50.794615+00:00",
   "Company boards (Ashby):notion-dece89c1-a9b0-4dff-81ba-14f1b248a4de": "2026-12-08T18:46:19.630031+00:00",
@@ -2542,6 +2551,9 @@
   "Company boards (Greenhouse):cloudflare-8415455": "2026-11-30T23:09:03.640082+00:00",
   "Company boards (Greenhouse):cloudflare-8415925": "2026-12-02T21:08:22.392812+00:00",
   "Company boards (Greenhouse):cloudflare-8417031": "2026-11-27T17:10:28.060509+00:00",
+  "Company boards (Greenhouse):cloudflare-8456718": "2026-12-09T10:08:34.489939+00:00",
+  "Company boards (Greenhouse):cloudflare-8462205": "2026-12-09T10:08:34.489939+00:00",
+  "Company boards (Greenhouse):cloudflare-8462429": "2026-12-09T10:08:34.489939+00:00",
   "Company boards (Greenhouse):coinbase-8357227": "2026-11-13T20:51:04.647848+00:00",
   "Company boards (Greenhouse):coinbase-8393768": "2026-11-16T21:59:39.075248+00:00",
   "Company boards (Greenhouse):coinbase-8432016": "2026-12-08T18:46:19.630031+00:00",
