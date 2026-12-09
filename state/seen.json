@@ -803,31 +803,31 @@
  ],
  "health": {
   "Adobe": {
-   "fails": 10,
+   "fails": 11,
    "last_error": "rate-limited/blocked (HTTP 429) by adobe.wd5.myworkdayjobs.com"
   },
   "Boeing": {
-   "fails": 11,
+   "fails": 12,
    "last_error": "rate-limited/blocked (HTTP 429) by boeing.wd1.myworkdayjobs.com"
   },
   "CrowdStrike": {
-   "fails": 23,
+   "fails": 24,
    "last_error": "rate-limited/blocked (HTTP 429) by crowdstrike.wd5.myworkdayjobs.com"
   },
   "LinkedIn": {
-   "fails": 109,
-   "last_error": "rate-limited/blocked (HTTP 429) by www.linkedin.com - only 20 jobs collected before the block"
+   "fails": 110,
+   "last_error": "rate-limited/blocked (HTTP 429) by www.linkedin.com"
   },
-  "Microsoft": {
-   "fails": 6,
-   "last_error": "rate-limited/blocked (HTTP 429) by apply.careers.microsoft.com"
+  "Nordstrom": {
+   "fails": 1,
+   "last_error": "rate-limited/blocked (HTTP 429) by nordstrom.wd501.myworkdayjobs.com"
   },
   "T-Mobile": {
-   "fails": 12,
+   "fails": 13,
    "last_error": "rate-limited/blocked (HTTP 429) by tmobile.wd1.myworkdayjobs.com"
   },
   "Zillow": {
-   "fails": 57,
+   "fails": 58,
    "last_error": "rate-limited/blocked (HTTP 429) by zillow.wd5.myworkdayjobs.com"
   }
  },
@@ -2120,6 +2120,7 @@
   "Amazon:10624020": "2026-12-09T01:08:07.746057+00:00",
   "Amazon:10624196": "2026-12-09T07:58:48.430914+00:00",
   "Amazon:10624584": "2026-12-09T18:12:45.597888+00:00",
+  "Amazon:10624784": "2026-12-09T19:12:51.888733+00:00",
   "Boeing:JR2026510311": "2026-10-16T17:28:06.731197+00:00",
   "Boeing:JR2026512782": "2026-11-21T00:19:27.173020+00:00",
   "Boeing:JR2026515431": "2026-10-23T14:13:33.243839+00:00",
@@ -3146,7 +3147,6 @@
   "LinkedIn:4477091575": "2026-11-05T19:50:27.386727+00:00",
   "LinkedIn:4477098990": "2026-10-17T10:35:50.467148+00:00",
   "LinkedIn:4477160769": "2026-10-31T16:05:42.982877+00:00",
-  "LinkedIn:4477223556": "2026-10-10T19:08:39.991856+00:00",
   "LinkedIn:4477226300": "2026-10-11T00:08:33.653646+00:00",
   "LinkedIn:4477250682": "2026-10-12T07:27:11.222839+00:00",
   "LinkedIn:4477268942": "2026-10-12T01:17:35.521213+00:00",
@@ -4210,6 +4210,7 @@
   "Microsoft:1970393556982012": "2026-10-28T17:18:13.210720+00:00",
   "Microsoft:1970393556984084": "2026-11-30T20:09:35.840928+00:00",
   "Microsoft:1970393556999267": "2026-10-27T20:47:12.496631+00:00",
+  "Microsoft:1970393556999971": "2026-12-09T19:12:51.888733+00:00",
   "Microsoft:1970393557001415": "2026-12-04T09:09:25.273451+00:00",
   "Microsoft:1970393557016409": "2026-10-12T22:10:17.785465+00:00",
   "Microsoft:1970393557021845": "2026-10-20T18:10:11.726414+00:00",
@@ -4299,6 +4300,7 @@
   "Microsoft:1970393557114541": "2026-12-03T19:22:27.375561+00:00",
   "Microsoft:1970393557114631": "2026-12-04T19:26:11.715609+00:00",
   "Microsoft:1970393557114662": "2026-12-07T19:08:00.440557+00:00",
+  "Microsoft:1970393557114964": "2026-12-09T19:12:51.888733+00:00",
   "Microsoft:1970393557130722": "2026-12-07T19:08:00.440557+00:00",
   "Nordstrom:R-872034": "2026-10-28T17:18:13.210720+00:00",
   "Nordstrom:R-886450": "2026-10-12T21:10:32.370165+00:00",
