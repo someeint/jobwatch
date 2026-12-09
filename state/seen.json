@@ -1,10 +1,6 @@
 {
  "alerts": [
   {
-   "s": 80,
-   "t": "2026-10-02T00:09:16.487928+00:00"
-  },
-  {
    "s": 82,
    "t": "2026-10-02T00:11:05.693902+00:00"
   },
@@ -799,39 +795,39 @@
   {
    "s": 84,
    "t": "2026-12-09T15:08:11.376157+00:00"
+  },
+  {
+   "s": 75,
+   "t": "2026-12-09T18:12:45.597888+00:00"
   }
  ],
  "health": {
   "Adobe": {
-   "fails": 9,
+   "fails": 10,
    "last_error": "rate-limited/blocked (HTTP 429) by adobe.wd5.myworkdayjobs.com"
   },
   "Boeing": {
-   "fails": 10,
+   "fails": 11,
    "last_error": "rate-limited/blocked (HTTP 429) by boeing.wd1.myworkdayjobs.com"
   },
   "CrowdStrike": {
-   "fails": 22,
+   "fails": 23,
    "last_error": "rate-limited/blocked (HTTP 429) by crowdstrike.wd5.myworkdayjobs.com"
   },
   "LinkedIn": {
-   "fails": 108,
-   "last_error": "rate-limited/blocked (HTTP 429) by www.linkedin.com"
+   "fails": 109,
+   "last_error": "rate-limited/blocked (HTTP 429) by www.linkedin.com - only 20 jobs collected before the block"
   },
   "Microsoft": {
-   "fails": 5,
+   "fails": 6,
    "last_error": "rate-limited/blocked (HTTP 429) by apply.careers.microsoft.com"
   },
-  "Nordstrom": {
-   "fails": 1,
-   "last_error": "rate-limited/blocked (HTTP 429) by nordstrom.wd501.myworkdayjobs.com"
-  },
   "T-Mobile": {
-   "fails": 11,
+   "fails": 12,
    "last_error": "rate-limited/blocked (HTTP 429) by tmobile.wd1.myworkdayjobs.com"
   },
   "Zillow": {
-   "fails": 56,
+   "fails": 57,
    "last_error": "rate-limited/blocked (HTTP 429) by zillow.wd5.myworkdayjobs.com"
   }
  },
@@ -927,6 +923,7 @@
   "3379e55fdaed543e": "2026-10-25T22:05:53.364625+00:00",
   "34be8ebf1afa4c32": "2026-09-19T18:31:08.637985+00:00",
   "34de844078da4bca": "2026-11-20T21:09:56.803459+00:00",
+  "359eb383b0dc176e": "2026-12-09T18:12:45.597888+00:00",
   "35d7f61d36dc47e3": "2026-11-13T16:26:24.658224+00:00",
   "35e082c9434e733b": "2026-12-04T22:09:12.928159+00:00",
   "36c7d2be94cfa327": "2026-09-22T20:05:39.582823+00:00",
@@ -1283,6 +1280,7 @@
   "Company boards (Ashby):snowflake-452349cf-7114-4234-9fa5-1b5d0e8e7ce6": "2026-09-20T01:42:03.941384+00:00",
   "Company boards (Ashby):snowflake-570cbac3-875a-4ce4-83b4-3c19e4b279db": "2026-10-14T20:53:02.374355+00:00",
   "Company boards (Ashby):snowflake-7dead18f-9364-4b83-a638-bb8ae816c285": "2026-12-08T18:46:19.630031+00:00",
+  "Company boards (Ashby):snowflake-ac1ccf75-4e70-4b9f-97f3-c753be92b5d2": "2026-12-09T18:12:45.597888+00:00",
   "Company boards (Ashby):vanta-ffdee1c4-c463-4e6f-a98a-ef8240e34868": "2026-09-20T01:42:03.941384+00:00",
   "Company boards (Greenhouse):affirm-8031364003": "2026-10-15T22:08:41.491499+00:00",
   "Company boards (Greenhouse):affirm-8209365003": "2026-12-08T15:08:28.907072+00:00",
@@ -2109,6 +2107,7 @@
   "Amazon:10620634": "2026-12-04T00:34:15.271110+00:00",
   "Amazon:10620677": "2026-12-04T09:09:25.273451+00:00",
   "Amazon:10621228": "2026-12-04T18:08:50.821850+00:00",
+  "Amazon:10621478": "2026-12-09T18:12:45.597888+00:00",
   "Amazon:10621579": "2026-12-05T01:58:53.031757+00:00",
   "Amazon:10621580": "2026-12-05T01:58:53.031757+00:00",
   "Amazon:10621652": "2026-12-06T07:08:39.493143+00:00",
@@ -2120,6 +2119,7 @@
   "Amazon:10623153": "2026-12-08T15:53:45.056343+00:00",
   "Amazon:10624020": "2026-12-09T01:08:07.746057+00:00",
   "Amazon:10624196": "2026-12-09T07:58:48.430914+00:00",
+  "Amazon:10624584": "2026-12-09T18:12:45.597888+00:00",
   "Boeing:JR2026510311": "2026-10-16T17:28:06.731197+00:00",
   "Boeing:JR2026512782": "2026-11-21T00:19:27.173020+00:00",
   "Boeing:JR2026515431": "2026-10-23T14:13:33.243839+00:00",
@@ -2231,6 +2231,7 @@
   "Company boards (Ashby):benchling-73e23228-5162-4444-ba96-05aaeefd902f": "2026-11-15T21:09:16.284551+00:00",
   "Company boards (Ashby):benchling-89a58a83-82ee-4d9f-8d9d-a8056af04531": "2026-11-20T18:44:29.378076+00:00",
   "Company boards (Ashby):benchling-9ff817e6-9274-4613-9ac3-1bc012b7ff8a": "2026-10-22T20:38:56.897100+00:00",
+  "Company boards (Ashby):cohere-1dfe3a84-7870-4f3c-a342-f921847288c8": "2026-12-09T18:12:45.597888+00:00",
   "Company boards (Ashby):cohere-3898333d-fcbe-4d3f-afad-8be721b08319": "2026-11-09T20:08:53.328185+00:00",
   "Company boards (Ashby):cohere-41cb2a12-e33a-4368-a9f8-0ae0d19c023e": "2026-11-19T04:23:53.000564+00:00",
   "Company boards (Ashby):cohere-6d2d5e2e-46bd-4da5-9e03-573578424976": "2026-11-11T00:08:50.153493+00:00",
@@ -4197,6 +4198,7 @@
   "LinkedIn:4499856973": "2026-12-08T15:53:45.056343+00:00",
   "LinkedIn:4499893638": "2026-12-08T15:53:45.056343+00:00",
   "LinkedIn:4500092655": "2026-12-09T01:08:07.746057+00:00",
+  "LinkedIn:4500410594": "2026-12-09T18:12:45.597888+00:00",
   "Microsoft:1970393556858332": "2026-10-27T20:47:12.496631+00:00",
   "Microsoft:1970393556941919": "2026-10-12T23:31:16.059564+00:00",
   "Microsoft:1970393556943156": "2026-12-02T17:08:38.040854+00:00",
