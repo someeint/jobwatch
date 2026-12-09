@@ -803,35 +803,31 @@
  ],
  "health": {
   "Adobe": {
-   "fails": 12,
+   "fails": 13,
    "last_error": "rate-limited/blocked (HTTP 429) by adobe.wd5.myworkdayjobs.com"
   },
   "Boeing": {
-   "fails": 13,
+   "fails": 14,
    "last_error": "rate-limited/blocked (HTTP 429) by boeing.wd1.myworkdayjobs.com"
   },
   "CrowdStrike": {
-   "fails": 25,
+   "fails": 26,
    "last_error": "rate-limited/blocked (HTTP 429) by crowdstrike.wd5.myworkdayjobs.com"
   },
   "LinkedIn": {
-   "fails": 111,
+   "fails": 112,
    "last_error": "rate-limited/blocked (HTTP 429) by www.linkedin.com - only 20 jobs collected before the block"
   },
   "Microsoft": {
-   "fails": 1,
+   "fails": 2,
    "last_error": "rate-limited/blocked (HTTP 429) by apply.careers.microsoft.com"
   },
-  "Nordstrom": {
-   "fails": 2,
-   "last_error": "rate-limited/blocked (HTTP 429) by nordstrom.wd501.myworkdayjobs.com"
-  },
   "T-Mobile": {
-   "fails": 14,
+   "fails": 15,
    "last_error": "rate-limited/blocked (HTTP 429) by tmobile.wd1.myworkdayjobs.com"
   },
   "Zillow": {
-   "fails": 59,
+   "fails": 60,
    "last_error": "rate-limited/blocked (HTTP 429) by zillow.wd5.myworkdayjobs.com"
   }
  },
@@ -2126,6 +2122,7 @@
   "Amazon:10624584": "2026-12-09T18:12:45.597888+00:00",
   "Amazon:10624762": "2026-12-09T20:12:45.158721+00:00",
   "Amazon:10624784": "2026-12-09T19:12:51.888733+00:00",
+  "Amazon:10624898": "2026-12-09T21:12:34.989695+00:00",
   "Boeing:JR2026510311": "2026-10-16T17:28:06.731197+00:00",
   "Boeing:JR2026512782": "2026-11-21T00:19:27.173020+00:00",
   "Boeing:JR2026515431": "2026-10-23T14:13:33.243839+00:00",
@@ -2793,6 +2790,7 @@
   "Company boards (Greenhouse):roblox-8350312": "2026-11-10T19:12:34.667575+00:00",
   "Company boards (Greenhouse):roblox-8359634": "2026-11-10T12:57:13.375824+00:00",
   "Company boards (Greenhouse):roblox-8383958": "2026-11-17T20:09:09.655155+00:00",
+  "Company boards (Greenhouse):roblox-8440676": "2026-12-09T21:12:34.989695+00:00",
   "Company boards (Greenhouse):roblox-8457757": "2026-12-08T01:08:45.401429+00:00",
   "Company boards (Greenhouse):rubrik-8222564": "2026-10-13T05:08:50.999681+00:00",
   "Company boards (Greenhouse):rubrik-8273254": "2026-10-13T18:09:14.696612+00:00",
