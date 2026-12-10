@@ -803,47 +803,31 @@
  ],
  "health": {
   "Adobe": {
-   "fails": 15,
+   "fails": 16,
    "last_error": "rate-limited/blocked (HTTP 429) by adobe.wd5.myworkdayjobs.com"
   },
   "Boeing": {
-   "fails": 16,
+   "fails": 17,
    "last_error": "rate-limited/blocked (HTTP 429) by boeing.wd1.myworkdayjobs.com"
   },
-  "City of Seattle (gov)": {
-   "fails": 1,
-   "last_error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=seattle&sort=PostingDate&isDescendingSort=true&page=1 (Caused by"
-  },
-  "City of Tacoma (gov)": {
-   "fails": 1,
-   "last_error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=tacoma&sort=PostingDate&isDescendingSort=true&page=1 (Caused by "
-  },
   "CrowdStrike": {
-   "fails": 28,
+   "fails": 29,
    "last_error": "rate-limited/blocked (HTTP 429) by crowdstrike.wd5.myworkdayjobs.com"
   },
-  "King County (gov)": {
-   "fails": 1,
-   "last_error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=kingcounty&sort=PostingDate&isDescendingSort=true&page=1 (Caused"
-  },
   "LinkedIn": {
-   "fails": 114,
+   "fails": 115,
    "last_error": "rate-limited/blocked (HTTP 429) by www.linkedin.com - only 10 jobs collected before the block"
   },
   "Nordstrom": {
-   "fails": 1,
+   "fails": 2,
    "last_error": "rate-limited/blocked (HTTP 429) by nordstrom.wd501.myworkdayjobs.com"
   },
-  "Snohomish County (gov)": {
-   "fails": 1,
-   "last_error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=snohomish&sort=PostingDate&isDescendingSort=true&page=1 (Caused "
-  },
   "T-Mobile": {
-   "fails": 17,
+   "fails": 18,
    "last_error": "rate-limited/blocked (HTTP 429) by tmobile.wd1.myworkdayjobs.com"
   },
   "Zillow": {
-   "fails": 62,
+   "fails": 63,
    "last_error": "rate-limited/blocked (HTTP 429) by zillow.wd5.myworkdayjobs.com"
   }
  },
@@ -1385,6 +1369,7 @@
   "Indeed:f2cc428c10aaf71a": "2026-10-13T09:09:19.990036+00:00",
   "Indeed:f4624c264b2549a7": "2026-11-10T00:09:22.405128+00:00",
   "Indeed:f5d6d132f4aafdd4": "2026-11-11T03:08:19.931461+00:00",
+  "Indeed:fa1d2213e042cf2c": "2026-12-10T00:12:27.302576+00:00",
   "Indeed:fb9263800b5571cf": "2026-10-14T01:38:35.698664+00:00",
   "LinkedIn:4418268601": "2026-10-08T23:09:04.285235+00:00",
   "LinkedIn:4426464152": "2026-10-01T15:43:50.514781+00:00",
@@ -2952,6 +2937,7 @@
   "Indeed:1bb75b47b33043ea": "2026-11-20T00:08:33.125408+00:00",
   "Indeed:1d670864ab91f540": "2026-11-21T22:09:22.649750+00:00",
   "Indeed:209f828012edbfe2": "2026-11-08T05:29:30.377408+00:00",
+  "Indeed:2697168e8755ef82": "2026-12-10T00:12:27.302576+00:00",
   "Indeed:26ce62749ab6f62d": "2026-12-09T20:12:45.158721+00:00",
   "Indeed:28b48a2ac7532e03": "2026-10-30T20:52:47.802732+00:00",
   "Indeed:3055f6c5e6724edc": "2026-10-11T16:08:40.182338+00:00",
@@ -3169,7 +3155,6 @@
   "LinkedIn:4477091575": "2026-11-05T19:50:27.386727+00:00",
   "LinkedIn:4477098990": "2026-10-17T10:35:50.467148+00:00",
   "LinkedIn:4477160769": "2026-10-31T16:05:42.982877+00:00",
-  "LinkedIn:4477226300": "2026-10-11T00:08:33.653646+00:00",
   "LinkedIn:4477250682": "2026-10-12T07:27:11.222839+00:00",
   "LinkedIn:4477268942": "2026-10-12T01:17:35.521213+00:00",
   "LinkedIn:4477292085": "2026-10-12T03:08:36.615651+00:00",
