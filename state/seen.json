@@ -803,31 +803,31 @@
  ],
  "health": {
   "Adobe": {
-   "fails": 23,
+   "fails": 24,
    "last_error": "rate-limited/blocked (HTTP 429) by adobe.wd5.myworkdayjobs.com"
   },
   "Boeing": {
-   "fails": 24,
+   "fails": 25,
    "last_error": "rate-limited/blocked (HTTP 429) by boeing.wd1.myworkdayjobs.com"
   },
   "CrowdStrike": {
-   "fails": 36,
+   "fails": 37,
    "last_error": "rate-limited/blocked (HTTP 429) by crowdstrike.wd5.myworkdayjobs.com"
   },
   "LinkedIn": {
-   "fails": 122,
-   "last_error": "rate-limited/blocked (HTTP 429) by www.linkedin.com - only 10 jobs collected before the block"
+   "fails": 123,
+   "last_error": "rate-limited/blocked (HTTP 429) by www.linkedin.com"
   },
   "Microsoft": {
-   "fails": 1,
+   "fails": 2,
    "last_error": "rate-limited/blocked (HTTP 429) by apply.careers.microsoft.com"
   },
   "T-Mobile": {
-   "fails": 25,
+   "fails": 26,
    "last_error": "rate-limited/blocked (HTTP 429) by tmobile.wd1.myworkdayjobs.com"
   },
   "Zillow": {
-   "fails": 70,
+   "fails": 71,
    "last_error": "rate-limited/blocked (HTTP 429) by zillow.wd5.myworkdayjobs.com"
   }
  },
@@ -2330,6 +2330,7 @@
   "Company boards (Ashby):openai-6e9ac42a-c42a-46e0-98fe-ba00c9cb5455": "2026-12-01T00:08:38.535134+00:00",
   "Company boards (Ashby):openai-6ebd3534-d65b-4d90-ba96-6a54de31409d": "2026-10-29T21:12:49.428006+00:00",
   "Company boards (Ashby):openai-70eba6e4-73e0-4cf9-a0d5-e49caeca9d7b": "2026-11-19T04:23:53.000564+00:00",
+  "Company boards (Ashby):openai-7200090e-a3fe-49f4-8e02-f2df58d46d1a": "2026-12-10T22:12:32.269608+00:00",
   "Company boards (Ashby):openai-73a111f9-e83d-4cce-9148-2a32ccf1d251": "2026-11-04T17:36:19.849810+00:00",
   "Company boards (Ashby):openai-76583c87-78ea-4886-906d-81b0a9c05bfe": "2026-12-07T20:08:25.016859+00:00",
   "Company boards (Ashby):openai-76709e27-2fe8-4930-ac87-76a8ef484a67": "2026-11-24T17:06:00.336106+00:00",
@@ -3189,7 +3190,6 @@
   "LinkedIn:4477965863": "2026-10-14T17:17:53.545643+00:00",
   "LinkedIn:4477979171": "2026-10-13T10:08:57.297679+00:00",
   "LinkedIn:4478026539": "2026-10-12T01:17:35.521213+00:00",
-  "LinkedIn:4478083451": "2026-10-11T22:07:13.577991+00:00",
   "LinkedIn:4478136460": "2026-10-14T06:41:17.759633+00:00",
   "LinkedIn:4478139408": "2026-10-14T17:17:53.545643+00:00",
   "LinkedIn:4478161917": "2026-10-14T17:28:21.610702+00:00",
