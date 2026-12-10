@@ -803,31 +803,27 @@
  ],
  "health": {
   "Adobe": {
-   "fails": 16,
+   "fails": 17,
    "last_error": "rate-limited/blocked (HTTP 429) by adobe.wd5.myworkdayjobs.com"
   },
   "Boeing": {
-   "fails": 17,
+   "fails": 18,
    "last_error": "rate-limited/blocked (HTTP 429) by boeing.wd1.myworkdayjobs.com"
   },
   "CrowdStrike": {
-   "fails": 29,
+   "fails": 30,
    "last_error": "rate-limited/blocked (HTTP 429) by crowdstrike.wd5.myworkdayjobs.com"
   },
   "LinkedIn": {
-   "fails": 115,
+   "fails": 116,
    "last_error": "rate-limited/blocked (HTTP 429) by www.linkedin.com - only 10 jobs collected before the block"
   },
-  "Nordstrom": {
-   "fails": 2,
-   "last_error": "rate-limited/blocked (HTTP 429) by nordstrom.wd501.myworkdayjobs.com"
-  },
   "T-Mobile": {
-   "fails": 18,
+   "fails": 19,
    "last_error": "rate-limited/blocked (HTTP 429) by tmobile.wd1.myworkdayjobs.com"
   },
   "Zillow": {
-   "fails": 63,
+   "fails": 64,
    "last_error": "rate-limited/blocked (HTTP 429) by zillow.wd5.myworkdayjobs.com"
   }
  },
@@ -3181,7 +3177,6 @@
   "LinkedIn:4477848548": "2026-11-02T17:37:48.740417+00:00",
   "LinkedIn:4477856594": "2026-10-11T18:18:40.637034+00:00",
   "LinkedIn:4477891667": "2026-10-11T23:09:33.269742+00:00",
-  "LinkedIn:4477892477": "2026-10-11T00:51:27.158377+00:00",
   "LinkedIn:4477923668": "2026-10-14T17:28:21.610702+00:00",
   "LinkedIn:4477926754": "2026-10-14T17:17:53.545643+00:00",
   "LinkedIn:4477965863": "2026-10-14T17:17:53.545643+00:00",
@@ -3190,7 +3185,6 @@
   "LinkedIn:4478026539": "2026-10-12T01:17:35.521213+00:00",
   "LinkedIn:4478055365": "2026-10-11T05:09:06.152469+00:00",
   "LinkedIn:4478083451": "2026-10-11T22:07:13.577991+00:00",
-  "LinkedIn:4478088135": "2026-10-11T00:51:27.158377+00:00",
   "LinkedIn:4478136460": "2026-10-14T06:41:17.759633+00:00",
   "LinkedIn:4478139408": "2026-10-14T17:17:53.545643+00:00",
   "LinkedIn:4478161917": "2026-10-14T17:28:21.610702+00:00",
@@ -4532,6 +4526,7 @@
   "Starbucks:481081543223": "2026-11-02T19:12:12.848760+00:00",
   "Starbucks:481081543229": "2026-11-04T21:08:27.418133+00:00",
   "Starbucks:481081829065": "2026-11-12T13:12:15.591594+00:00",
+  "Starbucks:481082104039": "2026-12-10T03:32:48.669984+00:00",
   "Starbucks:481082193976": "2026-12-03T17:26:12.751076+00:00",
   "Starbucks:481082288696": "2026-12-09T02:08:39.496018+00:00",
   "T-Mobile:REQ349332": "2026-10-27T16:19:05.095066+00:00",
