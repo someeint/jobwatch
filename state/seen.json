@@ -803,31 +803,27 @@
  ],
  "health": {
   "Adobe": {
-   "fails": 24,
+   "fails": 25,
    "last_error": "rate-limited/blocked (HTTP 429) by adobe.wd5.myworkdayjobs.com"
   },
   "Boeing": {
-   "fails": 25,
+   "fails": 26,
    "last_error": "rate-limited/blocked (HTTP 429) by boeing.wd1.myworkdayjobs.com"
   },
   "CrowdStrike": {
-   "fails": 37,
+   "fails": 38,
    "last_error": "rate-limited/blocked (HTTP 429) by crowdstrike.wd5.myworkdayjobs.com"
   },
   "LinkedIn": {
-   "fails": 123,
-   "last_error": "rate-limited/blocked (HTTP 429) by www.linkedin.com"
-  },
-  "Microsoft": {
-   "fails": 2,
-   "last_error": "rate-limited/blocked (HTTP 429) by apply.careers.microsoft.com"
+   "fails": 124,
+   "last_error": "rate-limited/blocked (HTTP 429) by www.linkedin.com - only 10 jobs collected before the block"
   },
   "T-Mobile": {
-   "fails": 26,
+   "fails": 27,
    "last_error": "rate-limited/blocked (HTTP 429) by tmobile.wd1.myworkdayjobs.com"
   },
   "Zillow": {
-   "fails": 71,
+   "fails": 72,
    "last_error": "rate-limited/blocked (HTTP 429) by zillow.wd5.myworkdayjobs.com"
   }
  },
@@ -3135,7 +3131,6 @@
   "LinkedIn:4474539510": "2026-10-25T13:45:27.018289+00:00",
   "LinkedIn:4474744320": "2026-12-08T15:53:45.056343+00:00",
   "LinkedIn:4475621607": "2026-10-12T11:18:44.744142+00:00",
-  "LinkedIn:4475623112": "2026-10-11T23:09:33.269742+00:00",
   "LinkedIn:4475695836": "2026-10-12T13:29:23.437019+00:00",
   "LinkedIn:4476001575": "2026-10-12T11:18:44.744142+00:00",
   "LinkedIn:4476004483": "2026-10-12T11:18:44.744142+00:00",
@@ -3184,7 +3179,6 @@
   "LinkedIn:4477783500": "2026-10-19T00:08:59.976985+00:00",
   "LinkedIn:4477795354": "2026-10-19T00:08:59.976985+00:00",
   "LinkedIn:4477848548": "2026-11-02T17:37:48.740417+00:00",
-  "LinkedIn:4477891667": "2026-10-11T23:09:33.269742+00:00",
   "LinkedIn:4477923668": "2026-10-14T17:28:21.610702+00:00",
   "LinkedIn:4477926754": "2026-10-14T17:17:53.545643+00:00",
   "LinkedIn:4477965863": "2026-10-14T17:17:53.545643+00:00",
@@ -4331,6 +4325,7 @@
   "Nordstrom:R-900281": "2026-11-23T20:08:45.725525+00:00",
   "Nordstrom:R-900714": "2026-11-24T20:35:28.093765+00:00",
   "Nordstrom:R-901057": "2026-11-26T02:40:24.178171+00:00",
+  "Nordstrom:R-901363": "2026-12-10T23:12:27.729460+00:00",
   "Nordstrom:R-901952": "2026-12-02T21:08:22.392812+00:00",
   "Nordstrom:R-902811": "2026-12-07T22:08:28.116728+00:00",
   "Salesforce:JR243174": "2026-10-12T05:40:27.342479+00:00",
