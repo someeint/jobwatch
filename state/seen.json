@@ -802,28 +802,24 @@
   }
  ],
  "health": {
-  "Adobe": {
-   "fails": 25,
-   "last_error": "rate-limited/blocked (HTTP 429) by adobe.wd5.myworkdayjobs.com"
-  },
   "Boeing": {
-   "fails": 26,
+   "fails": 27,
    "last_error": "rate-limited/blocked (HTTP 429) by boeing.wd1.myworkdayjobs.com"
   },
   "CrowdStrike": {
-   "fails": 38,
+   "fails": 39,
    "last_error": "rate-limited/blocked (HTTP 429) by crowdstrike.wd5.myworkdayjobs.com"
   },
   "LinkedIn": {
-   "fails": 124,
-   "last_error": "rate-limited/blocked (HTTP 429) by www.linkedin.com - only 10 jobs collected before the block"
+   "fails": 125,
+   "last_error": "rate-limited/blocked (HTTP 429) by www.linkedin.com"
   },
   "T-Mobile": {
-   "fails": 27,
+   "fails": 28,
    "last_error": "rate-limited/blocked (HTTP 429) by tmobile.wd1.myworkdayjobs.com"
   },
   "Zillow": {
-   "fails": 72,
+   "fails": 73,
    "last_error": "rate-limited/blocked (HTTP 429) by zillow.wd5.myworkdayjobs.com"
   }
  },
@@ -1886,6 +1882,7 @@
   "Adobe:R173828": "2026-12-02T17:08:38.040854+00:00",
   "Adobe:R173871": "2026-12-03T21:38:51.714931+00:00",
   "Adobe:R173894": "2026-12-07T21:08:43.286225+00:00",
+  "Adobe:R173931": "2026-12-11T00:12:28.585517+00:00",
   "Alaska Air Group:AC1571A1EC3C4113818FB2E12BA8D3EF": "2026-11-12T20:09:24.610500+00:00",
   "Amazon:10558493": "2026-10-14T19:06:33.226202+00:00",
   "Amazon:10558495": "2026-10-14T19:06:33.226202+00:00",
