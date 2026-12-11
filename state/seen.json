@@ -803,27 +803,31 @@
  ],
  "health": {
   "Adobe": {
-   "fails": 8,
+   "fails": 9,
    "last_error": "rate-limited/blocked (HTTP 429) by adobe.wd5.myworkdayjobs.com"
   },
   "Boeing": {
-   "fails": 5,
+   "fails": 6,
    "last_error": "rate-limited/blocked (HTTP 429) by boeing.wd1.myworkdayjobs.com"
   },
   "CrowdStrike": {
-   "fails": 47,
+   "fails": 48,
    "last_error": "rate-limited/blocked (HTTP 429) by crowdstrike.wd5.myworkdayjobs.com"
   },
   "LinkedIn": {
-   "fails": 133,
-   "last_error": "rate-limited/blocked (HTTP 429) by www.linkedin.com"
+   "fails": 134,
+   "last_error": "rate-limited/blocked (HTTP 429) by www.linkedin.com - only 20 jobs collected before the block"
+  },
+  "Microsoft": {
+   "fails": 1,
+   "last_error": "rate-limited/blocked (HTTP 429) by apply.careers.microsoft.com"
   },
   "T-Mobile": {
-   "fails": 36,
+   "fails": 37,
    "last_error": "rate-limited/blocked (HTTP 429) by tmobile.wd1.myworkdayjobs.com"
   },
   "Zillow": {
-   "fails": 81,
+   "fails": 82,
    "last_error": "rate-limited/blocked (HTTP 429) by zillow.wd5.myworkdayjobs.com"
   }
  },
@@ -2173,7 +2177,6 @@
   "Boeing:JR2026526498": "2026-11-03T19:09:12.338549+00:00",
   "Boeing:JR2026526587": "2026-10-22T07:11:52.231786+00:00",
   "Boeing:JR2026526601": "2026-11-11T19:09:56.521236+00:00",
-  "Boeing:JR2026526663": "2026-10-12T21:10:32.370165+00:00",
   "Boeing:JR2026526697": "2026-10-13T09:09:19.990036+00:00",
   "Boeing:JR2026526831": "2026-10-21T20:08:40.610092+00:00",
   "Boeing:JR2026527048": "2026-10-21T20:08:40.610092+00:00",
@@ -4296,7 +4299,6 @@
   "Microsoft:1970393557131217": "2026-12-11T20:43:38.896854+00:00",
   "Microsoft:1970393557133879": "2026-12-11T17:12:48.956337+00:00",
   "Nordstrom:R-872034": "2026-10-28T17:18:13.210720+00:00",
-  "Nordstrom:R-886450": "2026-10-12T21:10:32.370165+00:00",
   "Nordstrom:R-886720": "2026-10-12T22:10:17.785465+00:00",
   "Nordstrom:R-886831": "2026-10-14T13:57:32.909364+00:00",
   "Nordstrom:R-887824": "2026-10-15T21:08:27.836188+00:00",
