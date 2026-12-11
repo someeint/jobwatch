@@ -803,31 +803,39 @@
  ],
  "health": {
   "Adobe": {
-   "fails": 6,
+   "fails": 7,
    "last_error": "rate-limited/blocked (HTTP 429) by adobe.wd5.myworkdayjobs.com"
   },
   "Boeing": {
-   "fails": 3,
+   "fails": 4,
    "last_error": "rate-limited/blocked (HTTP 429) by boeing.wd1.myworkdayjobs.com"
   },
   "CrowdStrike": {
-   "fails": 45,
+   "fails": 46,
    "last_error": "rate-limited/blocked (HTTP 429) by crowdstrike.wd5.myworkdayjobs.com"
   },
-  "Indeed": {
-   "fails": 5,
-   "last_error": "relay data is 17.3h old (>6h) - Olia's computer/Claude app needs to be online for this to refresh"
-  },
   "LinkedIn": {
-   "fails": 131,
-   "last_error": "rate-limited/blocked (HTTP 429) by www.linkedin.com"
+   "fails": 132,
+   "last_error": "rate-limited/blocked (HTTP 429) by www.linkedin.com - only 20 jobs collected before the block"
+  },
+  "Microsoft": {
+   "fails": 1,
+   "last_error": "rate-limited/blocked (HTTP 429) by apply.careers.microsoft.com"
+  },
+  "Nordstrom": {
+   "fails": 1,
+   "last_error": "rate-limited/blocked (HTTP 429) by nordstrom.wd501.myworkdayjobs.com"
+  },
+  "Starbucks": {
+   "fails": 1,
+   "last_error": "rate-limited/blocked (HTTP 429) by apply.starbucks.com"
   },
   "T-Mobile": {
-   "fails": 34,
+   "fails": 35,
    "last_error": "rate-limited/blocked (HTTP 429) by tmobile.wd1.myworkdayjobs.com"
   },
   "Zillow": {
-   "fails": 79,
+   "fails": 80,
    "last_error": "rate-limited/blocked (HTTP 429) by zillow.wd5.myworkdayjobs.com"
   }
  },
@@ -1893,7 +1901,6 @@
   "Alaska Air Group:AC1571A1EC3C4113818FB2E12BA8D3EF": "2026-11-12T20:09:24.610500+00:00",
   "Amazon:10558493": "2026-10-14T19:06:33.226202+00:00",
   "Amazon:10558495": "2026-10-14T19:06:33.226202+00:00",
-  "Amazon:10564394": "2026-10-12T19:09:44.943756+00:00",
   "Amazon:10567450": "2026-10-15T16:05:04.783327+00:00",
   "Amazon:10576505": "2026-10-12T23:08:47.288403+00:00",
   "Amazon:10576622": "2026-10-13T03:08:39.782201+00:00",
@@ -2146,7 +2153,6 @@
   "Boeing:JR2026520704": "2026-11-10T21:09:13.911995+00:00",
   "Boeing:JR2026521649": "2026-10-27T23:10:50.594432+00:00",
   "Boeing:JR2026522398": "2026-10-15T19:08:30.526361+00:00",
-  "Boeing:JR2026522540": "2026-10-12T19:09:44.943756+00:00",
   "Boeing:JR2026522858": "2026-11-04T20:10:13.259905+00:00",
   "Boeing:JR2026522998": "2026-11-20T02:41:25.354841+00:00",
   "Boeing:JR2026523175": "2026-11-04T17:36:19.849810+00:00",
@@ -2513,6 +2519,7 @@
   "Company boards (Greenhouse):anthropic-5502037008": "2026-12-07T15:41:37.158126+00:00",
   "Company boards (Greenhouse):anthropic-5504163008": "2026-12-11T17:12:48.956337+00:00",
   "Company boards (Greenhouse):anthropic-5505693008": "2026-12-09T03:39:01.771044+00:00",
+  "Company boards (Greenhouse):anthropic-5505998008": "2026-12-11T19:12:33.748749+00:00",
   "Company boards (Greenhouse):anthropic-5506885008": "2026-12-09T22:12:33.514764+00:00",
   "Company boards (Greenhouse):asana-8244205": "2026-10-15T20:01:21.325490+00:00",
   "Company boards (Greenhouse):asana-8262890": "2026-10-26T17:01:32.270577+00:00",
@@ -3014,6 +3021,7 @@
   "Indeed:eb9b14bc879f333a": "2026-11-19T20:08:44.554159+00:00",
   "Indeed:f00076929aedc3d5": "2026-11-11T02:38:24.459564+00:00",
   "Indeed:f0ed9038e172b638": "2026-11-05T18:09:51.160698+00:00",
+  "Indeed:f461d9a95c0f4199": "2026-12-11T19:12:33.748749+00:00",
   "Indeed:f97108745adc4040": "2026-11-23T23:08:39.281232+00:00",
   "Indeed:fba6f97b5bb5d45a": "2026-11-24T13:12:09.750913+00:00",
   "Indeed:fc8badeb24cfcb68": "2026-11-24T07:08:59.953724+00:00",
@@ -4502,6 +4510,7 @@
   "Salesforce:JR369798": "2026-12-07T16:57:50.703181+00:00",
   "Salesforce:JR369892": "2026-12-05T10:21:20.545089+00:00",
   "Salesforce:JR369931": "2026-12-08T15:08:28.907072+00:00",
+  "Salesforce:JR369997": "2026-12-11T19:12:33.748749+00:00",
   "Salesforce:JR370016": "2026-12-05T10:21:20.545089+00:00",
   "Salesforce:JR370070": "2026-12-02T17:08:38.040854+00:00",
   "Salesforce:JR370110": "2026-12-08T15:08:28.907072+00:00",
