@@ -803,39 +803,27 @@
  ],
  "health": {
   "Adobe": {
-   "fails": 7,
+   "fails": 8,
    "last_error": "rate-limited/blocked (HTTP 429) by adobe.wd5.myworkdayjobs.com"
   },
   "Boeing": {
-   "fails": 4,
+   "fails": 5,
    "last_error": "rate-limited/blocked (HTTP 429) by boeing.wd1.myworkdayjobs.com"
   },
   "CrowdStrike": {
-   "fails": 46,
+   "fails": 47,
    "last_error": "rate-limited/blocked (HTTP 429) by crowdstrike.wd5.myworkdayjobs.com"
   },
   "LinkedIn": {
-   "fails": 132,
-   "last_error": "rate-limited/blocked (HTTP 429) by www.linkedin.com - only 20 jobs collected before the block"
-  },
-  "Microsoft": {
-   "fails": 1,
-   "last_error": "rate-limited/blocked (HTTP 429) by apply.careers.microsoft.com"
-  },
-  "Nordstrom": {
-   "fails": 1,
-   "last_error": "rate-limited/blocked (HTTP 429) by nordstrom.wd501.myworkdayjobs.com"
-  },
-  "Starbucks": {
-   "fails": 1,
-   "last_error": "rate-limited/blocked (HTTP 429) by apply.starbucks.com"
+   "fails": 133,
+   "last_error": "rate-limited/blocked (HTTP 429) by www.linkedin.com"
   },
   "T-Mobile": {
-   "fails": 35,
+   "fails": 36,
    "last_error": "rate-limited/blocked (HTTP 429) by tmobile.wd1.myworkdayjobs.com"
   },
   "Zillow": {
-   "fails": 80,
+   "fails": 81,
    "last_error": "rate-limited/blocked (HTTP 429) by zillow.wd5.myworkdayjobs.com"
   }
  },
@@ -2136,6 +2124,7 @@
   "Amazon:10625047": "2026-12-10T20:10:11.085829+00:00",
   "Amazon:10625782": "2026-12-10T20:10:11.085829+00:00",
   "Amazon:10626866": "2026-12-11T15:27:03.276061+00:00",
+  "Amazon:10627228": "2026-12-11T20:43:38.896854+00:00",
   "Boeing:JR2026510311": "2026-10-16T17:28:06.731197+00:00",
   "Boeing:JR2026512782": "2026-11-21T00:19:27.173020+00:00",
   "Boeing:JR2026515431": "2026-10-23T14:13:33.243839+00:00",
@@ -2425,7 +2414,6 @@
   "Company boards (Ashby):snowflake-70ae927e-3714-4dd5-9c39-fcebb0cbd387": "2026-11-11T08:30:56.596891+00:00",
   "Company boards (Ashby):snowflake-8d740569-d700-454a-9242-18c5488a7f19": "2026-11-05T02:54:28.200176+00:00",
   "Company boards (Ashby):snowflake-a4f42e1c-ea21-4e3e-9df5-45dd8aa1da0c": "2026-12-11T15:27:03.276061+00:00",
-  "Company boards (Ashby):snowflake-a9a18bcd-638b-41f1-bd6c-be1c3be15aca": "2026-10-12T20:09:27.176684+00:00",
   "Company boards (Ashby):snowflake-ad117694-c178-476e-8f7a-ded4f6f1b378": "2026-10-16T17:28:06.731197+00:00",
   "Company boards (Ashby):snowflake-f06268bb-40d8-4e57-82c5-31ec5844bf92": "2026-11-11T14:11:49.334235+00:00",
   "Company boards (Ashby):snowflake-f0dfa3f8-0bed-4e4b-97ff-825eb19fa894": "2026-10-20T22:08:56.988964+00:00",
@@ -3003,7 +2991,6 @@
   "Indeed:8b50b1dd3dbb1cfa": "2026-10-19T17:09:10.922234+00:00",
   "Indeed:8cda9dda0e9cd1f5": "2026-11-18T19:09:13.450380+00:00",
   "Indeed:921c785e884abb97": "2026-11-06T18:08:40.555947+00:00",
-  "Indeed:93eb32fd3591b5d8": "2026-10-12T20:09:27.176684+00:00",
   "Indeed:a1aa5dde4bc5357d": "2026-10-23T09:03:14.207353+00:00",
   "Indeed:a5d648f0aef87ca2": "2026-12-08T17:08:47.419717+00:00",
   "Indeed:a7c6ea42821b7f81": "2026-10-19T19:09:12.441006+00:00",
@@ -4223,7 +4210,6 @@
   "Microsoft:1970393557026066": "2026-10-14T23:30:29.942629+00:00",
   "Microsoft:1970393557026112": "2026-10-16T18:26:28.839702+00:00",
   "Microsoft:1970393557026551": "2026-10-14T23:30:29.942629+00:00",
-  "Microsoft:1970393557026693": "2026-10-12T20:09:27.176684+00:00",
   "Microsoft:1970393557026794": "2026-10-15T16:05:04.783327+00:00",
   "Microsoft:1970393557026899": "2026-10-14T14:10:01.072809+00:00",
   "Microsoft:1970393557026900": "2026-10-14T14:10:01.072809+00:00",
@@ -4307,6 +4293,7 @@
   "Microsoft:1970393557114964": "2026-12-09T19:12:51.888733+00:00",
   "Microsoft:1970393557115436": "2026-12-11T18:12:26.094266+00:00",
   "Microsoft:1970393557130722": "2026-12-07T19:08:00.440557+00:00",
+  "Microsoft:1970393557131217": "2026-12-11T20:43:38.896854+00:00",
   "Microsoft:1970393557133879": "2026-12-11T17:12:48.956337+00:00",
   "Nordstrom:R-872034": "2026-10-28T17:18:13.210720+00:00",
   "Nordstrom:R-886450": "2026-10-12T21:10:32.370165+00:00",
@@ -4533,6 +4520,7 @@
   "Starbucks:481082104039": "2026-12-10T03:32:48.669984+00:00",
   "Starbucks:481082193976": "2026-12-03T17:26:12.751076+00:00",
   "Starbucks:481082288696": "2026-12-09T02:08:39.496018+00:00",
+  "Starbucks:481082338160": "2026-12-11T20:43:38.896854+00:00",
   "T-Mobile:REQ349332": "2026-10-27T16:19:05.095066+00:00",
   "T-Mobile:REQ362630": "2026-11-24T07:08:59.953724+00:00",
   "T-Mobile:REQ365679": "2026-10-30T18:08:58.806463+00:00",
