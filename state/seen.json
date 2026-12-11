@@ -803,35 +803,31 @@
  ],
  "health": {
   "Adobe": {
-   "fails": 5,
+   "fails": 6,
    "last_error": "rate-limited/blocked (HTTP 429) by adobe.wd5.myworkdayjobs.com"
   },
   "Boeing": {
-   "fails": 2,
+   "fails": 3,
    "last_error": "rate-limited/blocked (HTTP 429) by boeing.wd1.myworkdayjobs.com"
   },
   "CrowdStrike": {
-   "fails": 44,
+   "fails": 45,
    "last_error": "rate-limited/blocked (HTTP 429) by crowdstrike.wd5.myworkdayjobs.com"
   },
   "Indeed": {
-   "fails": 4,
-   "last_error": "relay data is 16.3h old (>6h) - Olia's computer/Claude app needs to be online for this to refresh"
+   "fails": 5,
+   "last_error": "relay data is 17.3h old (>6h) - Olia's computer/Claude app needs to be online for this to refresh"
   },
   "LinkedIn": {
-   "fails": 130,
+   "fails": 131,
    "last_error": "rate-limited/blocked (HTTP 429) by www.linkedin.com"
   },
-  "Nordstrom": {
-   "fails": 1,
-   "last_error": "rate-limited/blocked (HTTP 429) by nordstrom.wd501.myworkdayjobs.com"
-  },
   "T-Mobile": {
-   "fails": 33,
+   "fails": 34,
    "last_error": "rate-limited/blocked (HTTP 429) by tmobile.wd1.myworkdayjobs.com"
   },
   "Zillow": {
-   "fails": 78,
+   "fails": 79,
    "last_error": "rate-limited/blocked (HTTP 429) by zillow.wd5.myworkdayjobs.com"
   }
  },
@@ -2833,6 +2829,7 @@
   "Company boards (Greenhouse):rubrik-8395431": "2026-11-24T19:08:23.808408+00:00",
   "Company boards (Greenhouse):rubrik-8401400": "2026-11-23T10:23:18.794662+00:00",
   "Company boards (Greenhouse):rubrik-8406183": "2026-11-23T16:40:29.113176+00:00",
+  "Company boards (Greenhouse):rubrik-8477173": "2026-12-11T18:12:26.094266+00:00",
   "Company boards (Greenhouse):samsara-8175608": "2026-12-07T22:08:28.116728+00:00",
   "Company boards (Greenhouse):samsara-8327792": "2026-11-12T00:17:51.591466+00:00",
   "Company boards (Greenhouse):samsara-8331168": "2026-11-18T18:09:00.991046+00:00",
@@ -2934,6 +2931,7 @@
   "Company boards (Lever):zoox-11a8089e-0c7b-473a-bda5-810b8ba8acc7": "2026-11-13T20:51:04.647848+00:00",
   "Company boards (Lever):zoox-33225e1d-dd21-4ffe-b2bd-164d5a602457": "2026-10-22T17:52:03.404379+00:00",
   "Company boards (Lever):zoox-51af47c0-7243-4f27-b13b-dbcde4c06781": "2026-10-14T00:09:04.150223+00:00",
+  "Company boards (Lever):zoox-878b7756-0d92-40e5-8f49-f46b075944b1": "2026-12-11T18:12:26.094266+00:00",
   "Company boards (Lever):zoox-94942f6a-46a9-43c3-8584-840158ec8cd6": "2026-11-12T21:52:58.077118+00:00",
   "Company boards (Lever):zoox-9794061d-dde9-42d1-996a-8e21d5ac2433": "2026-11-24T15:44:35.826403+00:00",
   "Company boards (Lever):zoox-9e5326f4-d879-465f-8118-4584b1ba6018": "2026-11-06T20:08:47.896499+00:00",
@@ -4299,6 +4297,7 @@
   "Microsoft:1970393557114662": "2026-12-07T19:08:00.440557+00:00",
   "Microsoft:1970393557114689": "2026-12-10T20:42:42.736281+00:00",
   "Microsoft:1970393557114964": "2026-12-09T19:12:51.888733+00:00",
+  "Microsoft:1970393557115436": "2026-12-11T18:12:26.094266+00:00",
   "Microsoft:1970393557130722": "2026-12-07T19:08:00.440557+00:00",
   "Microsoft:1970393557133879": "2026-12-11T17:12:48.956337+00:00",
   "Nordstrom:R-872034": "2026-10-28T17:18:13.210720+00:00",
@@ -4511,6 +4510,7 @@
   "Salesforce:JR370485": "2026-12-05T10:21:20.545089+00:00",
   "Salesforce:JR370559": "2026-12-05T10:21:20.545089+00:00",
   "Salesforce:JR370728": "2026-12-08T01:08:45.401429+00:00",
+  "Salesforce:JR371287": "2026-12-11T18:12:26.094266+00:00",
   "Salesforce:JR371431": "2026-12-09T16:08:46.887906+00:00",
   "Snohomish County (gov):5570218": "2026-12-10T20:10:11.085829+00:00",
   "Starbucks:481081171846": "2026-10-13T17:35:56.440883+00:00",
