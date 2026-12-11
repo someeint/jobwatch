@@ -803,31 +803,31 @@
  ],
  "health": {
   "Adobe": {
-   "fails": 9,
+   "fails": 10,
    "last_error": "rate-limited/blocked (HTTP 429) by adobe.wd5.myworkdayjobs.com"
   },
   "Boeing": {
-   "fails": 6,
+   "fails": 7,
    "last_error": "rate-limited/blocked (HTTP 429) by boeing.wd1.myworkdayjobs.com"
   },
   "CrowdStrike": {
-   "fails": 48,
+   "fails": 49,
    "last_error": "rate-limited/blocked (HTTP 429) by crowdstrike.wd5.myworkdayjobs.com"
   },
   "LinkedIn": {
-   "fails": 134,
+   "fails": 135,
    "last_error": "rate-limited/blocked (HTTP 429) by www.linkedin.com - only 20 jobs collected before the block"
   },
-  "Microsoft": {
+  "Nordstrom": {
    "fails": 1,
-   "last_error": "rate-limited/blocked (HTTP 429) by apply.careers.microsoft.com"
+   "last_error": "rate-limited/blocked (HTTP 429) by nordstrom.wd501.myworkdayjobs.com"
   },
   "T-Mobile": {
-   "fails": 37,
+   "fails": 38,
    "last_error": "rate-limited/blocked (HTTP 429) by tmobile.wd1.myworkdayjobs.com"
   },
   "Zillow": {
-   "fails": 82,
+   "fails": 83,
    "last_error": "rate-limited/blocked (HTTP 429) by zillow.wd5.myworkdayjobs.com"
   }
  },
@@ -2512,6 +2512,7 @@
   "Company boards (Greenhouse):anthropic-5505693008": "2026-12-09T03:39:01.771044+00:00",
   "Company boards (Greenhouse):anthropic-5505998008": "2026-12-11T19:12:33.748749+00:00",
   "Company boards (Greenhouse):anthropic-5506885008": "2026-12-09T22:12:33.514764+00:00",
+  "Company boards (Greenhouse):anthropic-5507996008": "2026-12-11T22:12:39.785252+00:00",
   "Company boards (Greenhouse):asana-8244205": "2026-10-15T20:01:21.325490+00:00",
   "Company boards (Greenhouse):asana-8262890": "2026-10-26T17:01:32.270577+00:00",
   "Company boards (Greenhouse):asana-8293752": "2026-12-03T17:26:12.751076+00:00",
@@ -2739,8 +2740,6 @@
   "Company boards (Greenhouse):okta-8248427": "2026-10-20T01:47:30.853418+00:00",
   "Company boards (Greenhouse):okta-8260972": "2026-10-30T18:08:58.806463+00:00",
   "Company boards (Greenhouse):okta-8273327": "2026-10-13T09:09:19.990036+00:00",
-  "Company boards (Greenhouse):okta-8275271": "2026-10-12T22:10:17.785465+00:00",
-  "Company boards (Greenhouse):okta-8275286": "2026-10-12T22:10:17.785465+00:00",
   "Company boards (Greenhouse):okta-8283646": "2026-10-15T06:32:13.275540+00:00",
   "Company boards (Greenhouse):okta-8284216": "2026-11-03T21:09:11.323847+00:00",
   "Company boards (Greenhouse):okta-8299845": "2026-10-20T21:08:46.868225+00:00",
@@ -3028,6 +3027,7 @@
   "King County (gov):5563606": "2026-12-01T17:09:03.928937+00:00",
   "King County (gov):5564136": "2026-12-04T10:39:32.754232+00:00",
   "King County (gov):5567486": "2026-12-07T15:41:37.158126+00:00",
+  "King County (gov):5578272": "2026-12-11T22:12:39.785252+00:00",
   "LinkedIn:2148455051": "2026-10-14T17:17:53.545643+00:00",
   "LinkedIn:3482555647": "2026-10-22T15:48:27.201077+00:00",
   "LinkedIn:4398723088": "2026-12-02T14:10:17.355836+00:00",
@@ -3194,7 +3194,6 @@
   "LinkedIn:4478478849": "2026-10-14T19:06:33.226202+00:00",
   "LinkedIn:4478549071": "2026-11-09T21:09:04.398359+00:00",
   "LinkedIn:4478575807": "2026-10-13T03:46:36.728560+00:00",
-  "LinkedIn:4478583396": "2026-10-12T22:10:17.785465+00:00",
   "LinkedIn:4478604212": "2026-11-10T17:48:39.834606+00:00",
   "LinkedIn:4478605506": "2026-10-19T18:09:19.613474+00:00",
   "LinkedIn:4478608437": "2026-10-19T18:09:19.613474+00:00",
@@ -4204,7 +4203,6 @@
   "Microsoft:1970393556999267": "2026-10-27T20:47:12.496631+00:00",
   "Microsoft:1970393556999971": "2026-12-09T19:12:51.888733+00:00",
   "Microsoft:1970393557001415": "2026-12-04T09:09:25.273451+00:00",
-  "Microsoft:1970393557016409": "2026-10-12T22:10:17.785465+00:00",
   "Microsoft:1970393557021845": "2026-10-20T18:10:11.726414+00:00",
   "Microsoft:1970393557022498": "2026-10-13T22:09:24.538281+00:00",
   "Microsoft:1970393557024804": "2026-10-14T20:53:02.374355+00:00",
@@ -4299,7 +4297,6 @@
   "Microsoft:1970393557131217": "2026-12-11T20:43:38.896854+00:00",
   "Microsoft:1970393557133879": "2026-12-11T17:12:48.956337+00:00",
   "Nordstrom:R-872034": "2026-10-28T17:18:13.210720+00:00",
-  "Nordstrom:R-886720": "2026-10-12T22:10:17.785465+00:00",
   "Nordstrom:R-886831": "2026-10-14T13:57:32.909364+00:00",
   "Nordstrom:R-887824": "2026-10-15T21:08:27.836188+00:00",
   "Nordstrom:R-888467": "2026-10-16T20:51:46.084385+00:00",
