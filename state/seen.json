@@ -803,47 +803,35 @@
  ],
  "health": {
   "Adobe": {
-   "fails": 1,
+   "fails": 2,
    "last_error": "rate-limited/blocked (HTTP 429) by adobe.wd5.myworkdayjobs.com"
   },
   "Boeing": {
-   "fails": 14,
+   "fails": 15,
    "last_error": "rate-limited/blocked (HTTP 429) by boeing.wd1.myworkdayjobs.com"
   },
-  "City of Seattle (gov)": {
-   "fails": 1,
-   "last_error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=seattle&sort=PostingDate&isDescendingSort=true&page=1 (Caused by"
-  },
-  "City of Tacoma (gov)": {
-   "fails": 1,
-   "last_error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=tacoma&sort=PostingDate&isDescendingSort=true&page=1 (Caused by "
-  },
   "CrowdStrike": {
-   "fails": 3,
+   "fails": 4,
    "last_error": "rate-limited/blocked (HTTP 429) by crowdstrike.wd5.myworkdayjobs.com"
   },
-  "King County (gov)": {
-   "fails": 1,
-   "last_error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=kingcounty&sort=PostingDate&isDescendingSort=true&page=1 (Caused"
-  },
   "LinkedIn": {
-   "fails": 142,
+   "fails": 143,
    "last_error": "rate-limited/blocked (HTTP 429) by www.linkedin.com - only 10 jobs collected before the block"
   },
   "Microsoft": {
-   "fails": 1,
+   "fails": 2,
    "last_error": "rate-limited/blocked (HTTP 429) by apply.careers.microsoft.com"
   },
-  "Snohomish County (gov)": {
+  "Nordstrom": {
    "fails": 1,
-   "last_error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=snohomish&sort=PostingDate&isDescendingSort=true&page=1 (Caused "
+   "last_error": "rate-limited/blocked (HTTP 429) by nordstrom.wd501.myworkdayjobs.com"
   },
   "T-Mobile": {
-   "fails": 4,
+   "fails": 5,
    "last_error": "rate-limited/blocked (HTTP 429) by tmobile.wd1.myworkdayjobs.com"
   },
   "Zillow": {
-   "fails": 90,
+   "fails": 91,
    "last_error": "rate-limited/blocked (HTTP 429) by zillow.wd5.myworkdayjobs.com"
   }
  },
@@ -2175,8 +2163,6 @@
   "Boeing:JR2026524396": "2026-11-19T01:08:34.533398+00:00",
   "Boeing:JR2026524442": "2026-11-10T17:48:39.834606+00:00",
   "Boeing:JR2026524946": "2026-11-09T22:09:55.868024+00:00",
-  "Boeing:JR2026525337": "2026-10-13T05:08:50.999681+00:00",
-  "Boeing:JR2026525390": "2026-10-13T05:08:50.999681+00:00",
   "Boeing:JR2026525484": "2026-10-15T16:05:04.783327+00:00",
   "Boeing:JR2026525494": "2026-11-11T23:27:39.711167+00:00",
   "Boeing:JR2026525628": "2026-11-19T01:08:34.533398+00:00",
@@ -2834,7 +2820,6 @@
   "Company boards (Greenhouse):roblox-8383958": "2026-11-17T20:09:09.655155+00:00",
   "Company boards (Greenhouse):roblox-8440676": "2026-12-09T21:12:34.989695+00:00",
   "Company boards (Greenhouse):roblox-8457757": "2026-12-08T01:08:45.401429+00:00",
-  "Company boards (Greenhouse):rubrik-8222564": "2026-10-13T05:08:50.999681+00:00",
   "Company boards (Greenhouse):rubrik-8273254": "2026-10-13T18:09:14.696612+00:00",
   "Company boards (Greenhouse):rubrik-8303682": "2026-10-20T16:08:35.355339+00:00",
   "Company boards (Greenhouse):rubrik-8304669": "2026-10-21T20:50:49.539923+00:00",
