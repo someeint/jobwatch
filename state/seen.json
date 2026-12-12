@@ -1,10 +1,6 @@
 {
  "alerts": [
   {
-   "s": 78,
-   "t": "2026-10-02T16:42:22.792146+00:00"
-  },
-  {
    "s": 82,
    "t": "2026-10-02T17:09:12.474791+00:00"
   },
@@ -799,23 +795,31 @@
   {
    "s": 78,
    "t": "2026-12-10T20:10:11.085829+00:00"
+  },
+  {
+   "s": 76,
+   "t": "2026-12-12T02:12:26.653140+00:00"
   }
  ],
  "health": {
+  "Adobe": {
+   "fails": 1,
+   "last_error": "rate-limited/blocked (HTTP 429) by adobe.wd5.myworkdayjobs.com"
+  },
   "Boeing": {
-   "fails": 10,
+   "fails": 11,
    "last_error": "rate-limited/blocked (HTTP 429) by boeing.wd1.myworkdayjobs.com"
   },
-  "CrowdStrike": {
-   "fails": 52,
-   "last_error": "rate-limited/blocked (HTTP 429) by crowdstrike.wd5.myworkdayjobs.com"
-  },
   "LinkedIn": {
-   "fails": 138,
-   "last_error": "rate-limited/blocked (HTTP 429) by www.linkedin.com - only 10 jobs collected before the block"
+   "fails": 139,
+   "last_error": "rate-limited/blocked (HTTP 429) by www.linkedin.com"
+  },
+  "T-Mobile": {
+   "fails": 1,
+   "last_error": "rate-limited/blocked (HTTP 429) by tmobile.wd1.myworkdayjobs.com"
   },
   "Zillow": {
-   "fails": 86,
+   "fails": 87,
    "last_error": "rate-limited/blocked (HTTP 429) by zillow.wd5.myworkdayjobs.com"
   }
  },
@@ -1001,6 +1005,7 @@
   "65603094fe131a6f": "2026-10-16T03:08:19.301249+00:00",
   "6584db95bbca2be9": "2026-09-19T18:31:08.637985+00:00",
   "6619d223fe483ab3": "2026-10-30T16:10:12.931724+00:00",
+  "661bd553c4e8db62": "2026-12-12T02:12:26.653140+00:00",
   "6662f5c76abf453a": "2026-12-01T16:21:24.757348+00:00",
   "67135491205333e2": "2026-09-19T18:31:08.637985+00:00",
   "6770ccd8c90572a1": "2026-09-19T18:31:08.637985+00:00",
@@ -1313,6 +1318,7 @@
   "CrowdStrike:R29967": "2026-09-19T18:31:08.637985+00:00",
   "CrowdStrike:R29968": "2026-09-19T18:31:08.637985+00:00",
   "CrowdStrike:R30565": "2026-12-01T00:08:38.535134+00:00",
+  "CrowdStrike:R31135": "2026-12-12T02:12:26.653140+00:00",
   "Indeed:02476287c6263b2e": "2026-10-02T00:09:16.487928+00:00",
   "Indeed:02744acd702a8496": "2026-10-08T18:52:59.131833+00:00",
   "Indeed:1161dca7f05cc609": "2026-09-26T18:00:53.245317+00:00",
@@ -2117,6 +2123,7 @@
   "Amazon:10625782": "2026-12-10T20:10:11.085829+00:00",
   "Amazon:10626866": "2026-12-11T15:27:03.276061+00:00",
   "Amazon:10627228": "2026-12-11T20:43:38.896854+00:00",
+  "Amazon:10627457": "2026-12-12T02:12:26.653140+00:00",
   "Boeing:JR2026510311": "2026-10-16T17:28:06.731197+00:00",
   "Boeing:JR2026512782": "2026-11-21T00:19:27.173020+00:00",
   "Boeing:JR2026515431": "2026-10-23T14:13:33.243839+00:00",
@@ -4361,7 +4368,6 @@
   "Salesforce:JR363778": "2026-10-20T02:48:08.507343+00:00",
   "Salesforce:JR363782": "2026-10-14T17:17:53.545643+00:00",
   "Salesforce:JR363789": "2026-10-14T12:23:12.246512+00:00",
-  "Salesforce:JR363801": "2026-10-13T02:08:50.015031+00:00",
   "Salesforce:JR363929": "2026-10-20T02:48:08.507343+00:00",
   "Salesforce:JR363941": "2026-10-21T20:08:40.610092+00:00",
   "Salesforce:JR363970": "2026-10-15T21:08:27.836188+00:00",
