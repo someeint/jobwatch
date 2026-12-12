@@ -803,39 +803,27 @@
  ],
  "health": {
   "Adobe": {
-   "fails": 1,
+   "fails": 2,
    "last_error": "rate-limited/blocked (HTTP 429) by adobe.wd5.myworkdayjobs.com"
   },
   "Boeing": {
-   "fails": 25,
+   "fails": 26,
    "last_error": "rate-limited/blocked (HTTP 429) by boeing.wd1.myworkdayjobs.com"
   },
   "CrowdStrike": {
-   "fails": 7,
+   "fails": 8,
    "last_error": "rate-limited/blocked (HTTP 429) by crowdstrike.wd5.myworkdayjobs.com"
   },
   "LinkedIn": {
-   "fails": 153,
-   "last_error": "rate-limited/blocked (HTTP 429) by www.linkedin.com - only 10 jobs collected before the block"
-  },
-  "Microsoft": {
-   "fails": 2,
-   "last_error": "rate-limited/blocked (HTTP 429) by apply.careers.microsoft.com"
-  },
-  "Nordstrom": {
-   "fails": 1,
-   "last_error": "rate-limited/blocked (HTTP 429) by nordstrom.wd501.myworkdayjobs.com"
-  },
-  "Starbucks": {
-   "fails": 1,
-   "last_error": "rate-limited/blocked (HTTP 429) by apply.starbucks.com"
+   "fails": 154,
+   "last_error": "rate-limited/blocked (HTTP 429) by www.linkedin.com"
   },
   "T-Mobile": {
-   "fails": 4,
+   "fails": 5,
    "last_error": "rate-limited/blocked (HTTP 429) by tmobile.wd1.myworkdayjobs.com"
   },
   "Zillow": {
-   "fails": 101,
+   "fails": 102,
    "last_error": "rate-limited/blocked (HTTP 429) by zillow.wd5.myworkdayjobs.com"
   }
  },
@@ -2471,7 +2459,6 @@
   "Company boards (Greenhouse):anthropic-5447368008": "2026-10-16T14:09:44.625346+00:00",
   "Company boards (Greenhouse):anthropic-5449415008": "2026-10-16T20:51:46.084385+00:00",
   "Company boards (Greenhouse):anthropic-5449880008": "2026-11-04T20:10:13.259905+00:00",
-  "Company boards (Greenhouse):anthropic-5451081008": "2026-10-13T22:54:04.593348+00:00",
   "Company boards (Greenhouse):anthropic-5453262008": "2026-10-15T01:43:39.678923+00:00",
   "Company boards (Greenhouse):anthropic-5453548008": "2026-10-15T22:08:41.491499+00:00",
   "Company boards (Greenhouse):anthropic-5453550008": "2026-10-15T22:08:41.491499+00:00",
@@ -2549,7 +2536,6 @@
   "Company boards (Greenhouse):chime-8958818002": "2026-11-23T18:29:04.827582+00:00",
   "Company boards (Greenhouse):chime-8967435002": "2026-12-07T15:41:37.158126+00:00",
   "Company boards (Greenhouse):cloudflare-8233538": "2026-10-16T17:28:06.731197+00:00",
-  "Company boards (Greenhouse):cloudflare-8275611": "2026-10-13T22:54:04.593348+00:00",
   "Company boards (Greenhouse):cloudflare-8278383": "2026-10-14T12:23:12.246512+00:00",
   "Company boards (Greenhouse):cloudflare-8279302": "2026-10-20T18:10:11.726414+00:00",
   "Company boards (Greenhouse):cloudflare-8282783": "2026-10-16T17:28:06.731197+00:00",
