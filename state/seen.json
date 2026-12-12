@@ -802,28 +802,40 @@
   }
  ],
  "health": {
+  "Adobe": {
+   "fails": 1,
+   "last_error": "rate-limited/blocked (HTTP 429) by adobe.wd5.myworkdayjobs.com"
+  },
   "Boeing": {
-   "fails": 24,
+   "fails": 25,
    "last_error": "rate-limited/blocked (HTTP 429) by boeing.wd1.myworkdayjobs.com"
   },
   "CrowdStrike": {
-   "fails": 6,
+   "fails": 7,
    "last_error": "rate-limited/blocked (HTTP 429) by crowdstrike.wd5.myworkdayjobs.com"
   },
   "LinkedIn": {
-   "fails": 152,
-   "last_error": "rate-limited/blocked (HTTP 429) by www.linkedin.com - only 20 jobs collected before the block"
+   "fails": 153,
+   "last_error": "rate-limited/blocked (HTTP 429) by www.linkedin.com - only 10 jobs collected before the block"
   },
   "Microsoft": {
-   "fails": 1,
+   "fails": 2,
    "last_error": "rate-limited/blocked (HTTP 429) by apply.careers.microsoft.com"
   },
+  "Nordstrom": {
+   "fails": 1,
+   "last_error": "rate-limited/blocked (HTTP 429) by nordstrom.wd501.myworkdayjobs.com"
+  },
+  "Starbucks": {
+   "fails": 1,
+   "last_error": "rate-limited/blocked (HTTP 429) by apply.starbucks.com"
+  },
   "T-Mobile": {
-   "fails": 3,
+   "fails": 4,
    "last_error": "rate-limited/blocked (HTTP 429) by tmobile.wd1.myworkdayjobs.com"
   },
   "Zillow": {
-   "fails": 100,
+   "fails": 101,
    "last_error": "rate-limited/blocked (HTTP 429) by zillow.wd5.myworkdayjobs.com"
   }
  },
@@ -1895,7 +1907,6 @@
   "Amazon:10558493": "2026-10-14T19:06:33.226202+00:00",
   "Amazon:10558495": "2026-10-14T19:06:33.226202+00:00",
   "Amazon:10567450": "2026-10-15T16:05:04.783327+00:00",
-  "Amazon:10577725": "2026-10-13T22:09:24.538281+00:00",
   "Amazon:10578105": "2026-10-14T00:09:04.150223+00:00",
   "Amazon:10578303": "2026-10-14T12:23:12.246512+00:00",
   "Amazon:10578732": "2026-10-26T19:10:17.558585+00:00",
@@ -2283,7 +2294,6 @@
   "Company boards (Ashby):openai-27ffc700-ce7c-47e1-bb92-7a9ed846669b": "2026-11-24T07:08:59.953724+00:00",
   "Company boards (Ashby):openai-2928f960-8f97-4bb6-aafd-3ffbe70d5ea8": "2026-11-17T20:09:09.655155+00:00",
   "Company boards (Ashby):openai-2b4aa186-a90c-4e6c-a544-5f2cc8558525": "2026-10-29T20:10:38.298445+00:00",
-  "Company boards (Ashby):openai-2bdd1b8b-2883-40fb-b006-583959ad4c5f": "2026-10-13T22:09:24.538281+00:00",
   "Company boards (Ashby):openai-2c531790-726c-4d39-b3bd-900c59a09a4d": "2026-11-05T18:09:51.160698+00:00",
   "Company boards (Ashby):openai-30094f74-2213-4251-a924-806cab36a8be": "2026-11-17T18:09:18.390279+00:00",
   "Company boards (Ashby):openai-30f81604-869b-44f3-bc3a-93b38d5dcf55": "2026-11-30T20:09:35.840928+00:00",
@@ -2335,7 +2345,6 @@
   "Company boards (Ashby):openai-811d3085-41fb-4e6d-8003-617fbde96818": "2026-11-23T16:40:29.113176+00:00",
   "Company boards (Ashby):openai-83ac3381-99c0-46a0-897c-abcd8699b466": "2026-11-19T04:23:53.000564+00:00",
   "Company boards (Ashby):openai-88d4dce1-a3ef-495f-b711-54988812336b": "2026-10-29T18:11:24.342560+00:00",
-  "Company boards (Ashby):openai-8ad567c5-70ca-46bf-85ae-eb5bbc8a2a39": "2026-10-13T22:09:24.538281+00:00",
   "Company boards (Ashby):openai-8d332d03-1f38-40e3-85be-b4c99231a896": "2026-11-03T20:09:14.296688+00:00",
   "Company boards (Ashby):openai-8f2d7c1e-7a76-4145-9a9d-b71a12ef9ad4": "2026-11-10T04:35:55.750448+00:00",
   "Company boards (Ashby):openai-8fb1615c-34bf-47c4-a1d1-b7b2f836bbd3": "2026-11-05T02:54:28.200176+00:00",
@@ -2459,7 +2468,6 @@
   "Company boards (Greenhouse):airbnb-8462246": "2026-12-08T15:08:28.907072+00:00",
   "Company boards (Greenhouse):airbnb-8476108": "2026-12-11T15:27:03.276061+00:00",
   "Company boards (Greenhouse):anthropic-5390992008": "2026-10-19T17:09:10.922234+00:00",
-  "Company boards (Greenhouse):anthropic-5442842008": "2026-10-13T22:09:24.538281+00:00",
   "Company boards (Greenhouse):anthropic-5447368008": "2026-10-16T14:09:44.625346+00:00",
   "Company boards (Greenhouse):anthropic-5449415008": "2026-10-16T20:51:46.084385+00:00",
   "Company boards (Greenhouse):anthropic-5449880008": "2026-11-04T20:10:13.259905+00:00",
@@ -2583,7 +2591,6 @@
   "Company boards (Greenhouse):coinbase-8432016": "2026-12-08T18:46:19.630031+00:00",
   "Company boards (Greenhouse):databricks-8684079002": "2026-10-22T16:09:10.565930+00:00",
   "Company boards (Greenhouse):databricks-8762400002": "2026-11-13T23:09:27.753888+00:00",
-  "Company boards (Greenhouse):databricks-8885667002": "2026-10-13T22:09:24.538281+00:00",
   "Company boards (Greenhouse):databricks-8917482002": "2026-10-30T09:41:11.093479+00:00",
   "Company boards (Greenhouse):databricks-8917711002": "2026-10-29T17:11:38.734301+00:00",
   "Company boards (Greenhouse):databricks-8920618002": "2026-11-09T23:08:32.231102+00:00",
@@ -4189,7 +4196,6 @@
   "Microsoft:1970393556999971": "2026-12-09T19:12:51.888733+00:00",
   "Microsoft:1970393557001415": "2026-12-04T09:09:25.273451+00:00",
   "Microsoft:1970393557021845": "2026-10-20T18:10:11.726414+00:00",
-  "Microsoft:1970393557022498": "2026-10-13T22:09:24.538281+00:00",
   "Microsoft:1970393557024804": "2026-10-14T20:53:02.374355+00:00",
   "Microsoft:1970393557024891": "2026-10-20T01:47:30.853418+00:00",
   "Microsoft:1970393557025691": "2026-10-14T04:08:45.519736+00:00",
