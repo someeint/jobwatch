@@ -803,35 +803,31 @@
  ],
  "health": {
   "Adobe": {
-   "fails": 2,
+   "fails": 3,
    "last_error": "rate-limited/blocked (HTTP 429) by adobe.wd5.myworkdayjobs.com"
   },
   "Boeing": {
-   "fails": 3,
+   "fails": 4,
    "last_error": "rate-limited/blocked (HTTP 429) by boeing.wd1.myworkdayjobs.com"
   },
   "CrowdStrike": {
-   "fails": 14,
+   "fails": 15,
    "last_error": "rate-limited/blocked (HTTP 429) by crowdstrike.wd5.myworkdayjobs.com"
   },
   "LinkedIn": {
-   "fails": 10,
+   "fails": 11,
    "last_error": "rate-limited/blocked (HTTP 429) by www.linkedin.com - only 20 jobs collected before the block"
   },
   "Microsoft": {
-   "fails": 5,
+   "fails": 6,
    "last_error": "rate-limited/blocked (HTTP 429) by apply.careers.microsoft.com"
   },
-  "Nordstrom": {
-   "fails": 1,
-   "last_error": "rate-limited/blocked (HTTP 429) by nordstrom.wd501.myworkdayjobs.com"
-  },
   "T-Mobile": {
-   "fails": 2,
+   "fails": 3,
    "last_error": "rate-limited/blocked (HTTP 429) by tmobile.wd1.myworkdayjobs.com"
   },
   "Zillow": {
-   "fails": 118,
+   "fails": 119,
    "last_error": "rate-limited/blocked (HTTP 429) by zillow.wd5.myworkdayjobs.com"
   }
  },
@@ -1904,7 +1900,6 @@
   "Alaska Air Group:AC1571A1EC3C4113818FB2E12BA8D3EF": "2026-11-12T20:09:24.610500+00:00",
   "Amazon:10567450": "2026-10-15T16:05:04.783327+00:00",
   "Amazon:10578732": "2026-10-26T19:10:17.558585+00:00",
-  "Amazon:10579238": "2026-10-14T20:53:02.374355+00:00",
   "Amazon:10579348": "2026-10-14T23:30:29.942629+00:00",
   "Amazon:10579389": "2026-10-15T01:43:39.678923+00:00",
   "Amazon:10579803": "2026-11-13T11:31:13.694505+00:00",
@@ -2348,7 +2343,6 @@
   "Company boards (Ashby):openai-98cdff28-940d-48e8-b1d7-a0df38dd16d8": "2026-10-27T20:10:20.041652+00:00",
   "Company boards (Ashby):openai-a00fce27-16ef-47f0-a584-a1ea37adbc96": "2026-11-12T06:08:47.645531+00:00",
   "Company boards (Ashby):openai-a1f5372d-a912-479d-8d12-7fc22298083d": "2026-11-19T23:08:49.947651+00:00",
-  "Company boards (Ashby):openai-a6815609-594d-4f22-93a2-610a69e861a2": "2026-10-14T20:53:02.374355+00:00",
   "Company boards (Ashby):openai-a7c93962-2e9c-44ec-98b0-600a9ecff0da": "2026-12-10T20:10:11.085829+00:00",
   "Company boards (Ashby):openai-a89e4102-f422-4388-99b7-fcb04e5faa14": "2026-12-04T15:08:50.285966+00:00",
   "Company boards (Ashby):openai-ae41b4e9-17cf-4dc2-a285-4b734dbb99af": "2026-12-01T19:08:54.702773+00:00",
@@ -2673,7 +2667,6 @@
   "Company boards (Greenhouse):gitlab-8957093002": "2026-11-20T19:53:41.456357+00:00",
   "Company boards (Greenhouse):gitlab-8957097002": "2026-11-20T19:53:41.456357+00:00",
   "Company boards (Greenhouse):gitlab-8959549002": "2026-11-25T06:09:49.503637+00:00",
-  "Company boards (Greenhouse):gusto-8282421": "2026-10-14T20:53:02.374355+00:00",
   "Company boards (Greenhouse):gusto-8347750": "2026-11-06T17:54:34.410016+00:00",
   "Company boards (Greenhouse):gusto-8353774": "2026-11-04T20:10:13.259905+00:00",
   "Company boards (Greenhouse):gusto-8396208": "2026-12-01T22:56:02.782960+00:00",
@@ -3159,7 +3152,6 @@
   "LinkedIn:4478271400": "2026-10-19T14:03:20.543143+00:00",
   "LinkedIn:4478271480": "2026-10-19T14:03:20.543143+00:00",
   "LinkedIn:4478296957": "2026-10-19T18:09:19.613474+00:00",
-  "LinkedIn:4478468875": "2026-10-14T20:53:02.374355+00:00",
   "LinkedIn:4478549071": "2026-11-09T21:09:04.398359+00:00",
   "LinkedIn:4478604212": "2026-11-10T17:48:39.834606+00:00",
   "LinkedIn:4478605506": "2026-10-19T18:09:19.613474+00:00",
@@ -4189,7 +4181,6 @@
   "Microsoft:1970393556999971": "2026-12-09T19:12:51.888733+00:00",
   "Microsoft:1970393557001415": "2026-12-04T09:09:25.273451+00:00",
   "Microsoft:1970393557021845": "2026-10-20T18:10:11.726414+00:00",
-  "Microsoft:1970393557024804": "2026-10-14T20:53:02.374355+00:00",
   "Microsoft:1970393557024891": "2026-10-20T01:47:30.853418+00:00",
   "Microsoft:1970393557026066": "2026-10-14T23:30:29.942629+00:00",
   "Microsoft:1970393557026112": "2026-10-16T18:26:28.839702+00:00",
@@ -4337,7 +4328,6 @@
   "Salesforce:JR363268": "2026-10-15T19:08:30.526361+00:00",
   "Salesforce:JR363422": "2026-10-20T15:48:08.656395+00:00",
   "Salesforce:JR363434": "2026-12-07T20:08:25.016859+00:00",
-  "Salesforce:JR363488": "2026-10-14T20:53:02.374355+00:00",
   "Salesforce:JR363583": "2026-10-20T15:48:08.656395+00:00",
   "Salesforce:JR363709": "2026-10-20T15:48:08.656395+00:00",
   "Salesforce:JR363778": "2026-10-20T02:48:08.507343+00:00",
