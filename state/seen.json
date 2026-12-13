@@ -802,28 +802,32 @@
   }
  ],
  "health": {
-  "Boeing": {
-   "fails": 34,
-   "last_error": "rate-limited/blocked (HTTP 429) by boeing.wd1.myworkdayjobs.com"
+  "Adobe": {
+   "fails": 1,
+   "last_error": "rate-limited/blocked (HTTP 429) by adobe.wd5.myworkdayjobs.com"
   },
   "CrowdStrike": {
-   "fails": 6,
+   "fails": 7,
    "last_error": "rate-limited/blocked (HTTP 429) by crowdstrike.wd5.myworkdayjobs.com"
   },
   "LinkedIn": {
-   "fails": 2,
-   "last_error": "rate-limited/blocked (HTTP 429) by www.linkedin.com - only 10 jobs collected before the block"
+   "fails": 3,
+   "last_error": "rate-limited/blocked (HTTP 429) by www.linkedin.com"
   },
   "Microsoft": {
-   "fails": 2,
+   "fails": 3,
    "last_error": "rate-limited/blocked (HTTP 429) by apply.careers.microsoft.com"
   },
+  "Starbucks": {
+   "fails": 1,
+   "last_error": "rate-limited/blocked (HTTP 429) by apply.starbucks.com"
+  },
   "T-Mobile": {
-   "fails": 13,
+   "fails": 14,
    "last_error": "rate-limited/blocked (HTTP 429) by tmobile.wd1.myworkdayjobs.com"
   },
   "Zillow": {
-   "fails": 110,
+   "fails": 111,
    "last_error": "rate-limited/blocked (HTTP 429) by zillow.wd5.myworkdayjobs.com"
   }
  },
@@ -2223,9 +2227,13 @@
   "Boeing:JR2026530316": "2026-12-05T16:08:51.875031+00:00",
   "Boeing:JR2026530748": "2026-11-26T03:06:53.184567+00:00",
   "Boeing:JR2026530804": "2026-11-30T21:08:32.243481+00:00",
+  "Boeing:JR2026531065": "2026-12-13T07:43:43.472739+00:00",
   "Boeing:JR2026531177": "2026-12-05T16:08:51.875031+00:00",
+  "Boeing:JR2026531246": "2026-12-13T07:43:43.472739+00:00",
+  "Boeing:JR2026531253": "2026-12-13T07:43:43.472739+00:00",
   "Boeing:JR2026531468": "2026-12-11T15:27:03.276061+00:00",
   "Boeing:JR2026531522": "2026-12-11T15:27:03.276061+00:00",
+  "Boeing:JR2026531723": "2026-12-13T07:43:43.472739+00:00",
   "City of Seattle (gov):5451530": "2026-11-19T16:09:59.091415+00:00",
   "City of Seattle (gov):5467576": "2026-11-05T18:09:51.160698+00:00",
   "City of Seattle (gov):5526452": "2026-10-23T07:03:31.616583+00:00",
