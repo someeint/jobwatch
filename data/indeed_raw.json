@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T10:11:52+00:00",
+  "generated_at": "2026-12-14T15:11:56+00:00",
   "note": "Populated by a Cowork task running a browser on Olia's computer (Indeed blocks GitHub's IPs). Do not hand-edit.",
   "jobs": [
     {
@@ -17,61 +17,7 @@
       "company": "Evergreen Montessori Academy-Overlake Park",
       "url": "https://www.indeed.com/viewjob?jk=165e8ba39b2efa04",
       "location": "Bellevue, WA 98007",
-      "snippet": "Qualified individuals MUST have at least one year experience working at a preschool as a Lead Teacher or Teacher Assistant *(Must be able to speak Mandarin...\u2026",
-      "remote": false
-    },
-    {
-      "id": "80f125fd0c0ebf96",
-      "title": "Lead Principal Technical Program Manager",
-      "company": "Oracle",
-      "url": "https://www.indeed.com/viewjob?jk=80f125fd0c0ebf96",
-      "location": "Seattle, WA",
-      "snippet": "Experience managing operating budgets, project financials, resource planning, or program forecasts. Serve as a trusted advisor to senior stakeholders,\u2026",
-      "remote": false
-    },
-    {
-      "id": "20094c679f4082cc",
-      "title": "Technical Program Manager \u2014 AI Infrastructure",
-      "company": "Oracle",
-      "url": "https://www.indeed.com/viewjob?jk=20094c679f4082cc",
-      "location": "Seattle, WA",
-      "snippet": "Maintain current program documentation, architecture references, decision logs, and action trackers. We are seeking a Technical Program Manager to lead the\u2026",
-      "remote": false
-    },
-    {
-      "id": "d837c3529cc83459",
-      "title": "Principal Technical Program Manager",
-      "company": "Microsoft",
-      "url": "https://www.indeed.com/viewjob?jk=d837c3529cc83459",
-      "location": "Redmond, WA 98052",
-      "snippet": "You will identify systemic gaps in standards, measurement, tooling, and program coverage, and work with common quality program owners to ensure their\u2026",
-      "remote": false
-    },
-    {
-      "id": "15858a66dbfd9545",
-      "title": "Principal Technical Program Manager - CoreAI",
-      "company": "Microsoft",
-      "url": "https://www.indeed.com/viewjob?jk=15858a66dbfd9545",
-      "location": "Redmond, WA 98052",
-      "snippet": "Bachelor's degree and 8+ years of experience in software development or technical program management. Bachelor's Degree AND 6+ years experience in engineering,\u2026",
-      "remote": false
-    },
-    {
-      "id": "f75c85e4912ccb6c",
-      "title": "Senior Technical Program Manager",
-      "company": "Microsoft",
-      "url": "https://www.indeed.com/viewjob?jk=f75c85e4912ccb6c",
-      "location": "Redmond, WA 98052",
-      "snippet": "Provide technical and program leadership with respect and integrity. Bachelor's Degree AND 8+ years' experience in engineering, product/technical program\u2026",
-      "remote": false
-    },
-    {
-      "id": "27f52b75b0b5f481",
-      "title": "Business Manager, XBOX HR",
-      "company": "Microsoft",
-      "url": "https://www.indeed.com/viewjob?jk=27f52b75b0b5f481",
-      "location": "Redmond, WA 98052",
-      "snippet": "Written and verbal communication skills, including experience supporting senior leaders and stakeholders. The Business Manager enables leaders to make informed\u2026",
+      "snippet": "Qualified individuals MUST have at least one year experience working at a preschool as a Lead Teacher or Teacher Assistant *(Must be able to speak Mandarin...…",
       "remote": false
     },
     {
@@ -80,7 +26,7 @@
       "company": "Amazon Kuiper Manufacturing Enterprises LLC",
       "url": "https://www.indeed.com/viewjob?jk=7f1d4c4bff82009a",
       "location": "Redmond, WA",
-      "snippet": "5+ years of technical product or program management experience. 5+ years of technical program management working directly with software engineering teams\u2026",
+      "snippet": "5+ years of technical product or program management experience. 5+ years of technical program management working directly with software engineering teams…",
       "remote": false
     },
     {
@@ -89,7 +35,61 @@
       "company": "Amazon.com Services LLC",
       "url": "https://www.indeed.com/viewjob?jk=1df38f7c701c2e7b",
       "location": "Seattle, WA",
-      "snippet": "5+ years of technical product or program management experience. 5+ years of technical program management working directly with software engineering teams\u2026",
+      "snippet": "5+ years of technical product or program management experience. 5+ years of technical program management working directly with software engineering teams…",
+      "remote": false
+    },
+    {
+      "id": "27f52b75b0b5f481",
+      "title": "Business Manager, XBOX HR",
+      "company": "Microsoft",
+      "url": "https://www.indeed.com/viewjob?jk=27f52b75b0b5f481",
+      "location": "Redmond, WA 98052",
+      "snippet": "Written and verbal communication skills, including experience supporting senior leaders and stakeholders. The Business Manager enables leaders to make informed…",
+      "remote": false
+    },
+    {
+      "id": "15858a66dbfd9545",
+      "title": "Principal Technical Program Manager - CoreAI",
+      "company": "Microsoft",
+      "url": "https://www.indeed.com/viewjob?jk=15858a66dbfd9545",
+      "location": "Redmond, WA 98052",
+      "snippet": "Bachelor's degree and 8+ years of experience in software development or technical program management. Bachelor's Degree AND 6+ years experience in engineering,…",
+      "remote": false
+    },
+    {
+      "id": "d837c3529cc83459",
+      "title": "Principal Technical Program Manager",
+      "company": "Microsoft",
+      "url": "https://www.indeed.com/viewjob?jk=d837c3529cc83459",
+      "location": "Redmond, WA 98052",
+      "snippet": "You will identify systemic gaps in standards, measurement, tooling, and program coverage, and work with common quality program owners to ensure their…",
+      "remote": false
+    },
+    {
+      "id": "f75c85e4912ccb6c",
+      "title": "Senior Technical Program Manager",
+      "company": "Microsoft",
+      "url": "https://www.indeed.com/viewjob?jk=f75c85e4912ccb6c",
+      "location": "Redmond, WA 98052",
+      "snippet": "Provide technical and program leadership with respect and integrity. Bachelor's Degree AND 8+ years' experience in engineering, product/technical program…",
+      "remote": false
+    },
+    {
+      "id": "20094c679f4082cc",
+      "title": "Technical Program Manager — AI Infrastructure",
+      "company": "Oracle",
+      "url": "https://www.indeed.com/viewjob?jk=20094c679f4082cc",
+      "location": "Seattle, WA",
+      "snippet": "Maintain current program documentation, architecture references, decision logs, and action trackers. We are seeking a Technical Program Manager to lead the…",
+      "remote": false
+    },
+    {
+      "id": "80f125fd0c0ebf96",
+      "title": "Lead Principal Technical Program Manager",
+      "company": "Oracle",
+      "url": "https://www.indeed.com/viewjob?jk=80f125fd0c0ebf96",
+      "location": "Seattle, WA",
+      "snippet": "Experience managing operating budgets, project financials, resource planning, or program forecasts. Serve as a trusted advisor to senior stakeholders,…",
       "remote": false
     },
     {
@@ -98,7 +98,7 @@
       "company": "Google",
       "url": "https://www.indeed.com/viewjob?jk=fb520ec9a22a8b8f",
       "location": "Kirkland, WA",
-      "snippet": "2 years of experience in program or project management. Your strategies ensure that companies new to Google products get the highest quality customer support\u2026",
+      "snippet": "2 years of experience in program or project management. Your strategies ensure that companies new to Google products get the highest quality customer support…",
       "remote": false
     },
     {
@@ -107,16 +107,16 @@
       "company": "DHL",
       "url": "https://www.indeed.com/viewjob?jk=e3fc4b2d5f37828d",
       "location": "Seattle, WA",
-      "snippet": "Experience with program management preferred. We are seeking an Ocean Freight Customer Program Manager to manage and continuously improve service performance\u2026",
+      "snippet": "Experience with program management preferred. We are seeking an Ocean Freight Customer Program Manager to manage and continuously improve service performance…",
       "remote": false
     },
     {
-      "id": "ab5a5f841d7bcd54",
-      "title": "Bilingual Account Manager (Staffing/Industrial)-1st shift - $92k Annually - Seattle - Urgent Need!",
-      "company": "Job&Talent",
-      "url": "https://www.indeed.com/viewjob?jk=ab5a5f841d7bcd54",
-      "location": "Seattle, WA 98108",
-      "snippet": "GREAT Opportunity *for a staffing or industrial HR professional to work at our large client location managing our staff, operations, HR aspects of managing\u2026",
+      "id": "901c7767c299bfdf",
+      "title": "program manager, Data, AI & Cloud (Seattle, WA)",
+      "company": "Starbucks",
+      "url": "https://www.indeed.com/viewjob?jk=901c7767c299bfdf",
+      "location": "Seattle, WA 98134",
+      "snippet": "Deep understanding of technology program and portfolio management practices. Starbucks also offers eligible partners participation in a 401(k) retirement plan…",
       "remote": false
     },
     {
@@ -129,12 +129,12 @@
       "remote": false
     },
     {
-      "id": "901c7767c299bfdf",
-      "title": "program manager, Data, AI & Cloud (Seattle, WA)",
-      "company": "Starbucks",
-      "url": "https://www.indeed.com/viewjob?jk=901c7767c299bfdf",
-      "location": "Seattle, WA 98134",
-      "snippet": "Deep understanding of technology program and portfolio management practices. Starbucks also offers eligible partners participation in a 401(k) retirement plan\u2026",
+      "id": "ab5a5f841d7bcd54",
+      "title": "Bilingual Account Manager (Staffing/Industrial)-1st shift - $92k Annually - Seattle - Urgent Need!",
+      "company": "Job&Talent",
+      "url": "https://www.indeed.com/viewjob?jk=ab5a5f841d7bcd54",
+      "location": "Seattle, WA 98108",
+      "snippet": "GREAT Opportunity *for a staffing or industrial HR professional to work at our large client location managing our staff, operations, HR aspects of managing…",
       "remote": false
     },
     {
@@ -144,6 +144,15 @@
       "url": "https://www.indeed.com/viewjob?jk=31d6ce752e48d22d",
       "location": "Lakewood, WA 98499",
       "snippet": "Effectively communicate program information and progress as relevant. Assist in the coordination of department and program events.",
+      "remote": false
+    },
+    {
+      "id": "84e682dcf65ae29d",
+      "title": "Sales Representative",
+      "company": "Premier Trailer Leasing",
+      "url": "https://www.indeed.com/viewjob?jk=84e682dcf65ae29d",
+      "location": "Fife, WA 98424",
+      "snippet": "As a Sales Representative, you will own and grow your assigned territory by proactively cultivating customer relationships, driving strategic outreach, and…",
       "remote": false
     },
     {
@@ -161,61 +170,34 @@
       "company": "Centerwell",
       "url": "https://www.indeed.com/viewjob?jk=b19444bb893aa9cc",
       "location": "Tacoma, WA 98424",
-      "snippet": "Call on physicians, hospitals, SNF management, discharge planners, and case managers within an assigned territory to promote our home health care services;\u2026",
+      "snippet": "Call on physicians, hospitals, SNF management, discharge planners, and case managers within an assigned territory to promote our home health care services;…",
       "remote": false
     },
     {
-      "id": "38ef23928e311b2d",
-      "title": "Executive Assistant to President/CEO",
-      "company": "The Meyer Suite",
-      "url": "https://www.indeed.com/viewjob?jk=38ef23928e311b2d",
+      "id": "6daccdebf0e5cce4",
+      "title": "Field Sales Account Executive",
+      "company": "DealerLumen",
+      "url": "https://www.indeed.com/viewjob?jk=6daccdebf0e5cce4",
+      "location": "United States",
+      "snippet": "About DealerLumen DealerLumen builds AI software for car dealerships across the United States. About the Role We are hiring independent Field Sales Account…",
+      "remote": false
+    },
+    {
+      "id": "cf7bc3cae073efe7",
+      "title": "Operations Manager",
+      "company": "West Coast Terminal & Stevedore, Inc.",
+      "url": "https://www.indeed.com/viewjob?jk=cf7bc3cae073efe7",
       "location": "Seattle, WA 98121",
-      "snippet": "The Executive Assistant (EA) provides dedicated support to the President and CEO of a Seattle-based business (affordable housing industry); the support includes\u2026",
+      "snippet": "Bachelor's degree in marine administration, transportation, logistics, operations management, business , or a related field or equivalent work experience.",
       "remote": false
     },
     {
-      "id": "d9db0bd4d1b87bd3",
-      "title": "Social Content Lead",
-      "company": "Element 7 Productions LLC",
-      "url": "https://www.indeed.com/viewjob?jk=d9db0bd4d1b87bd3",
-      "location": "Bothell, WA 98011",
-      "snippet": "Pay:* $70,000 to $85,000 base, plus performance bonuses. Full time, hybrid in Bothell (2 to 3 days in the office). Monthly results reports for clients.",
-      "remote": false
-    },
-    {
-      "id": "40e274bd8b072720",
-      "title": "Customs and Border Protection Officer",
-      "company": "Customs and Border Protection",
-      "url": "https://www.indeed.com/viewjob?jk=40e274bd8b072720",
-      "location": "Bellevue, WA",
-      "snippet": "With more than 69,000 employees, U.S. Customs and Border Protection (CBP) is one of the world's largest law enforcement organizations and the largest federal\u2026",
-      "remote": false
-    },
-    {
-      "id": "54917124c90fdb6f",
-      "title": "Customs and Border Protection Officer",
-      "company": "Customs and Border Protection",
-      "url": "https://www.indeed.com/viewjob?jk=54917124c90fdb6f",
+      "id": "5be601b258e0766a",
+      "title": "Franchise Consultant",
+      "company": "Goddard Systems LLC",
+      "url": "https://www.indeed.com/viewjob?jk=5be601b258e0766a",
       "location": "Seattle, WA",
-      "snippet": "With more than 69,000 employees, U.S. Customs and Border Protection (CBP) is one of the world's largest law enforcement organizations and the largest federal\u2026",
-      "remote": false
-    },
-    {
-      "id": "fc72676b273edd97",
-      "title": "Border Patrol Agent",
-      "company": "Customs and Border Protection",
-      "url": "https://www.indeed.com/viewjob?jk=fc72676b273edd97",
-      "location": "Seattle, WA",
-      "snippet": "With more than 69,000 employees, U.S. Customs and Border Protection (CBP) is one of the world's largest law enforcement organizations and the largest federal\u2026",
-      "remote": false
-    },
-    {
-      "id": "68b4287ac7a14720",
-      "title": "Data Collection Technician",
-      "company": "Actalent",
-      "url": "https://www.indeed.com/viewjob?jk=68b4287ac7a14720",
-      "location": "Seattle, WA 98101",
-      "snippet": "This is an onsite role in an office and lab setting during standard business hours. You'll build the image datasets a team developing software for autonomous\u2026",
+      "snippet": "5+ years of franchise consulting, multi-unit operations leadership, business consulting or early childhood education leadership experience.",
       "remote": false
     },
     {
@@ -224,43 +206,7 @@
       "company": "Actalent",
       "url": "https://www.indeed.com/viewjob?jk=7a28bf3cadefdc81",
       "location": "Seattle, WA 98101",
-      "snippet": "This is an onsite role in an office and lab setting during standard business hours. You'll build the image datasets a team developing software for autonomous\u2026",
-      "remote": false
-    },
-    {
-      "id": "45a06a555329dc9e",
-      "title": "Data Collection Technician Computer Vision",
-      "company": "Actalent",
-      "url": "https://www.indeed.com/viewjob?jk=45a06a555329dc9e",
-      "location": "Seattle, WA 98101",
-      "snippet": "This is an onsite role in an office and lab setting during standard business hours. You'll build the image datasets a team developing software for autonomous\u2026",
-      "remote": false
-    },
-    {
-      "id": "cbd85b8e845eeef4",
-      "title": "Data Collection Technician",
-      "company": "Actalent",
-      "url": "https://www.indeed.com/viewjob?jk=cbd85b8e845eeef4",
-      "location": "Seattle, WA 98101",
-      "snippet": "This is an onsite role in an office and lab setting during standard business hours. You'll build the image datasets a team developing software for autonomous\u2026",
-      "remote": false
-    },
-    {
-      "id": "4915bd2e72fdab81",
-      "title": "Office Manager",
-      "company": "The Psy Center",
-      "url": "https://www.indeed.com/viewjob?jk=4915bd2e72fdab81",
-      "location": "Seattle, WA 98107",
-      "snippet": "This role partners closely with operations and reports to the Practice Owner. The Psy Center for Counseling & Evaluations | Ballard (Seattle), WA | Full-Time |\u2026",
-      "remote": false
-    },
-    {
-      "id": "4ce562a984d6471f",
-      "title": "VP of Operations",
-      "company": "Porch Group, Inc",
-      "url": "https://www.indeed.com/viewjob?jk=4ce562a984d6471f",
-      "location": "Seattle, WA 98104",
-      "snippet": "Lead business operations and operations management, aligning priorities with organizational strategy and executive leadership.",
+      "snippet": "This is an onsite role in an office and lab setting during standard business hours. You'll build the image datasets a team developing software for autonomous…",
       "remote": false
     },
     {
@@ -273,12 +219,12 @@
       "remote": false
     },
     {
-      "id": "ab24eb4f71fa9903",
-      "title": "Director of Growth Marketing",
-      "company": "Blue Marble Geographics",
-      "url": "https://www.indeed.com/viewjob?jk=ab24eb4f71fa9903",
-      "location": "United States",
-      "snippet": "This is a remote position with occasional travel, approximately four times per year, for company meetings, industry events and other business needs.",
+      "id": "4915bd2e72fdab81",
+      "title": "Office Manager",
+      "company": "The Psy Center",
+      "url": "https://www.indeed.com/viewjob?jk=4915bd2e72fdab81",
+      "location": "Seattle, WA 98107",
+      "snippet": "This role partners closely with operations and reports to the Practice Owner. The Psy Center for Counseling & Evaluations | Ballard (Seattle), WA | Full-Time |…",
       "remote": false
     },
     {
@@ -287,16 +233,16 @@
       "company": "Chick-fil-A",
       "url": "https://www.indeed.com/viewjob?jk=c36672df48f81d73",
       "location": "Bellevue, WA 98004",
-      "snippet": "Oversee front-of-house operations on Thursday, Friday and Saturday evenings. We're looking for a dynamic and experienced Hospitality Manager to lead our PM\u2026",
+      "snippet": "Oversee front-of-house operations on Thursday, Friday and Saturday evenings. We're looking for a dynamic and experienced Hospitality Manager to lead our PM…",
       "remote": false
     },
     {
       "id": "f650a258a5471219",
-      "title": "School Administrative Assistant \u2013 Front Office",
+      "title": "School Administrative Assistant – Front Office",
       "company": "The Sammamish Montessori School",
       "url": "https://www.indeed.com/viewjob?jk=f650a258a5471219",
       "location": "Redmond, WA 98052",
-      "snippet": "That makes you the face of our school. Above all, we're looking for someone who leads with kindness and empathy and communicates clearly and warmly, both in\u2026",
+      "snippet": "That makes you the face of our school. Above all, we're looking for someone who leads with kindness and empathy and communicates clearly and warmly, both in…",
       "remote": false
     },
     {
@@ -314,7 +260,7 @@
       "company": "Jollibee Tukwila (WA)",
       "url": "https://www.indeed.com/viewjob?jk=5a39d28b877eac6c",
       "location": "Tukwila, WA 98188",
-      "snippet": "Manage operations of assigned Packaged Program. We are looking for a Restaurant Supervisor - a part-time/full-time permanent position in our Restaurant\u2026",
+      "snippet": "Manage operations of assigned Packaged Program. We are looking for a Restaurant Supervisor - a part-time/full-time permanent position in our Restaurant…",
       "remote": false
     },
     {
@@ -336,21 +282,12 @@
       "remote": false
     },
     {
-      "id": "47967d74f20a7e2a",
-      "title": "Senior Business Development Manager - Emerging Technology Ecosystem Development",
-      "company": "Microsoft",
-      "url": "https://www.indeed.com/viewjob?jk=47967d74f20a7e2a",
-      "location": "Redmond, WA 98052",
-      "snippet": "Exposure to partnerships or business development, such as supporting partnership strategy, evaluating partners, or working alongside deal teams.",
-      "remote": false
-    },
-    {
       "id": "6dd616f39cdd10ef",
       "title": "marketing product manager (chilled), North American Coffee Partnership",
       "company": "Starbucks",
       "url": "https://www.indeed.com/viewjob?jk=6dd616f39cdd10ef",
       "location": "Seattle, WA 98134",
-      "snippet": "Progressive experience leading large cross-functional projects, synthesizing disparate points of data or feedback, and gaining alignment with multiple levels of\u2026",
+      "snippet": "Progressive experience leading large cross-functional projects, synthesizing disparate points of data or feedback, and gaining alignment with multiple levels of…",
       "remote": false
     },
     {
@@ -359,7 +296,7 @@
       "company": "Starbucks",
       "url": "https://www.indeed.com/viewjob?jk=41917b189b463287",
       "location": "Seattle, WA 98134",
-      "snippet": "Progressive experience leading large cross-functional projects, synthesizing disparate points of data or feedback, and gaining alignment with multiple levels of\u2026",
+      "snippet": "Progressive experience leading large cross-functional projects, synthesizing disparate points of data or feedback, and gaining alignment with multiple levels of…",
       "remote": false
     },
     {
@@ -368,25 +305,7 @@
       "company": "NYDIG",
       "url": "https://www.indeed.com/viewjob?jk=d810d5c9bb407538",
       "location": "Seattle, WA 98101",
-      "snippet": "As Chief Business Development Officer, you'll set the direction for business development and lead efforts to build lasting client relationships, expand the\u2026",
-      "remote": false
-    },
-    {
-      "id": "c39e6e166ff76b33",
-      "title": "Business Development Manager",
-      "company": "AQUALIS",
-      "url": "https://www.indeed.com/viewjob?jk=c39e6e166ff76b33",
-      "location": "Edmonds, WA 98026",
-      "snippet": "Bachelor's degree or relevant work experience equivalent. Outside sales experience in facilities management, construction or environmental services strongly\u2026",
-      "remote": false
-    },
-    {
-      "id": "4de4b8de3a80ab63",
-      "title": "Principal, Procurement & Strategy, GSCTP",
-      "company": "Amazon.com Services LLC",
-      "url": "https://www.indeed.com/viewjob?jk=4de4b8de3a80ab63",
-      "location": "Bellevue, WA 98006",
-      "snippet": "MBA or advanced degree in Supply Chain, Logistics, or Operations. Experience creating new partnership or commercial models that delivered measurable impact of $\u2026",
+      "snippet": "As Chief Business Development Officer, you'll set the direction for business development and lead efforts to build lasting client relationships, expand the…",
       "remote": false
     },
     {
@@ -396,6 +315,33 @@
       "url": "https://www.indeed.com/viewjob?jk=33771eb895255de9",
       "location": "Seattle, WA",
       "snippet": "Experience partnering with public policy, communications, or community/external affairs functions, including federal or state/local government stakeholders.",
+      "remote": false
+    },
+    {
+      "id": "4de4b8de3a80ab63",
+      "title": "Principal, Procurement & Strategy, GSCTP",
+      "company": "Amazon.com Services LLC",
+      "url": "https://www.indeed.com/viewjob?jk=4de4b8de3a80ab63",
+      "location": "Bellevue, WA 98006",
+      "snippet": "MBA or advanced degree in Supply Chain, Logistics, or Operations. Experience creating new partnership or commercial models that delivered measurable impact of $…",
+      "remote": false
+    },
+    {
+      "id": "47967d74f20a7e2a",
+      "title": "Senior Business Development Manager - Emerging Technology Ecosystem Development",
+      "company": "Microsoft",
+      "url": "https://www.indeed.com/viewjob?jk=47967d74f20a7e2a",
+      "location": "Redmond, WA 98052",
+      "snippet": "Exposure to partnerships or business development, such as supporting partnership strategy, evaluating partners, or working alongside deal teams.",
+      "remote": false
+    },
+    {
+      "id": "c39e6e166ff76b33",
+      "title": "Business Development Manager",
+      "company": "AQUALIS",
+      "url": "https://www.indeed.com/viewjob?jk=c39e6e166ff76b33",
+      "location": "Edmonds, WA 98026",
+      "snippet": "Bachelor's degree or relevant work experience equivalent. Outside sales experience in facilities management, construction or environmental services strongly…",
       "remote": false
     },
     {
@@ -413,16 +359,7 @@
       "company": "Afghan Health Initiative",
       "url": "https://www.indeed.com/viewjob?jk=fc21558f3ca79e62",
       "location": "Covington, WA 98042",
-      "snippet": "Track program supplies, participant incentives, Parent Champion stipends, and other program expenses. Monitor program spending and ensure purchases align with\u2026",
-      "remote": false
-    },
-    {
-      "id": "5281cb4590df55da",
-      "title": "Program Coordinator for Child Care Center",
-      "company": "Redmond Ridge Academy",
-      "url": "https://www.indeed.com/viewjob?jk=5281cb4590df55da",
-      "location": "Redmond, WA 98053",
-      "snippet": "Staff Leadership: Train, Supervise and Evaluate teachers. Operational Management: Supervise daily activities, ensures compliance with state and health\u2026",
+      "snippet": "Track program supplies, participant incentives, Parent Champion stipends, and other program expenses. Monitor program spending and ensure purchases align with…",
       "remote": false
     },
     {
@@ -431,7 +368,25 @@
       "company": "Amazon.com Services LLC",
       "url": "https://www.indeed.com/viewjob?jk=fcafdf6ec045ef5a",
       "location": "Seattle, WA 98127",
-      "snippet": "7+ years of technical product or program management experience. Develop and own the roadmap for AI-driven customer solutions, coordinating effectively with\u2026",
+      "snippet": "7+ years of technical product or program management experience. Develop and own the roadmap for AI-driven customer solutions, coordinating effectively with…",
+      "remote": false
+    },
+    {
+      "id": "5281cb4590df55da",
+      "title": "Program Coordinator for Child Care Center",
+      "company": "Redmond Ridge Academy",
+      "url": "https://www.indeed.com/viewjob?jk=5281cb4590df55da",
+      "location": "Redmond, WA 98053",
+      "snippet": "Staff Leadership: Train, Supervise and Evaluate teachers. Operational Management: Supervise daily activities, ensures compliance with state and health…",
+      "remote": false
+    },
+    {
+      "id": "71b969c3a6f29f65",
+      "title": "Social Worker",
+      "company": "The Arora Group",
+      "url": "https://www.indeed.com/viewjob?jk=71b969c3a6f29f65",
+      "location": "Tacoma, WA 98421",
+      "snippet": "Performs record keeping functions in accordance with program policies and position. Coordinates and monitors program functions including Post Order Custody…",
       "remote": false
     },
     {
@@ -441,15 +396,6 @@
       "url": "https://www.indeed.com/viewjob?jk=946fb606e307afe4",
       "location": "Renton, WA 98057",
       "snippet": "Utilize patient-engagement skills to positively impact quality metrics, program , and clinical outcomes with designated patients. TB QuantiFERON Gold titer draw.",
-      "remote": false
-    },
-    {
-      "id": "7cb5c9b9297921fc",
-      "title": "Technical Program Manager",
-      "company": "Manpower Engineering",
-      "url": "https://www.indeed.com/viewjob?jk=7cb5c9b9297921fc",
-      "location": "Seattle, WA 98101",
-      "snippet": "Build and improve program management processes and tooling at an organizational level. Mentor and coach junior TPMs while helping grow a high-performing program\u2026",
       "remote": false
     }
   ]
