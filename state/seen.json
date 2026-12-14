@@ -803,27 +803,35 @@
  ],
  "health": {
   "Adobe": {
-   "fails": 4,
+   "fails": 5,
    "last_error": "rate-limited/blocked (HTTP 429) by adobe.wd5.myworkdayjobs.com"
   },
   "Boeing": {
-   "fails": 23,
+   "fails": 24,
    "last_error": "rate-limited/blocked (HTTP 429) by boeing.wd1.myworkdayjobs.com"
   },
   "CrowdStrike": {
-   "fails": 34,
+   "fails": 35,
    "last_error": "rate-limited/blocked (HTTP 429) by crowdstrike.wd5.myworkdayjobs.com"
   },
   "LinkedIn": {
-   "fails": 30,
+   "fails": 31,
    "last_error": "rate-limited/blocked (HTTP 429) by www.linkedin.com - only 10 jobs collected before the block"
   },
+  "Microsoft": {
+   "fails": 1,
+   "last_error": "rate-limited/blocked (HTTP 429) by apply.careers.microsoft.com"
+  },
+  "Nordstrom": {
+   "fails": 1,
+   "last_error": "rate-limited/blocked (HTTP 429) by nordstrom.wd501.myworkdayjobs.com"
+  },
   "T-Mobile": {
-   "fails": 22,
+   "fails": 23,
    "last_error": "rate-limited/blocked (HTTP 429) by tmobile.wd1.myworkdayjobs.com"
   },
   "Zillow": {
-   "fails": 138,
+   "fails": 139,
    "last_error": "rate-limited/blocked (HTTP 429) by zillow.wd5.myworkdayjobs.com"
   }
  },
@@ -4127,6 +4135,7 @@
   "LinkedIn:4499856973": "2026-12-08T15:53:45.056343+00:00",
   "LinkedIn:4499893638": "2026-12-08T15:53:45.056343+00:00",
   "LinkedIn:4499961323": "2026-12-14T11:12:38.681595+00:00",
+  "LinkedIn:4499989769": "2026-12-14T15:12:31.791590+00:00",
   "LinkedIn:4500092655": "2026-12-09T01:08:07.746057+00:00",
   "LinkedIn:4500189131": "2026-12-13T05:12:26.531062+00:00",
   "LinkedIn:4500192151": "2026-12-13T05:12:26.531062+00:00",
@@ -4414,6 +4423,8 @@
   "Salesforce:JR368576": "2026-11-25T10:12:21.358265+00:00",
   "Salesforce:JR368587": "2026-12-02T21:08:22.392812+00:00",
   "Salesforce:JR368695": "2026-11-21T21:02:02.746371+00:00",
+  "Salesforce:JR368698": "2026-12-14T15:12:31.791590+00:00",
+  "Salesforce:JR368699": "2026-12-14T15:12:31.791590+00:00",
   "Salesforce:JR368711": "2026-11-20T07:09:20.386736+00:00",
   "Salesforce:JR368726": "2026-11-25T10:12:21.358265+00:00",
   "Salesforce:JR368818": "2026-12-02T17:08:38.040854+00:00",
