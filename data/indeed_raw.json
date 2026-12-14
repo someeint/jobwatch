@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T03:11:39+00:00",
+  "generated_at": "2026-12-14T04:12:39+00:00",
   "note": "Populated by a Cowork task running a browser on Olia's computer (Indeed blocks GitHub's IPs). Do not hand-edit.",
   "jobs": [
     {
@@ -44,7 +44,7 @@
       "company": "Microsoft",
       "url": "https://www.indeed.com/viewjob?jk=15858a66dbfd9545",
       "location": "Redmond, WA 98052",
-      "snippet": "Bachelor's degree and 8+ years of experience in software development or technical program management. Bachelor's Degree AND 6+ years experience in engineering,…",
+      "snippet": "Bachelor’s degree and 8+ years of experience in software development or technical program management. Bachelor's Degree AND 6+ years experience in engineering,…",
       "remote": false
     },
     {
@@ -53,7 +53,7 @@
       "company": "Microsoft",
       "url": "https://www.indeed.com/viewjob?jk=f75c85e4912ccb6c",
       "location": "Redmond, WA 98052",
-      "snippet": "Provide technical and program leadership with respect and integrity. Bachelor's Degree AND 8+ years' experience in engineering, product/technical program…",
+      "snippet": "Provide technical and program leadership with respect and integrity. Bachelor's Degree AND 8+ years’ experience in engineering, product/technical program…",
       "remote": false
     },
     {
@@ -63,24 +63,6 @@
       "url": "https://www.indeed.com/viewjob?jk=27f52b75b0b5f481",
       "location": "Redmond, WA 98052",
       "snippet": "Written and verbal communication skills, including experience supporting senior leaders and stakeholders. The Business Manager enables leaders to make informed…",
-      "remote": false
-    },
-    {
-      "id": "b728eb66dc5f920d",
-      "title": "Senior Technical Program Manager",
-      "company": "Chewy",
-      "url": "https://www.indeed.com/viewjob?jk=b728eb66dc5f920d",
-      "location": "Bellevue, WA 98005",
-      "snippet": "Share program management practices, participate in recruiting and onboarding, and mentor less experienced TPMs and program leaders.",
-      "remote": false
-    },
-    {
-      "id": "44050bdce1e847b6",
-      "title": "Program/Project Manager Associate Director",
-      "company": "Protiviti",
-      "url": "https://www.indeed.com/viewjob?jk=44050bdce1e847b6",
-      "location": "Seattle, WA",
-      "snippet": "Program Management as a Service / Managed PM Services - Program Management as a Service (PMaaS) engagement management, measurement/oversight of managed output…",
       "remote": false
     },
     {
@@ -138,21 +120,30 @@
       "remote": false
     },
     {
+      "id": "264cbe8c791ca33e",
+      "title": "Sr Technical Program Manager, Device OS, Device OS",
+      "company": "Amazon.com Services LLC",
+      "url": "https://www.indeed.com/viewjob?jk=264cbe8c791ca33e",
+      "location": "Bellevue, WA 98006",
+      "snippet": "5+ years of technical product or program management experience. 5+ years of technical program management working directly with software engineering teams…",
+      "remote": false
+    },
+    {
+      "id": "7b78e07885dc0c4c",
+      "title": "Sr Technical Program Manager- Alexa, Alexa Ads",
+      "company": "Amazon.com Services LLC",
+      "url": "https://www.indeed.com/viewjob?jk=7b78e07885dc0c4c",
+      "location": "Seattle, WA",
+      "snippet": "5+ years of technical product or program management experience. 5+ years of technical program management working directly with software engineering teams…",
+      "remote": false
+    },
+    {
       "id": "00b8a0d3b35c6214",
       "title": "Operations Program Manager",
       "company": "Thurston County Medic One",
       "url": "https://www.indeed.com/viewjob?jk=00b8a0d3b35c6214",
       "location": "Olympia, WA 98501",
       "snippet": "Five years of progressively responsible experience in program management, community health, or managing multi-partner public safety initiatives.",
-      "remote": false
-    },
-    {
-      "id": "77b82fdd24bf130e",
-      "title": "Licensing Program Director",
-      "company": "State of Washington",
-      "url": "https://www.indeed.com/viewjob?jk=77b82fdd24bf130e",
-      "location": "Tumwater, WA 98501",
-      "snippet": "9 years of full-time professional level regulatory* compliance or public program administration experience. Lead and support a high-performing team through two…",
       "remote": false
     },
     {
@@ -183,21 +174,12 @@
       "remote": false
     },
     {
-      "id": "10e0b55f5ef0a824",
-      "title": "Commercial Property Manager – Retail",
-      "company": "NW Recruiting Partners",
-      "url": "https://www.indeed.com/viewjob?jk=10e0b55f5ef0a824",
-      "location": "Bellevue, WA 98015",
-      "snippet": "Our client, an established commercial real estate company, is seeking an experienced Commercial Property Manager to take full ownership of the management and…",
-      "remote": false
-    },
-    {
-      "id": "527cfc33250d02c1",
-      "title": "Office Manager/Assistant Property Manager – Commercial Property Management",
-      "company": "NW Recruiting Partners",
-      "url": "https://www.indeed.com/viewjob?jk=527cfc33250d02c1",
-      "location": "Kirkland, WA 98083",
-      "snippet": "Office Management: Oversee daily office operations, maintain an organized and professional workplace, manage supplies and equipment, coordinate office vendors…",
+      "id": "d6b329602cf3eb21",
+      "title": "Property Manager – Tech-Forward Multifamily",
+      "company": "Arboreal Management",
+      "url": "https://www.indeed.com/viewjob?jk=d6b329602cf3eb21",
+      "location": "Seattle, WA 98102",
+      "snippet": "Seattle, WA | Full-Time | $65,000–$80,000 + 10-20% Performance Bonus. You'll take ownership of a single apartment community, with responsibility for its…",
       "remote": false
     },
     {
@@ -255,30 +237,12 @@
       "remote": false
     },
     {
-      "id": "04d918cc6430ff8d",
-      "title": "Plant Manager",
-      "company": "Top Wood Jobs",
-      "url": "https://www.indeed.com/viewjob?jk=04d918cc6430ff8d",
-      "location": "United States",
-      "snippet": "Wage: $150,000 - $225,000 / Year salary with structured bonus plan, benefits, and relocation assistance. Salary and benefits commensurate with experience.",
-      "remote": false
-    },
-    {
       "id": "20c301592b41b654",
       "title": "Sales Consultant - North Seattle",
       "company": "Sysco",
       "url": "https://www.indeed.com/viewjob?jk=20c301592b41b654",
       "location": "Everett, WA 98207",
       "snippet": "Competitive base salary, bonus, plus promotional incentive opportunities. Car allowance (mileage reimbursement for candidates in CA) and cell phone provided.",
-      "remote": false
-    },
-    {
-      "id": "4915bd2e72fdab81",
-      "title": "Office Manager",
-      "company": "The Psy Center",
-      "url": "https://www.indeed.com/viewjob?jk=4915bd2e72fdab81",
-      "location": "Seattle, WA 98107",
-      "snippet": "This role partners closely with operations and reports to the Practice Owner. The Psy Center for Counseling & Evaluations | Ballard (Seattle), WA | Full-Time |…",
       "remote": false
     },
     {
@@ -305,25 +269,7 @@
       "company": "Chick-fil-A",
       "url": "https://www.indeed.com/viewjob?jk=c36672df48f81d73",
       "location": "Bellevue, WA 98004",
-      "snippet": "Oversee front-of-house operations on Thursday, Friday and Saturday evenings. We're looking for a dynamic and experienced Hospitality Manager to lead our PM…",
-      "remote": false
-    },
-    {
-      "id": "bea44e51c38423dd",
-      "title": "IT Operations Manager",
-      "company": "Fund for Science and Technology",
-      "url": "https://www.indeed.com/viewjob?jk=bea44e51c38423dd",
-      "location": "Seattle, WA 98104",
-      "snippet": "At least 7 years of progressively responsible experience in technology operations , business systems, or a comparable cross-functional environment.",
-      "remote": false
-    },
-    {
-      "id": "51cd5035b59822b6",
-      "title": "Field Operations Manager",
-      "company": "Rainier Asphalt & Concrete",
-      "url": "https://www.indeed.com/viewjob?jk=51cd5035b59822b6",
-      "location": "Snohomish, WA 98290",
-      "snippet": "Consistent quality and adherence to SOPs across all field operations. Promote a culture of accountability, teamwork, and continuous improvement throughout field…",
+      "snippet": "Oversee front-of-house operations on Thursday, Friday and Saturday evenings. We’re looking for a dynamic and experienced Hospitality Manager to lead our PM…",
       "remote": false
     },
     {
@@ -336,15 +282,6 @@
       "remote": false
     },
     {
-      "id": "bff5e4900300007b",
-      "title": "Manager, Eye Services",
-      "company": "Cascade Eye & Skin Centers, P.C.",
-      "url": "https://www.indeed.com/viewjob?jk=bff5e4900300007b",
-      "location": "Puyallup, WA 98371",
-      "snippet": "Conduct regular rotations through each clinic location to maintain visibility into operations and foster continuous problem-solving and process improvement.",
-      "remote": false
-    },
-    {
       "id": "aa4102e4ee5d0792",
       "title": "Life Sciences Commercial Strategy Manager",
       "company": "Deloitte",
@@ -354,12 +291,66 @@
       "remote": false
     },
     {
-      "id": "ce0277926a41b124",
-      "title": "Multi-Site Leasing Consultant - CLA/CHR/COH/MLA/ORP/NUP",
-      "company": "Allied Residential",
-      "url": "https://www.indeed.com/viewjob?jk=ce0277926a41b124",
-      "location": "Seattle, WA 98144",
-      "snippet": "The Leasing Consultant (Multisite) is responsible for engaging prospective residents, showcasing available apartments, and guiding applicants through the…",
+      "id": "bff5e4900300007b",
+      "title": "Manager, Eye Services",
+      "company": "Cascade Eye & Skin Centers, P.C.",
+      "url": "https://www.indeed.com/viewjob?jk=bff5e4900300007b",
+      "location": "Puyallup, WA 98371",
+      "snippet": "Conduct regular rotations through each clinic location to maintain visibility into operations and foster continuous problem-solving and process improvement.",
+      "remote": false
+    },
+    {
+      "id": "d961354d2eee7d94",
+      "title": "Oracle EPM Cloud Manager",
+      "company": "Deloitte",
+      "url": "https://www.indeed.com/viewjob?jk=d961354d2eee7d94",
+      "location": "Seattle, WA",
+      "snippet": "Our Deloitte Enterprise Performance team is at the forefront of enterprise technology, working across finance, supply chain, and IT operations to deliver…",
+      "remote": false
+    },
+    {
+      "id": "fea3686154a0f6e6",
+      "title": "Converge for Life Sciences Products+ Sales Operations Product Manager - Products & Platforms",
+      "company": "Deloitte",
+      "url": "https://www.indeed.com/viewjob?jk=fea3686154a0f6e6",
+      "location": "Seattle, WA",
+      "snippet": "We welcome relevant experience from product management and from people who have built software, designed sales operations workflows, or worked closely with the…",
+      "remote": false
+    },
+    {
+      "id": "46f0c40025a8793b",
+      "title": "Converge for FSI Fund & Investment Operations Suite Products+ Product Manager - Products & Platforms",
+      "company": "Deloitte",
+      "url": "https://www.indeed.com/viewjob?jk=46f0c40025a8793b",
+      "location": "Seattle, WA",
+      "snippet": "Ensure transparent stakeholder communication regarding product strategy, roadmap progress, and performance metrics across business , technology, and executive…",
+      "remote": false
+    },
+    {
+      "id": "85cf5a4732395646",
+      "title": "District Manager II- Tacoma, WA",
+      "company": "Canteen",
+      "url": "https://www.indeed.com/viewjob?jk=85cf5a4732395646",
+      "location": "Fife, WA 98424",
+      "snippet": "Demonstrated ability to use data and reporting tools to drive business decisions. Proven ability to develop managers, improve processes, and drive business…",
+      "remote": false
+    },
+    {
+      "id": "6aac95dff10f3c36",
+      "title": "Office Director of Operations",
+      "company": "HNTB Corporation",
+      "url": "https://www.indeed.com/viewjob?jk=6aac95dff10f3c36",
+      "location": "Bellevue, WA 98004",
+      "snippet": "The ODO reports directly to the Office Leader and is responsible for driving operational success in the office.",
+      "remote": false
+    },
+    {
+      "id": "4c2419a47d0e4b69",
+      "title": "Health Plan Operations Supervisor",
+      "company": "Veracity Ventures Inc.",
+      "url": "https://www.indeed.com/viewjob?jk=4c2419a47d0e4b69",
+      "location": "Renton, WA 98055",
+      "snippet": "Ability to manage daily workflows and support claims operations teams. Experience with US Family Health Plan (USFHP) operations.",
       "remote": false
     },
     {
@@ -369,15 +360,6 @@
       "url": "https://www.indeed.com/viewjob?jk=47967d74f20a7e2a",
       "location": "Redmond, WA 98052",
       "snippet": "Exposure to partnerships or business development, such as supporting partnership strategy, evaluating partners, or working alongside deal teams.",
-      "remote": false
-    },
-    {
-      "id": "88d4d80166c7bb05",
-      "title": "Economic Sectors Lead",
-      "company": "City of Seattle",
-      "url": "https://www.indeed.com/viewjob?jk=88d4d80166c7bb05",
-      "location": "Seattle, WA 98104",
-      "snippet": "Experience managing contracts, grants, partnerships , or other implementation tools. Experience designing, implementing, and evaluating programs, initiatives, or…",
       "remote": false
     },
     {
@@ -404,7 +386,7 @@
       "company": "NYDIG",
       "url": "https://www.indeed.com/viewjob?jk=d810d5c9bb407538",
       "location": "Seattle, WA 98101",
-      "snippet": "As Chief Business Development Officer, you'll set the direction for business development and lead efforts to build lasting client relationships, expand the…",
+      "snippet": "As Chief Business Development Officer, you’ll set the direction for business development and lead efforts to build lasting client relationships, expand the…",
       "remote": false
     },
     {
@@ -413,7 +395,7 @@
       "company": "AQUALIS",
       "url": "https://www.indeed.com/viewjob?jk=c39e6e166ff76b33",
       "location": "Edmonds, WA 98026",
-      "snippet": "Bachelor's degree or relevant work experience equivalent. Outside sales experience in facilities management, construction or environmental services strongly…",
+      "snippet": "Bachelor’s degree or relevant work experience equivalent. Outside sales experience in facilities management, construction or environmental services strongly…",
       "remote": false
     },
     {
@@ -453,15 +435,6 @@
       "remote": false
     },
     {
-      "id": "bbabae2a6cc69caa",
-      "title": "Warehouse Specialist",
-      "company": "ACI Communications, Inc.",
-      "url": "https://www.indeed.com/viewjob?jk=bbabae2a6cc69caa",
-      "location": "Kent, WA 98032",
-      "snippet": "Capability to regularly lift, move, push, or pull 50 lbs or more. Monitor levels of packaging materials and warehouse supplies to prevent shortages or…",
-      "remote": false
-    },
-    {
       "id": "509ca5090284f95f",
       "title": "Senior Vendor Manager, Automotive & Tires",
       "company": "Amazon.com Services LLC",
@@ -498,6 +471,15 @@
       "remote": false
     },
     {
+      "id": "88d4d80166c7bb05",
+      "title": "Economic Sectors Lead",
+      "company": "City of Seattle",
+      "url": "https://www.indeed.com/viewjob?jk=88d4d80166c7bb05",
+      "location": "Seattle, WA 98104",
+      "snippet": "Experience managing contracts, grants, partnerships , or other implementation tools. Experience designing, implementing, and evaluating programs, initiatives, or…",
+      "remote": false
+    },
+    {
       "id": "4fc0dc3b289058b9",
       "title": "Purchasing Manager",
       "company": "International Community Health Services",
@@ -513,6 +495,24 @@
       "url": "https://www.indeed.com/viewjob?jk=ba46e23a79cc94e3",
       "location": "Washington State",
       "snippet": "This position is eligible for a CVS Health bonus, commission or short-term incentive program in addition to the base pay range listed above.",
+      "remote": false
+    },
+    {
+      "id": "44050bdce1e847b6",
+      "title": "Program/Project Manager Associate Director",
+      "company": "Protiviti",
+      "url": "https://www.indeed.com/viewjob?jk=44050bdce1e847b6",
+      "location": "Seattle, WA",
+      "snippet": "Program Management as a Service / Managed PM Services - Program Management as a Service (PMaaS) engagement management, measurement/oversight of managed output…",
+      "remote": false
+    },
+    {
+      "id": "e151db382a4b6bad",
+      "title": "Delivery Service Supervisor",
+      "company": "Sysco",
+      "url": "https://www.indeed.com/viewjob?jk=e151db382a4b6bad",
+      "location": "Kent, WA 98089",
+      "snippet": "Complete a Sysco approved a defensive driving program. This is an Operations position responsible for supervising and directing the activities associated with…",
       "remote": false
     },
     {
@@ -543,21 +543,12 @@
       "remote": false
     },
     {
-      "id": "4857f7c060385228",
-      "title": "Clinic Operations Manager I - Card/Pulm/Sleep/Derm - Bellevue",
-      "company": "Kaiser Permanente",
-      "url": "https://www.indeed.com/viewjob?jk=4857f7c060385228",
-      "location": "Bellevue, WA 98009",
-      "snippet": "Ensures standardized care delivery by: developing strategic partnerships with physicians and subject matter experts and managing complex work streams and…",
-      "remote": false
-    },
-    {
-      "id": "60bcd969bc8938ae",
-      "title": "Program Manager, Housing Services (Gender Based Violence Specialized Services -GBVSS)",
-      "company": "YWCA Seattle King Snohomish",
-      "url": "https://www.indeed.com/viewjob?jk=60bcd969bc8938ae",
-      "location": "King County, WA",
-      "snippet": "The manager ensures coordinated, culturally responsive, trauma informed services across both programs and maintains a reduced direct service caseload based on…",
+      "id": "e62a0db0fe4d7b63",
+      "title": "Assistant Director- Childcare Center",
+      "company": "Kiddie Academy of Seattle at Greenwood",
+      "url": "https://www.indeed.com/viewjob?jk=e62a0db0fe4d7b63",
+      "location": "Seattle, WA 98103",
+      "snippet": "In this role, you will assist and support the Director in all aspects of management of the Academy including human resource development, staff scheduling,…",
       "remote": false
     }
   ]
