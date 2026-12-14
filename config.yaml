@@ -153,6 +153,20 @@ sources:
     queries: ["", "program manager", "strategy operations"]
     max_pages: 2
 
+  # Netflix (added 2026-12-14 at Olia's request). Its careers site (explore.jobs.netflix.net) runs on
+  # Eightfold like Microsoft and Starbucks, so it reuses the pcsx adapter. No location filter in the
+  # request: Netflix is mostly Los Gatos / Los Angeles, so the usual allow_regex decides (Seattle-area
+  # or Remote only). optional: true until a run proves the endpoint answers - a failure is logged in
+  # the run but never pushed as a "source down" alert.
+  - name: Netflix
+    type: pcsx
+    host: explore.jobs.netflix.net
+    domain: netflix.com
+    locations: [""]
+    queries: ["", "program manager", "business operations", "strategy", "partnerships", "vendor management", "director"]
+    max_pages: 3
+    optional: true
+
   - name: Alaska Air Group
     type: jobsyn
     origin: careers.alaskaair.com
