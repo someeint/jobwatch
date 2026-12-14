@@ -802,52 +802,24 @@
   }
  ],
  "health": {
-  "Adobe": {
-   "fails": 13,
-   "last_error": "rate-limited/blocked (HTTP 429) by adobe.wd5.myworkdayjobs.com"
-  },
   "Boeing": {
-   "fails": 14,
+   "fails": 15,
    "last_error": "rate-limited/blocked (HTTP 429) by boeing.wd1.myworkdayjobs.com"
   },
-  "City of Seattle (gov)": {
-   "fails": 1,
-   "last_error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=seattle&sort=PostingDate&isDescendingSort=true&page=1 (Caused by"
-  },
-  "City of Tacoma (gov)": {
-   "fails": 1,
-   "last_error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=tacoma&sort=PostingDate&isDescendingSort=true&page=1 (Caused by "
-  },
   "CrowdStrike": {
-   "fails": 25,
+   "fails": 26,
    "last_error": "rate-limited/blocked (HTTP 429) by crowdstrike.wd5.myworkdayjobs.com"
   },
-  "King County (gov)": {
-   "fails": 1,
-   "last_error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=kingcounty&sort=PostingDate&isDescendingSort=true&page=1 (Caused"
-  },
   "LinkedIn": {
-   "fails": 21,
+   "fails": 22,
    "last_error": "rate-limited/blocked (HTTP 429) by www.linkedin.com - only 10 jobs collected before the block"
   },
-  "Microsoft": {
-   "fails": 2,
-   "last_error": "rate-limited/blocked (HTTP 429) by apply.careers.microsoft.com"
-  },
-  "Snohomish County (gov)": {
-   "fails": 1,
-   "last_error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=snohomish&sort=PostingDate&isDescendingSort=true&page=1 (Caused "
-  },
-  "Starbucks": {
-   "fails": 1,
-   "last_error": "rate-limited/blocked (HTTP 429) by apply.starbucks.com"
-  },
   "T-Mobile": {
-   "fails": 13,
+   "fails": 14,
    "last_error": "rate-limited/blocked (HTTP 429) by tmobile.wd1.myworkdayjobs.com"
   },
   "Zillow": {
-   "fails": 129,
+   "fails": 130,
    "last_error": "rate-limited/blocked (HTTP 429) by zillow.wd5.myworkdayjobs.com"
   }
  },
@@ -2365,7 +2337,6 @@
   "Company boards (Ashby):openai-a89e4102-f422-4388-99b7-fcb04e5faa14": "2026-12-04T15:08:50.285966+00:00",
   "Company boards (Ashby):openai-ae41b4e9-17cf-4dc2-a285-4b734dbb99af": "2026-12-01T19:08:54.702773+00:00",
   "Company boards (Ashby):openai-b18fb9e0-a892-4ae5-a828-92daaaf12a3c": "2026-12-10T20:10:11.085829+00:00",
-  "Company boards (Ashby):openai-b1a5980d-1c52-4af5-8596-5951b584ca37": "2026-10-15T06:32:13.275540+00:00",
   "Company boards (Ashby):openai-b65bed61-32f9-470a-a857-51efc4c2cf40": "2026-12-04T20:09:37.692357+00:00",
   "Company boards (Ashby):openai-bb214940-46ad-4441-9d8d-d8df894a6c49": "2026-12-03T19:22:27.375561+00:00",
   "Company boards (Ashby):openai-c0586c46-6b10-482f-af1c-a5b7eb196b3b": "2026-11-10T12:57:13.375824+00:00",
@@ -2738,7 +2709,6 @@
   "Company boards (Greenhouse):mongodb-8418031": "2026-12-01T17:09:03.928937+00:00",
   "Company boards (Greenhouse):okta-8248427": "2026-10-20T01:47:30.853418+00:00",
   "Company boards (Greenhouse):okta-8260972": "2026-10-30T18:08:58.806463+00:00",
-  "Company boards (Greenhouse):okta-8283646": "2026-10-15T06:32:13.275540+00:00",
   "Company boards (Greenhouse):okta-8284216": "2026-11-03T21:09:11.323847+00:00",
   "Company boards (Greenhouse):okta-8299845": "2026-10-20T21:08:46.868225+00:00",
   "Company boards (Greenhouse):okta-8300291": "2026-10-21T12:23:14.491775+00:00",
@@ -3134,7 +3104,6 @@
   "LinkedIn:4476904114": "2026-11-20T16:09:54.186964+00:00",
   "LinkedIn:4476934885": "2026-12-13T05:12:26.531062+00:00",
   "LinkedIn:4476955993": "2026-12-13T05:12:26.531062+00:00",
-  "LinkedIn:4477019942": "2026-10-15T06:32:13.275540+00:00",
   "LinkedIn:4477067769": "2026-10-15T11:59:23.453726+00:00",
   "LinkedIn:4477091575": "2026-11-05T19:50:27.386727+00:00",
   "LinkedIn:4477098990": "2026-10-17T10:35:50.467148+00:00",
@@ -4304,7 +4273,6 @@
   "Salesforce:JR317907": "2026-10-30T09:41:11.093479+00:00",
   "Salesforce:JR323094": "2026-10-24T01:50:30.312822+00:00",
   "Salesforce:JR336161": "2026-10-23T04:52:55.724244+00:00",
-  "Salesforce:JR337669": "2026-10-15T06:32:13.275540+00:00",
   "Salesforce:JR340479": "2026-12-02T21:08:22.392812+00:00",
   "Salesforce:JR343757": "2026-11-11T13:12:10.553721+00:00",
   "Salesforce:JR344986": "2026-10-23T20:34:49.233535+00:00",
