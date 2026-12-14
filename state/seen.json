@@ -803,47 +803,55 @@
  ],
  "health": {
   "Adobe": {
-   "fails": 2,
+   "fails": 3,
    "last_error": "rate-limited/blocked (HTTP 429) by adobe.wd5.myworkdayjobs.com"
   },
   "Boeing": {
-   "fails": 21,
+   "fails": 22,
    "last_error": "rate-limited/blocked (HTTP 429) by boeing.wd1.myworkdayjobs.com"
   },
   "City of Seattle (gov)": {
-   "fails": 2,
+   "fails": 3,
    "last_error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=seattle&sort=PostingDate&isDescendingSort=true&page=1 (Caused by"
   },
   "City of Tacoma (gov)": {
-   "fails": 2,
+   "fails": 3,
    "last_error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=tacoma&sort=PostingDate&isDescendingSort=true&page=1 (Caused by "
   },
   "CrowdStrike": {
-   "fails": 32,
+   "fails": 33,
    "last_error": "rate-limited/blocked (HTTP 429) by crowdstrike.wd5.myworkdayjobs.com"
   },
   "King County (gov)": {
-   "fails": 2,
+   "fails": 3,
    "last_error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=kingcounty&sort=PostingDate&isDescendingSort=true&page=1 (Caused"
   },
   "LinkedIn": {
-   "fails": 28,
+   "fails": 29,
    "last_error": "rate-limited/blocked (HTTP 429) by www.linkedin.com"
   },
+  "Microsoft": {
+   "fails": 1,
+   "last_error": "rate-limited/blocked (HTTP 429) by apply.careers.microsoft.com"
+  },
   "Nordstrom": {
-   "fails": 2,
+   "fails": 3,
    "last_error": "rate-limited/blocked (HTTP 429) by nordstrom.wd501.myworkdayjobs.com"
   },
   "Snohomish County (gov)": {
-   "fails": 2,
+   "fails": 3,
    "last_error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=snohomish&sort=PostingDate&isDescendingSort=true&page=1 (Caused "
   },
+  "Starbucks": {
+   "fails": 1,
+   "last_error": "rate-limited/blocked (HTTP 429) by apply.starbucks.com"
+  },
   "T-Mobile": {
-   "fails": 20,
+   "fails": 21,
    "last_error": "rate-limited/blocked (HTTP 429) by tmobile.wd1.myworkdayjobs.com"
   },
   "Zillow": {
-   "fails": 136,
+   "fails": 137,
    "last_error": "rate-limited/blocked (HTTP 429) by zillow.wd5.myworkdayjobs.com"
   }
  },
@@ -3031,7 +3039,6 @@
   "LinkedIn:4440605655": "2026-10-31T16:05:42.982877+00:00",
   "LinkedIn:4440608589": "2026-11-23T21:09:11.575695+00:00",
   "LinkedIn:4441502841": "2026-11-30T23:09:03.640082+00:00",
-  "LinkedIn:4442224085": "2026-10-15T13:10:35.810153+00:00",
   "LinkedIn:4442224089": "2026-11-28T04:02:04.712895+00:00",
   "LinkedIn:4442639073": "2026-11-08T23:54:16.248364+00:00",
   "LinkedIn:4443022712": "2026-12-13T05:12:26.531062+00:00",
@@ -4327,6 +4334,7 @@
   "Salesforce:JR362139": "2026-12-08T18:46:19.630031+00:00",
   "Salesforce:JR362145": "2026-10-20T02:48:08.507343+00:00",
   "Salesforce:JR362931": "2026-12-08T15:08:28.907072+00:00",
+  "Salesforce:JR362933": "2026-12-14T13:12:34.993308+00:00",
   "Salesforce:JR363023": "2026-10-20T23:09:23.694842+00:00",
   "Salesforce:JR363043": "2026-10-23T17:25:32.124386+00:00",
   "Salesforce:JR363267": "2026-11-12T02:43:25.976586+00:00",
@@ -4469,6 +4477,7 @@
   "Salesforce:JR370728": "2026-12-08T01:08:45.401429+00:00",
   "Salesforce:JR371287": "2026-12-11T18:12:26.094266+00:00",
   "Salesforce:JR371431": "2026-12-09T16:08:46.887906+00:00",
+  "Salesforce:JR372189": "2026-12-14T13:12:34.993308+00:00",
   "Snohomish County (gov):5570218": "2026-12-10T20:10:11.085829+00:00",
   "Starbucks:481081337754": "2026-10-16T19:09:23.952362+00:00",
   "Starbucks:481081377529": "2026-10-29T07:13:02.030150+00:00",
