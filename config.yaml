@@ -166,6 +166,9 @@ sources:
     queries: ["", "program manager", "business operations", "strategy", "partnerships", "vendor management", "director"]
     max_pages: 3
     optional: true
+    # Run #1287 (2026-12-14 21:41Z): Netflix answered HTTP 403 to GitHub's server, so this is switched
+    # off rather than left failing every run. Netflix is NOT covered directly yet.
+    enabled: false
 
   - name: Alaska Air Group
     type: jobsyn
