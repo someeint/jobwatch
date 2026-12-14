@@ -803,31 +803,31 @@
  ],
  "health": {
   "Adobe": {
-   "fails": 8,
+   "fails": 9,
    "last_error": "rate-limited/blocked (HTTP 429) by adobe.wd5.myworkdayjobs.com"
   },
   "Boeing": {
-   "fails": 9,
+   "fails": 10,
    "last_error": "rate-limited/blocked (HTTP 429) by boeing.wd1.myworkdayjobs.com"
   },
   "CrowdStrike": {
-   "fails": 20,
+   "fails": 21,
    "last_error": "rate-limited/blocked (HTTP 429) by crowdstrike.wd5.myworkdayjobs.com"
   },
   "LinkedIn": {
-   "fails": 16,
-   "last_error": "rate-limited/blocked (HTTP 429) by www.linkedin.com - only 20 jobs collected before the block"
+   "fails": 17,
+   "last_error": "rate-limited/blocked (HTTP 429) by www.linkedin.com"
   },
-  "Nordstrom": {
-   "fails": 4,
-   "last_error": "rate-limited/blocked (HTTP 429) by nordstrom.wd501.myworkdayjobs.com"
+  "Microsoft": {
+   "fails": 1,
+   "last_error": "rate-limited/blocked (HTTP 429) by apply.careers.microsoft.com"
   },
   "T-Mobile": {
-   "fails": 8,
+   "fails": 9,
    "last_error": "rate-limited/blocked (HTTP 429) by tmobile.wd1.myworkdayjobs.com"
   },
   "Zillow": {
-   "fails": 124,
+   "fails": 125,
    "last_error": "rate-limited/blocked (HTTP 429) by zillow.wd5.myworkdayjobs.com"
   }
  },
@@ -1900,7 +1900,6 @@
   "Alaska Air Group:AC1571A1EC3C4113818FB2E12BA8D3EF": "2026-11-12T20:09:24.610500+00:00",
   "Amazon:10567450": "2026-10-15T16:05:04.783327+00:00",
   "Amazon:10578732": "2026-10-26T19:10:17.558585+00:00",
-  "Amazon:10579389": "2026-10-15T01:43:39.678923+00:00",
   "Amazon:10579803": "2026-11-13T11:31:13.694505+00:00",
   "Amazon:10580125": "2026-10-19T19:09:12.441006+00:00",
   "Amazon:10580362": "2026-10-15T18:41:25.302041+00:00",
@@ -2456,7 +2455,6 @@
   "Company boards (Greenhouse):anthropic-5447368008": "2026-10-16T14:09:44.625346+00:00",
   "Company boards (Greenhouse):anthropic-5449415008": "2026-10-16T20:51:46.084385+00:00",
   "Company boards (Greenhouse):anthropic-5449880008": "2026-11-04T20:10:13.259905+00:00",
-  "Company boards (Greenhouse):anthropic-5453262008": "2026-10-15T01:43:39.678923+00:00",
   "Company boards (Greenhouse):anthropic-5453548008": "2026-10-15T22:08:41.491499+00:00",
   "Company boards (Greenhouse):anthropic-5453550008": "2026-10-15T22:08:41.491499+00:00",
   "Company boards (Greenhouse):anthropic-5453564008": "2026-10-19T18:09:19.613474+00:00",
