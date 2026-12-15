@@ -803,59 +803,31 @@
  ],
  "health": {
   "Adobe": {
-   "fails": 16,
+   "fails": 17,
    "last_error": "rate-limited/blocked (HTTP 429) by adobe.wd5.myworkdayjobs.com"
   },
   "Boeing": {
-   "fails": 3,
+   "fails": 4,
    "last_error": "rate-limited/blocked (HTTP 429) by boeing.wd1.myworkdayjobs.com"
   },
-  "City of Seattle (gov)": {
-   "fails": 1,
-   "last_error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=seattle&sort=PostingDate&isDescendingSort=true&page=1 (Caused by"
-  },
-  "City of Tacoma (gov)": {
-   "fails": 1,
-   "last_error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=tacoma&sort=PostingDate&isDescendingSort=true&page=1 (Caused by "
-  },
   "CrowdStrike": {
-   "fails": 46,
+   "fails": 47,
    "last_error": "rate-limited/blocked (HTTP 429) by crowdstrike.wd5.myworkdayjobs.com"
   },
-  "King County (gov)": {
-   "fails": 1,
-   "last_error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=kingcounty&sort=PostingDate&isDescendingSort=true&page=1 (Caused"
-  },
   "LinkedIn": {
-   "fails": 42,
-   "last_error": "rate-limited/blocked (HTTP 429) by www.linkedin.com - only 10 jobs collected before the block"
-  },
-  "Microsoft": {
-   "fails": 1,
-   "last_error": "rate-limited/blocked (HTTP 429) by apply.careers.microsoft.com"
+   "fails": 43,
+   "last_error": "rate-limited/blocked (HTTP 429) by www.linkedin.com"
   },
   "Netflix": {
    "fails": 1,
    "last_error": "HTTP 403 from https://explore.jobs.netflix.net/api/pcsx/search"
   },
-  "Nordstrom": {
-   "fails": 1,
-   "last_error": "rate-limited/blocked (HTTP 429) by nordstrom.wd501.myworkdayjobs.com"
-  },
-  "Snohomish County (gov)": {
-   "fails": 1,
-   "last_error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=snohomish&sort=PostingDate&isDescendingSort=true&page=1 (Caused "
-  },
-  "Starbucks": {
-   "fails": 1,
-   "last_error": "rate-limited/blocked (HTTP 429) by apply.starbucks.com"
-  },
   "T-Mobile": {
-   "fails": 8,
+   "fails": 9,
    "last_error": "rate-limited/blocked (HTTP 429) by tmobile.wd1.myworkdayjobs.com"
   },
   "Zillow": {
-   "fails": 3,
+   "fails": 4,
    "last_error": "rate-limited/blocked (HTTP 429) by zillow.wd5.myworkdayjobs.com"
   }
  },
@@ -2354,6 +2326,7 @@
   "Company boards (Ashby):openai-5f094405-1b54-419b-88b2-df1d7eb16af0": "2026-10-20T20:40:42.562556+00:00",
   "Company boards (Ashby):openai-607078a7-0b16-4615-8d5b-55c89853d3ff": "2026-11-24T20:35:28.093765+00:00",
   "Company boards (Ashby):openai-609cb338-a168-42c1-8e77-5837826136b1": "2026-10-22T19:09:14.663053+00:00",
+  "Company boards (Ashby):openai-61614ae8-33be-49f5-8608-6ddd017472ac": "2026-12-15T02:12:18.832039+00:00",
   "Company boards (Ashby):openai-646bf721-c634-4863-ae3c-35e56701d9e0": "2026-11-04T16:09:50.571524+00:00",
   "Company boards (Ashby):openai-680833a1-01e4-4689-917c-71a4f00ff86c": "2026-11-12T22:09:40.539572+00:00",
   "Company boards (Ashby):openai-681d205f-5b03-4d4d-a024-5ae7815bfde5": "2026-11-10T19:12:34.667575+00:00",
@@ -2779,6 +2752,7 @@
   "Company boards (Greenhouse):okta-8464946": "2026-12-11T23:12:25.402046+00:00",
   "Company boards (Greenhouse):okta-8465389": "2026-12-11T23:12:25.402046+00:00",
   "Company boards (Greenhouse):okta-8486450": "2026-12-15T01:12:33.669718+00:00",
+  "Company boards (Greenhouse):okta-8486469": "2026-12-15T02:12:18.832039+00:00",
   "Company boards (Greenhouse):pinterest-8016646": "2026-11-02T10:04:11.045846+00:00",
   "Company boards (Greenhouse):pinterest-8115849": "2026-11-17T04:08:35.349526+00:00",
   "Company boards (Greenhouse):pinterest-8119896": "2026-10-30T19:09:41.703774+00:00",
