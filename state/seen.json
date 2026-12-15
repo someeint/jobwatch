@@ -803,39 +803,43 @@
  ],
  "health": {
   "Adobe": {
-   "fails": 6,
+   "fails": 7,
    "last_error": "rate-limited/blocked (HTTP 429) by adobe.wd5.myworkdayjobs.com"
   },
   "Boeing": {
-   "fails": 14,
+   "fails": 15,
    "last_error": "rate-limited/blocked (HTTP 429) by boeing.wd1.myworkdayjobs.com"
   },
   "CrowdStrike": {
-   "fails": 57,
+   "fails": 58,
    "last_error": "rate-limited/blocked (HTTP 429) by crowdstrike.wd5.myworkdayjobs.com"
   },
   "Indeed": {
-   "fails": 2,
-   "last_error": "relay data is 7.0h old (>6h) - Olia's computer/Claude app needs to be online for this to refresh"
+   "fails": 3,
+   "last_error": "relay data is 8.0h old (>6h) - Olia's computer/Claude app needs to be online for this to refresh"
   },
   "LinkedIn": {
-   "fails": 53,
-   "last_error": "rate-limited/blocked (HTTP 429) by www.linkedin.com"
+   "fails": 54,
+   "last_error": "rate-limited/blocked (HTTP 429) by www.linkedin.com - only 10 jobs collected before the block"
+  },
+  "Microsoft": {
+   "fails": 1,
+   "last_error": "rate-limited/blocked (HTTP 429) by apply.careers.microsoft.com"
   },
   "Netflix": {
    "fails": 1,
    "last_error": "HTTP 403 from https://explore.jobs.netflix.net/api/pcsx/search"
   },
   "Nordstrom": {
-   "fails": 6,
+   "fails": 7,
    "last_error": "rate-limited/blocked (HTTP 429) by nordstrom.wd501.myworkdayjobs.com"
   },
   "T-Mobile": {
-   "fails": 6,
+   "fails": 7,
    "last_error": "rate-limited/blocked (HTTP 429) by tmobile.wd1.myworkdayjobs.com"
   },
   "Zillow": {
-   "fails": 14,
+   "fails": 15,
    "last_error": "rate-limited/blocked (HTTP 429) by zillow.wd5.myworkdayjobs.com"
   }
  },
@@ -1918,7 +1922,6 @@
   "Amazon:10580125": "2026-10-19T19:09:12.441006+00:00",
   "Amazon:10580779": "2026-11-16T16:00:57.589874+00:00",
   "Amazon:10581114": "2026-10-28T16:12:40.271280+00:00",
-  "Amazon:10581232": "2026-10-16T14:09:44.625346+00:00",
   "Amazon:10581327": "2026-10-16T14:48:16.535974+00:00",
   "Amazon:10581536": "2026-10-16T18:09:35.459946+00:00",
   "Amazon:10581596": "2026-10-20T18:10:11.726414+00:00",
@@ -2259,6 +2262,7 @@
   "Company boards (Ashby):cohere-3898333d-fcbe-4d3f-afad-8be721b08319": "2026-11-09T20:08:53.328185+00:00",
   "Company boards (Ashby):cohere-41cb2a12-e33a-4368-a9f8-0ae0d19c023e": "2026-11-19T04:23:53.000564+00:00",
   "Company boards (Ashby):cohere-6d2d5e2e-46bd-4da5-9e03-573578424976": "2026-11-11T00:08:50.153493+00:00",
+  "Company boards (Ashby):cohere-7494b3e3-eaee-444c-9775-11fa402b0e48": "2026-12-15T14:12:24.533461+00:00",
   "Company boards (Ashby):cohere-9f8d2b51-7fe9-470d-8108-fe5fb48c8a89": "2026-11-19T13:43:46.602368+00:00",
   "Company boards (Ashby):cohere-a3a69960-3c85-4b11-b9b7-d4056d406c2e": "2026-11-19T04:23:53.000564+00:00",
   "Company boards (Ashby):cohere-ab45a550-14a2-4a74-abfb-83688d4508c1": "2026-11-02T10:04:11.045846+00:00",
@@ -2472,7 +2476,6 @@
   "Company boards (Greenhouse):airbnb-8476108": "2026-12-11T15:27:03.276061+00:00",
   "Company boards (Greenhouse):airbnb-8486645": "2026-12-15T05:12:27.249780+00:00",
   "Company boards (Greenhouse):anthropic-5390992008": "2026-10-19T17:09:10.922234+00:00",
-  "Company boards (Greenhouse):anthropic-5447368008": "2026-10-16T14:09:44.625346+00:00",
   "Company boards (Greenhouse):anthropic-5449415008": "2026-10-16T20:51:46.084385+00:00",
   "Company boards (Greenhouse):anthropic-5449880008": "2026-11-04T20:10:13.259905+00:00",
   "Company boards (Greenhouse):anthropic-5453564008": "2026-10-19T18:09:19.613474+00:00",
@@ -2556,7 +2559,6 @@
   "Company boards (Greenhouse):cloudflare-8233538": "2026-10-16T17:28:06.731197+00:00",
   "Company boards (Greenhouse):cloudflare-8279302": "2026-10-20T18:10:11.726414+00:00",
   "Company boards (Greenhouse):cloudflare-8282783": "2026-10-16T17:28:06.731197+00:00",
-  "Company boards (Greenhouse):cloudflare-8288902": "2026-10-16T14:09:44.625346+00:00",
   "Company boards (Greenhouse):cloudflare-8301509": "2026-10-21T20:08:40.610092+00:00",
   "Company boards (Greenhouse):cloudflare-8301592": "2026-10-21T20:08:40.610092+00:00",
   "Company boards (Greenhouse):cloudflare-8303150": "2026-11-02T20:10:18.887664+00:00",
@@ -2660,6 +2662,7 @@
   "Company boards (Greenhouse):figma-6235320004": "2026-10-28T23:42:01.229138+00:00",
   "Company boards (Greenhouse):figma-6261622004": "2026-11-17T19:09:06.477742+00:00",
   "Company boards (Greenhouse):figma-6276865004": "2026-12-03T21:12:50.673699+00:00",
+  "Company boards (Greenhouse):figma-6286031004": "2026-12-15T14:12:24.533461+00:00",
   "Company boards (Greenhouse):flexport-8364510": "2026-11-10T04:35:55.750448+00:00",
   "Company boards (Greenhouse):flexport-8384368": "2026-11-13T01:08:48.221651+00:00",
   "Company boards (Greenhouse):flexport-8386921": "2026-11-17T16:09:50.275718+00:00",
@@ -4345,7 +4348,6 @@
   "Salesforce:JR363778": "2026-10-20T02:48:08.507343+00:00",
   "Salesforce:JR363929": "2026-10-20T02:48:08.507343+00:00",
   "Salesforce:JR363941": "2026-10-21T20:08:40.610092+00:00",
-  "Salesforce:JR364448": "2026-10-16T14:09:44.625346+00:00",
   "Salesforce:JR364474": "2026-10-16T19:09:23.952362+00:00",
   "Salesforce:JR364722": "2026-10-29T17:11:38.734301+00:00",
   "Salesforce:JR364789": "2026-10-20T02:48:08.507343+00:00",
