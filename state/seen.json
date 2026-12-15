@@ -803,36 +803,36 @@
  ],
  "health": {
   "Adobe": {
-   "fails": 10,
+   "fails": 11,
    "last_error": "rate-limited/blocked (HTTP 429) by adobe.wd5.myworkdayjobs.com"
   },
   "Boeing": {
-   "fails": 18,
+   "fails": 19,
    "last_error": "rate-limited/blocked (HTTP 429) by boeing.wd1.myworkdayjobs.com"
   },
   "CrowdStrike": {
-   "fails": 2,
+   "fails": 3,
    "last_error": "rate-limited/blocked (HTTP 429) by crowdstrike.wd5.myworkdayjobs.com"
   },
   "LinkedIn": {
-   "fails": 57,
-   "last_error": "rate-limited/blocked (HTTP 429) by www.linkedin.com"
+   "fails": 58,
+   "last_error": "rate-limited/blocked (HTTP 429) by www.linkedin.com - only 10 jobs collected before the block"
   },
   "Microsoft": {
-   "fails": 1,
+   "fails": 2,
    "last_error": "rate-limited/blocked (HTTP 429) by apply.careers.microsoft.com"
   },
   "Netflix": {
    "fails": 1,
    "last_error": "HTTP 403 from https://explore.jobs.netflix.net/api/pcsx/search"
   },
-  "T-Mobile": {
-   "fails": 10,
-   "last_error": "rate-limited/blocked (HTTP 429) by tmobile.wd1.myworkdayjobs.com"
+  "Nordstrom": {
+   "fails": 1,
+   "last_error": "rate-limited/blocked (HTTP 429) by nordstrom.wd501.myworkdayjobs.com"
   },
-  "Zillow": {
-   "fails": 18,
-   "last_error": "rate-limited/blocked (HTTP 429) by zillow.wd5.myworkdayjobs.com"
+  "T-Mobile": {
+   "fails": 11,
+   "last_error": "rate-limited/blocked (HTTP 429) by tmobile.wd1.myworkdayjobs.com"
   }
  },
  "initialized": true,
@@ -1914,7 +1914,6 @@
   "Amazon:10580125": "2026-10-19T19:09:12.441006+00:00",
   "Amazon:10580779": "2026-11-16T16:00:57.589874+00:00",
   "Amazon:10581114": "2026-10-28T16:12:40.271280+00:00",
-  "Amazon:10581536": "2026-10-16T18:09:35.459946+00:00",
   "Amazon:10581596": "2026-10-20T18:10:11.726414+00:00",
   "Amazon:10581619": "2026-10-23T20:34:49.233535+00:00",
   "Amazon:10581698": "2026-10-16T20:09:53.312802+00:00",
@@ -2105,6 +2104,7 @@
   "Amazon:10620634": "2026-12-04T00:34:15.271110+00:00",
   "Amazon:10620677": "2026-12-04T09:09:25.273451+00:00",
   "Amazon:10621228": "2026-12-04T18:08:50.821850+00:00",
+  "Amazon:10621437": "2026-12-15T18:12:20.679112+00:00",
   "Amazon:10621478": "2026-12-09T18:12:45.597888+00:00",
   "Amazon:10621579": "2026-12-05T01:58:53.031757+00:00",
   "Amazon:10621580": "2026-12-05T01:58:53.031757+00:00",
@@ -2137,7 +2137,6 @@
   "Amazon:10628718": "2026-12-14T20:12:15.561482+00:00",
   "Amazon:10628963": "2026-12-15T00:12:18.339723+00:00",
   "Amazon:10629649": "2026-12-15T17:12:23.698426+00:00",
-  "Boeing:JR2026510311": "2026-10-16T17:28:06.731197+00:00",
   "Boeing:JR2026512782": "2026-11-21T00:19:27.173020+00:00",
   "Boeing:JR2026515431": "2026-10-23T14:13:33.243839+00:00",
   "Boeing:JR2026516201": "2026-10-21T15:43:38.436536+00:00",
@@ -2245,6 +2244,7 @@
   "City of Seattle (gov):5526452": "2026-10-23T07:03:31.616583+00:00",
   "City of Seattle (gov):5527279": "2026-10-23T20:34:49.233535+00:00",
   "City of Seattle (gov):5538774": "2026-11-03T20:09:14.296688+00:00",
+  "City of Seattle (gov):5567517": "2026-12-15T18:12:20.679112+00:00",
   "City of Seattle (gov):5572136": "2026-12-08T15:08:28.907072+00:00",
   "Company boards (Ashby):benchling-73e23228-5162-4444-ba96-05aaeefd902f": "2026-11-15T21:09:16.284551+00:00",
   "Company boards (Ashby):benchling-89a58a83-82ee-4d9f-8d9d-a8056af04531": "2026-11-20T18:44:29.378076+00:00",
@@ -2399,7 +2399,6 @@
   "Company boards (Ashby):ramp-20e8c294-5cbb-45b4-ad1d-61adb804c516": "2026-12-08T22:08:44.638197+00:00",
   "Company boards (Ashby):ramp-390f4cd0-e0e4-451c-ae28-e6b19861dda9": "2026-11-04T16:09:50.571524+00:00",
   "Company boards (Ashby):ramp-657dedaa-a828-4f4f-ae67-9e976127d907": "2026-11-10T20:09:02.006811+00:00",
-  "Company boards (Ashby):ramp-8be55ffc-d512-4ef3-a14d-3a4cb29a60d4": "2026-10-16T18:09:35.459946+00:00",
   "Company boards (Ashby):ramp-9bdecd09-5a15-47d1-83bc-21cf86a54d02": "2026-10-26T17:01:32.270577+00:00",
   "Company boards (Ashby):ramp-aa433e44-f095-484b-a46a-a330583d84b0": "2026-11-19T19:09:27.519008+00:00",
   "Company boards (Ashby):ramp-b18f851e-8784-452f-9eb1-43b57e8c2871": "2026-11-20T23:08:38.817715+00:00",
@@ -2425,7 +2424,6 @@
   "Company boards (Ashby):snowflake-70ae927e-3714-4dd5-9c39-fcebb0cbd387": "2026-11-11T08:30:56.596891+00:00",
   "Company boards (Ashby):snowflake-8d740569-d700-454a-9242-18c5488a7f19": "2026-11-05T02:54:28.200176+00:00",
   "Company boards (Ashby):snowflake-a4f42e1c-ea21-4e3e-9df5-45dd8aa1da0c": "2026-12-11T15:27:03.276061+00:00",
-  "Company boards (Ashby):snowflake-ad117694-c178-476e-8f7a-ded4f6f1b378": "2026-10-16T17:28:06.731197+00:00",
   "Company boards (Ashby):snowflake-f06268bb-40d8-4e57-82c5-31ec5844bf92": "2026-11-11T14:11:49.334235+00:00",
   "Company boards (Ashby):snowflake-f0dfa3f8-0bed-4e4b-97ff-825eb19fa894": "2026-10-20T22:08:56.988964+00:00",
   "Company boards (Ashby):snowflake-f5ab2c09-86d5-41b7-8fbf-f012b0b08e4b": "2026-11-10T16:10:53.821124+00:00",
@@ -2549,9 +2547,7 @@
   "Company boards (Greenhouse):chime-8958817002": "2026-11-23T18:29:04.827582+00:00",
   "Company boards (Greenhouse):chime-8958818002": "2026-11-23T18:29:04.827582+00:00",
   "Company boards (Greenhouse):chime-8967435002": "2026-12-07T15:41:37.158126+00:00",
-  "Company boards (Greenhouse):cloudflare-8233538": "2026-10-16T17:28:06.731197+00:00",
   "Company boards (Greenhouse):cloudflare-8279302": "2026-10-20T18:10:11.726414+00:00",
-  "Company boards (Greenhouse):cloudflare-8282783": "2026-10-16T17:28:06.731197+00:00",
   "Company boards (Greenhouse):cloudflare-8301509": "2026-10-21T20:08:40.610092+00:00",
   "Company boards (Greenhouse):cloudflare-8301592": "2026-10-21T20:08:40.610092+00:00",
   "Company boards (Greenhouse):cloudflare-8303150": "2026-11-02T20:10:18.887664+00:00",
@@ -2667,7 +2663,6 @@
   "Company boards (Greenhouse):flexport-8471232": "2026-12-10T20:10:11.085829+00:00",
   "Company boards (Greenhouse):flexport-8473911": "2026-12-15T17:12:23.698426+00:00",
   "Company boards (Greenhouse):gitlab-8872259002": "2026-10-20T19:10:30.498097+00:00",
-  "Company boards (Greenhouse):gitlab-8882367002": "2026-10-16T17:28:06.731197+00:00",
   "Company boards (Greenhouse):gitlab-8907680002": "2026-10-22T17:52:03.404379+00:00",
   "Company boards (Greenhouse):gitlab-8928711002": "2026-11-05T22:08:26.613248+00:00",
   "Company boards (Greenhouse):gitlab-8929468002": "2026-11-06T22:03:41.145209+00:00",
@@ -2684,6 +2679,7 @@
   "Company boards (Greenhouse):gusto-8347750": "2026-11-06T17:54:34.410016+00:00",
   "Company boards (Greenhouse):gusto-8353774": "2026-11-04T20:10:13.259905+00:00",
   "Company boards (Greenhouse):gusto-8396208": "2026-12-01T22:56:02.782960+00:00",
+  "Company boards (Greenhouse):gusto-8473728": "2026-12-15T18:12:20.679112+00:00",
   "Company boards (Greenhouse):gusto-8473732": "2026-12-14T18:12:25.716751+00:00",
   "Company boards (Greenhouse):gusto-8477588": "2026-12-14T23:12:26.020590+00:00",
   "Company boards (Greenhouse):instacart-8292840": "2026-10-16T23:08:46.851887+00:00",
@@ -4478,6 +4474,7 @@
   "Salesforce:JR370728": "2026-12-08T01:08:45.401429+00:00",
   "Salesforce:JR371287": "2026-12-11T18:12:26.094266+00:00",
   "Salesforce:JR371431": "2026-12-09T16:08:46.887906+00:00",
+  "Salesforce:JR371450": "2026-12-15T18:12:20.679112+00:00",
   "Salesforce:JR372189": "2026-12-14T13:12:34.993308+00:00",
   "Snohomish County (gov):5570218": "2026-12-10T20:10:11.085829+00:00",
   "Starbucks:481081337754": "2026-10-16T19:09:23.952362+00:00",
