@@ -802,40 +802,24 @@
   }
  ],
  "health": {
-  "Adobe": {
-   "fails": 20,
-   "last_error": "rate-limited/blocked (HTTP 429) by adobe.wd5.myworkdayjobs.com"
-  },
   "Boeing": {
-   "fails": 7,
+   "fails": 8,
    "last_error": "rate-limited/blocked (HTTP 429) by boeing.wd1.myworkdayjobs.com"
   },
   "CrowdStrike": {
-   "fails": 50,
+   "fails": 51,
    "last_error": "rate-limited/blocked (HTTP 429) by crowdstrike.wd5.myworkdayjobs.com"
   },
   "LinkedIn": {
-   "fails": 46,
-   "last_error": "rate-limited/blocked (HTTP 429) by www.linkedin.com - only 10 jobs collected before the block"
+   "fails": 47,
+   "last_error": "rate-limited/blocked (HTTP 429) by www.linkedin.com - only 20 jobs collected before the block"
   },
   "Netflix": {
    "fails": 1,
    "last_error": "HTTP 403 from https://explore.jobs.netflix.net/api/pcsx/search"
   },
-  "Nordstrom": {
-   "fails": 3,
-   "last_error": "rate-limited/blocked (HTTP 429) by nordstrom.wd501.myworkdayjobs.com"
-  },
-  "Starbucks": {
-   "fails": 1,
-   "last_error": "rate-limited/blocked (HTTP 429) by apply.starbucks.com"
-  },
-  "T-Mobile": {
-   "fails": 12,
-   "last_error": "rate-limited/blocked (HTTP 429) by tmobile.wd1.myworkdayjobs.com"
-  },
   "Zillow": {
-   "fails": 7,
+   "fails": 8,
    "last_error": "rate-limited/blocked (HTTP 429) by zillow.wd5.myworkdayjobs.com"
   }
  },
@@ -1887,6 +1871,7 @@
   "Accelerators (BambooHR):plugandplaytechcenter-1552": "2026-12-03T17:26:12.751076+00:00",
   "Accelerators (BambooHR):plugandplaytechcenter-1558": "2026-12-04T16:09:47.781159+00:00",
   "Accelerators (BambooHR):plugandplaytechcenter-1560": "2026-12-14T17:12:30.768302+00:00",
+  "Adobe:R163668": "2026-12-15T08:02:00.119669+00:00",
   "Adobe:R168181": "2026-12-08T01:08:45.401429+00:00",
   "Adobe:R168398": "2026-10-22T20:51:49.303795+00:00",
   "Adobe:R169243": "2026-10-27T16:19:05.095066+00:00",
@@ -1910,6 +1895,7 @@
   "Adobe:R173894": "2026-12-07T21:08:43.286225+00:00",
   "Adobe:R173931": "2026-12-11T00:12:28.585517+00:00",
   "Adobe:R173944": "2026-12-11T23:12:25.402046+00:00",
+  "Adobe:R174178": "2026-12-15T08:02:00.119669+00:00",
   "Alaska Air Group:AC1571A1EC3C4113818FB2E12BA8D3EF": "2026-11-12T20:09:24.610500+00:00",
   "Amazon:10578732": "2026-10-26T19:10:17.558585+00:00",
   "Amazon:10579803": "2026-11-13T11:31:13.694505+00:00",
@@ -4154,6 +4140,7 @@
   "LinkedIn:4500092655": "2026-12-09T01:08:07.746057+00:00",
   "LinkedIn:4500189131": "2026-12-13T05:12:26.531062+00:00",
   "LinkedIn:4500192151": "2026-12-13T05:12:26.531062+00:00",
+  "LinkedIn:4500348843": "2026-12-15T08:02:00.119669+00:00",
   "LinkedIn:4500410594": "2026-12-09T18:12:45.597888+00:00",
   "LinkedIn:4500510213": "2026-12-13T05:12:26.531062+00:00",
   "LinkedIn:4500516936": "2026-12-13T05:12:26.531062+00:00",
