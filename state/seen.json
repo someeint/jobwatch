@@ -803,43 +803,39 @@
  ],
  "health": {
   "Adobe": {
-   "fails": 5,
+   "fails": 6,
    "last_error": "rate-limited/blocked (HTTP 429) by adobe.wd5.myworkdayjobs.com"
   },
   "Boeing": {
-   "fails": 13,
+   "fails": 14,
    "last_error": "rate-limited/blocked (HTTP 429) by boeing.wd1.myworkdayjobs.com"
   },
   "CrowdStrike": {
-   "fails": 56,
+   "fails": 57,
    "last_error": "rate-limited/blocked (HTTP 429) by crowdstrike.wd5.myworkdayjobs.com"
   },
   "Indeed": {
-   "fails": 1,
-   "last_error": "relay data is 6.0h old (>6h) - Olia's computer/Claude app needs to be online for this to refresh"
+   "fails": 2,
+   "last_error": "relay data is 7.0h old (>6h) - Olia's computer/Claude app needs to be online for this to refresh"
   },
   "LinkedIn": {
-   "fails": 52,
-   "last_error": "rate-limited/blocked (HTTP 429) by www.linkedin.com - only 10 jobs collected before the block"
-  },
-  "Microsoft": {
-   "fails": 1,
-   "last_error": "rate-limited/blocked (HTTP 429) by apply.careers.microsoft.com"
+   "fails": 53,
+   "last_error": "rate-limited/blocked (HTTP 429) by www.linkedin.com"
   },
   "Netflix": {
    "fails": 1,
    "last_error": "HTTP 403 from https://explore.jobs.netflix.net/api/pcsx/search"
   },
   "Nordstrom": {
-   "fails": 5,
+   "fails": 6,
    "last_error": "rate-limited/blocked (HTTP 429) by nordstrom.wd501.myworkdayjobs.com"
   },
   "T-Mobile": {
-   "fails": 5,
+   "fails": 6,
    "last_error": "rate-limited/blocked (HTTP 429) by tmobile.wd1.myworkdayjobs.com"
   },
   "Zillow": {
-   "fails": 13,
+   "fails": 14,
    "last_error": "rate-limited/blocked (HTTP 429) by zillow.wd5.myworkdayjobs.com"
   }
  },
@@ -2833,6 +2829,7 @@
   "Company boards (Greenhouse):rubrik-8406183": "2026-11-23T16:40:29.113176+00:00",
   "Company boards (Greenhouse):rubrik-8473192": "2026-12-14T21:41:16.980018+00:00",
   "Company boards (Greenhouse):rubrik-8477173": "2026-12-11T18:12:26.094266+00:00",
+  "Company boards (Greenhouse):rubrik-8487278": "2026-12-15T13:12:23.927967+00:00",
   "Company boards (Greenhouse):samsara-8175608": "2026-12-07T22:08:28.116728+00:00",
   "Company boards (Greenhouse):samsara-8327792": "2026-11-12T00:17:51.591466+00:00",
   "Company boards (Greenhouse):samsara-8331168": "2026-11-18T18:09:00.991046+00:00",
@@ -2890,6 +2887,7 @@
   "Company boards (Greenhouse):stripe-8461461": "2026-12-08T17:08:47.419717+00:00",
   "Company boards (Greenhouse):stripe-8465119": "2026-12-15T00:12:18.339723+00:00",
   "Company boards (Greenhouse):stripe-8484847": "2026-12-14T23:12:26.020590+00:00",
+  "Company boards (Greenhouse):stripe-8486684": "2026-12-15T13:12:23.927967+00:00",
   "Company boards (Greenhouse):toast-8259263": "2026-10-21T22:08:35.999291+00:00",
   "Company boards (Greenhouse):toast-8304298": "2026-10-20T22:08:56.988964+00:00",
   "Company boards (Greenhouse):toast-8306681": "2026-11-12T01:15:33.749358+00:00",
