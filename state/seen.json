@@ -803,35 +803,59 @@
  ],
  "health": {
   "Adobe": {
-   "fails": 13,
+   "fails": 14,
    "last_error": "rate-limited/blocked (HTTP 429) by adobe.wd5.myworkdayjobs.com"
   },
   "Boeing": {
-   "fails": 21,
+   "fails": 22,
    "last_error": "rate-limited/blocked (HTTP 429) by boeing.wd1.myworkdayjobs.com"
   },
+  "City of Seattle (gov)": {
+   "fails": 1,
+   "last_error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=seattle&sort=PostingDate&isDescendingSort=true&page=1 (Caused by"
+  },
+  "City of Tacoma (gov)": {
+   "fails": 1,
+   "last_error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=tacoma&sort=PostingDate&isDescendingSort=true&page=1 (Caused by "
+  },
   "CrowdStrike": {
-   "fails": 5,
+   "fails": 6,
    "last_error": "rate-limited/blocked (HTTP 429) by crowdstrike.wd5.myworkdayjobs.com"
   },
+  "Indeed": {
+   "fails": 1,
+   "last_error": "relay data is 6.1h old (>6h) - Olia's computer/Claude app needs to be online for this to refresh"
+  },
+  "King County (gov)": {
+   "fails": 1,
+   "last_error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=kingcounty&sort=PostingDate&isDescendingSort=true&page=1 (Caused"
+  },
   "LinkedIn": {
-   "fails": 60,
-   "last_error": "rate-limited/blocked (HTTP 429) by www.linkedin.com - only 50 jobs collected before the block"
+   "fails": 61,
+   "last_error": "rate-limited/blocked (HTTP 429) by www.linkedin.com - only 21 jobs collected before the block"
+  },
+  "Microsoft": {
+   "fails": 1,
+   "last_error": "rate-limited/blocked (HTTP 429) by apply.careers.microsoft.com"
   },
   "Netflix": {
    "fails": 1,
    "last_error": "HTTP 403 from https://explore.jobs.netflix.net/api/pcsx/search"
   },
   "Nordstrom": {
-   "fails": 3,
+   "fails": 4,
    "last_error": "rate-limited/blocked (HTTP 429) by nordstrom.wd501.myworkdayjobs.com"
   },
+  "Snohomish County (gov)": {
+   "fails": 1,
+   "last_error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=snohomish&sort=PostingDate&isDescendingSort=true&page=1 (Caused "
+  },
   "T-Mobile": {
-   "fails": 13,
+   "fails": 14,
    "last_error": "rate-limited/blocked (HTTP 429) by tmobile.wd1.myworkdayjobs.com"
   },
   "Zillow": {
-   "fails": 2,
+   "fails": 3,
    "last_error": "rate-limited/blocked (HTTP 429) by zillow.wd5.myworkdayjobs.com"
   }
  },
@@ -2253,6 +2277,7 @@
   "City of Seattle (gov):5538774": "2026-11-03T20:09:14.296688+00:00",
   "City of Seattle (gov):5567517": "2026-12-15T18:12:20.679112+00:00",
   "City of Seattle (gov):5572136": "2026-12-08T15:08:28.907072+00:00",
+  "Company boards (Ashby):benchling-3c6c6e91-8ff6-49b7-8c16-a752f5a10495": "2026-12-15T21:12:34.622615+00:00",
   "Company boards (Ashby):benchling-73e23228-5162-4444-ba96-05aaeefd902f": "2026-11-15T21:09:16.284551+00:00",
   "Company boards (Ashby):benchling-89a58a83-82ee-4d9f-8d9d-a8056af04531": "2026-11-20T18:44:29.378076+00:00",
   "Company boards (Ashby):benchling-9ff817e6-9274-4613-9ac3-1bc012b7ff8a": "2026-10-22T20:38:56.897100+00:00",
@@ -2302,6 +2327,7 @@
   "Company boards (Ashby):openai-1f1ea997-283b-4d49-b25b-e8dbe2491938": "2026-11-27T18:10:14.660387+00:00",
   "Company boards (Ashby):openai-20b2d81c-943b-4be7-a304-39c29bf33923": "2026-10-23T23:28:44.548124+00:00",
   "Company boards (Ashby):openai-20df76c8-aa7e-40d1-8602-28605ed5431b": "2026-11-05T18:09:51.160698+00:00",
+  "Company boards (Ashby):openai-21e96eef-7e01-4e5a-a463-8717f353034c": "2026-12-15T21:12:34.622615+00:00",
   "Company boards (Ashby):openai-25c2d971-56b4-43c2-8d17-8e168d45add5": "2026-10-22T01:56:36.745076+00:00",
   "Company boards (Ashby):openai-27ffc700-ce7c-47e1-bb92-7a9ed846669b": "2026-11-24T07:08:59.953724+00:00",
   "Company boards (Ashby):openai-2928f960-8f97-4bb6-aafd-3ffbe70d5ea8": "2026-11-17T20:09:09.655155+00:00",
@@ -2420,6 +2446,7 @@
   "Company boards (Ashby):replit-9b211cc2-dcb2-4902-b84f-a5a2d5d0705f": "2026-11-18T19:09:13.450380+00:00",
   "Company boards (Ashby):replit-a8aa0921-38e1-4015-bb95-a08b090e218e": "2026-10-27T19:12:10.632653+00:00",
   "Company boards (Ashby):snowflake-0b830c52-5bdc-4149-8937-9a78e011fcbe": "2026-12-03T21:12:50.673699+00:00",
+  "Company boards (Ashby):snowflake-10a57318-ad40-4920-b4da-0b061646d07a": "2026-12-15T21:12:34.622615+00:00",
   "Company boards (Ashby):snowflake-1817e4bb-be4a-45ac-8a9f-60b314f0962a": "2026-11-11T19:09:56.521236+00:00",
   "Company boards (Ashby):snowflake-1965834b-f73d-4aeb-8c82-7338481201e4": "2026-12-14T20:12:15.561482+00:00",
   "Company boards (Ashby):snowflake-2c400fc5-2a0b-44ae-a6ab-501bb942f50f": "2026-12-07T16:57:50.703181+00:00",
@@ -2471,7 +2498,6 @@
   "Company boards (Greenhouse):airbnb-8476108": "2026-12-11T15:27:03.276061+00:00",
   "Company boards (Greenhouse):airbnb-8486645": "2026-12-15T05:12:27.249780+00:00",
   "Company boards (Greenhouse):anthropic-5390992008": "2026-10-19T17:09:10.922234+00:00",
-  "Company boards (Greenhouse):anthropic-5449415008": "2026-10-16T20:51:46.084385+00:00",
   "Company boards (Greenhouse):anthropic-5449880008": "2026-11-04T20:10:13.259905+00:00",
   "Company boards (Greenhouse):anthropic-5453564008": "2026-10-19T18:09:19.613474+00:00",
   "Company boards (Greenhouse):anthropic-5455454008": "2026-10-16T23:08:46.851887+00:00",
@@ -2519,6 +2545,7 @@
   "Company boards (Greenhouse):anthropic-5509593008": "2026-12-14T12:12:50.297191+00:00",
   "Company boards (Greenhouse):anthropic-5509998008": "2026-12-15T20:12:36.674872+00:00",
   "Company boards (Greenhouse):anthropic-5510744008": "2026-12-15T01:12:33.669718+00:00",
+  "Company boards (Greenhouse):anthropic-5511483008": "2026-12-15T21:12:34.622615+00:00",
   "Company boards (Greenhouse):anthropic-5511626008": "2026-12-15T19:12:34.475994+00:00",
   "Company boards (Greenhouse):asana-8262890": "2026-10-26T17:01:32.270577+00:00",
   "Company boards (Greenhouse):asana-8293752": "2026-12-03T17:26:12.751076+00:00",
@@ -4289,7 +4316,6 @@
   "Microsoft:1970393557133879": "2026-12-11T17:12:48.956337+00:00",
   "Microsoft:1970393557136829": "2026-12-15T16:12:16.951666+00:00",
   "Nordstrom:R-872034": "2026-10-28T17:18:13.210720+00:00",
-  "Nordstrom:R-888467": "2026-10-16T20:51:46.084385+00:00",
   "Nordstrom:R-889185": "2026-10-19T19:52:01.438557+00:00",
   "Nordstrom:R-889542": "2026-11-09T23:08:32.231102+00:00",
   "Nordstrom:R-890389": "2026-10-21T20:50:49.539923+00:00",
