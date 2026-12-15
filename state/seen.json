@@ -803,39 +803,27 @@
  ],
  "health": {
   "Adobe": {
-   "fails": 14,
+   "fails": 15,
    "last_error": "rate-limited/blocked (HTTP 429) by adobe.wd5.myworkdayjobs.com"
   },
   "Boeing": {
-   "fails": 22,
+   "fails": 23,
    "last_error": "rate-limited/blocked (HTTP 429) by boeing.wd1.myworkdayjobs.com"
   },
-  "City of Seattle (gov)": {
-   "fails": 1,
-   "last_error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=seattle&sort=PostingDate&isDescendingSort=true&page=1 (Caused by"
-  },
-  "City of Tacoma (gov)": {
-   "fails": 1,
-   "last_error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=tacoma&sort=PostingDate&isDescendingSort=true&page=1 (Caused by "
-  },
   "CrowdStrike": {
-   "fails": 6,
+   "fails": 7,
    "last_error": "rate-limited/blocked (HTTP 429) by crowdstrike.wd5.myworkdayjobs.com"
   },
   "Indeed": {
-   "fails": 1,
-   "last_error": "relay data is 6.1h old (>6h) - Olia's computer/Claude app needs to be online for this to refresh"
-  },
-  "King County (gov)": {
-   "fails": 1,
-   "last_error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=kingcounty&sort=PostingDate&isDescendingSort=true&page=1 (Caused"
+   "fails": 2,
+   "last_error": "relay data is 7.1h old (>6h) - Olia's computer/Claude app needs to be online for this to refresh"
   },
   "LinkedIn": {
-   "fails": 61,
-   "last_error": "rate-limited/blocked (HTTP 429) by www.linkedin.com - only 21 jobs collected before the block"
+   "fails": 62,
+   "last_error": "rate-limited/blocked (HTTP 429) by www.linkedin.com - only 40 jobs collected before the block"
   },
   "Microsoft": {
-   "fails": 1,
+   "fails": 2,
    "last_error": "rate-limited/blocked (HTTP 429) by apply.careers.microsoft.com"
   },
   "Netflix": {
@@ -843,19 +831,15 @@
    "last_error": "HTTP 403 from https://explore.jobs.netflix.net/api/pcsx/search"
   },
   "Nordstrom": {
-   "fails": 4,
+   "fails": 5,
    "last_error": "rate-limited/blocked (HTTP 429) by nordstrom.wd501.myworkdayjobs.com"
   },
-  "Snohomish County (gov)": {
-   "fails": 1,
-   "last_error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=snohomish&sort=PostingDate&isDescendingSort=true&page=1 (Caused "
-  },
   "T-Mobile": {
-   "fails": 14,
+   "fails": 15,
    "last_error": "rate-limited/blocked (HTTP 429) by tmobile.wd1.myworkdayjobs.com"
   },
   "Zillow": {
-   "fails": 3,
+   "fails": 4,
    "last_error": "rate-limited/blocked (HTTP 429) by zillow.wd5.myworkdayjobs.com"
   }
  },
@@ -3269,11 +3253,9 @@
   "LinkedIn:4480257497": "2026-10-19T18:09:19.613474+00:00",
   "LinkedIn:4480258438": "2026-10-19T18:09:19.613474+00:00",
   "LinkedIn:4480260360": "2026-10-19T18:09:19.613474+00:00",
-  "LinkedIn:4480341239": "2026-10-16T21:41:40.646685+00:00",
   "LinkedIn:4480343071": "2026-10-16T23:08:46.851887+00:00",
   "LinkedIn:4480354833": "2026-11-07T01:08:44.644514+00:00",
   "LinkedIn:4480368302": "2026-10-18T13:47:37.593234+00:00",
-  "LinkedIn:4480370125": "2026-10-16T21:41:40.646685+00:00",
   "LinkedIn:4480373326": "2026-10-18T09:54:03.381816+00:00",
   "LinkedIn:4480375219": "2026-10-17T21:16:48.679070+00:00",
   "LinkedIn:4480412236": "2026-10-20T17:18:27.607230+00:00",
@@ -3281,7 +3263,6 @@
   "LinkedIn:4480471080": "2026-10-20T12:13:39.555338+00:00",
   "LinkedIn:4480494456": "2026-10-20T17:18:27.607230+00:00",
   "LinkedIn:4480509973": "2026-10-16T23:08:46.851887+00:00",
-  "LinkedIn:4480526576": "2026-10-16T21:41:40.646685+00:00",
   "LinkedIn:4480526661": "2026-10-16T23:08:46.851887+00:00",
   "LinkedIn:4480531055": "2026-10-18T13:47:37.593234+00:00",
   "LinkedIn:4480539948": "2026-10-17T21:16:48.679070+00:00",
@@ -4521,6 +4502,7 @@
   "Starbucks:481082288696": "2026-12-09T02:08:39.496018+00:00",
   "Starbucks:481082288698": "2026-12-15T17:12:23.698426+00:00",
   "Starbucks:481082338160": "2026-12-11T20:43:38.896854+00:00",
+  "Starbucks:481082442835": "2026-12-15T22:12:29.566437+00:00",
   "T-Mobile:REQ349332": "2026-10-27T16:19:05.095066+00:00",
   "T-Mobile:REQ362630": "2026-11-24T07:08:59.953724+00:00",
   "T-Mobile:REQ365679": "2026-10-30T18:08:58.806463+00:00",
