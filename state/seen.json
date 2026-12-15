@@ -1,10 +1,6 @@
 {
  "alerts": [
   {
-   "s": 79,
-   "t": "2026-10-02T18:09:10.774871+00:00"
-  },
-  {
    "s": 77,
    "t": "2026-10-02T18:09:10.774871+00:00"
   },
@@ -799,39 +795,39 @@
   {
    "s": 75,
    "t": "2026-12-13T05:12:26.531062+00:00"
+  },
+  {
+   "s": 82,
+   "t": "2026-12-15T00:12:18.339723+00:00"
   }
  ],
  "health": {
   "Adobe": {
-   "fails": 14,
+   "fails": 15,
    "last_error": "rate-limited/blocked (HTTP 429) by adobe.wd5.myworkdayjobs.com"
   },
   "Boeing": {
-   "fails": 1,
+   "fails": 2,
    "last_error": "rate-limited/blocked (HTTP 429) by boeing.wd1.myworkdayjobs.com"
   },
   "CrowdStrike": {
-   "fails": 44,
+   "fails": 45,
    "last_error": "rate-limited/blocked (HTTP 429) by crowdstrike.wd5.myworkdayjobs.com"
   },
   "LinkedIn": {
-   "fails": 40,
-   "last_error": "rate-limited/blocked (HTTP 429) by www.linkedin.com - only 20 jobs collected before the block"
-  },
-  "Microsoft": {
-   "fails": 2,
-   "last_error": "rate-limited/blocked (HTTP 429) by apply.careers.microsoft.com"
+   "fails": 41,
+   "last_error": "rate-limited/blocked (HTTP 429) by www.linkedin.com - only 10 jobs collected before the block"
   },
   "Netflix": {
    "fails": 1,
    "last_error": "HTTP 403 from https://explore.jobs.netflix.net/api/pcsx/search"
   },
   "T-Mobile": {
-   "fails": 6,
+   "fails": 7,
    "last_error": "rate-limited/blocked (HTTP 429) by tmobile.wd1.myworkdayjobs.com"
   },
   "Zillow": {
-   "fails": 1,
+   "fails": 2,
    "last_error": "rate-limited/blocked (HTTP 429) by zillow.wd5.myworkdayjobs.com"
   }
  },
@@ -1296,6 +1292,7 @@
   "Company boards (Greenhouse):anthropic-5391184008": "2026-09-20T01:42:03.941384+00:00",
   "Company boards (Greenhouse):anthropic-5441832008": "2026-10-02T17:09:12.474791+00:00",
   "Company boards (Greenhouse):anthropic-5497273008": "2026-12-01T17:09:03.928937+00:00",
+  "Company boards (Greenhouse):anthropic-5510787008": "2026-12-15T00:12:18.339723+00:00",
   "Company boards (Greenhouse):chime-8790458002": "2026-09-20T01:42:03.941384+00:00",
   "Company boards (Greenhouse):coinbase-8198059": "2026-09-20T01:42:03.941384+00:00",
   "Company boards (Greenhouse):coinbase-8230848": "2026-10-12T19:09:44.943756+00:00",
@@ -1798,6 +1795,7 @@
   "df8360dd2c9de26f": "2026-10-24T18:08:59.091705+00:00",
   "e026cebf93e50266": "2026-09-19T18:31:08.637985+00:00",
   "e03d4653cb4543df": "2026-11-03T17:09:23.089175+00:00",
+  "e146b3f39f40c88c": "2026-12-15T00:12:18.339723+00:00",
   "e15b81f8b2b387e2": "2026-09-19T18:31:08.637985+00:00",
   "e3a3c2f77a939f77": "2026-09-19T18:31:08.637985+00:00",
   "e3e616c952c7dcae": "2026-10-13T13:21:15.732534+00:00",
@@ -2133,6 +2131,7 @@
   "Amazon:10628359": "2026-12-14T17:12:30.768302+00:00",
   "Amazon:10628370": "2026-12-14T17:12:30.768302+00:00",
   "Amazon:10628718": "2026-12-14T20:12:15.561482+00:00",
+  "Amazon:10628963": "2026-12-15T00:12:18.339723+00:00",
   "Boeing:JR2026510311": "2026-10-16T17:28:06.731197+00:00",
   "Boeing:JR2026512782": "2026-11-21T00:19:27.173020+00:00",
   "Boeing:JR2026515431": "2026-10-23T14:13:33.243839+00:00",
@@ -2751,6 +2750,7 @@
   "Company boards (Greenhouse):pinterest-8016646": "2026-11-02T10:04:11.045846+00:00",
   "Company boards (Greenhouse):pinterest-8115849": "2026-11-17T04:08:35.349526+00:00",
   "Company boards (Greenhouse):pinterest-8119896": "2026-10-30T19:09:41.703774+00:00",
+  "Company boards (Greenhouse):pinterest-8130614": "2026-12-15T00:12:18.339723+00:00",
   "Company boards (Greenhouse):pinterest-8209050": "2026-11-16T22:09:08.042199+00:00",
   "Company boards (Greenhouse):pinterest-8268312": "2026-10-28T16:12:40.271280+00:00",
   "Company boards (Greenhouse):pinterest-8268316": "2026-11-03T15:11:10.399789+00:00",
@@ -2866,6 +2866,7 @@
   "Company boards (Greenhouse):stripe-8458010": "2026-12-10T20:10:11.085829+00:00",
   "Company boards (Greenhouse):stripe-8458015": "2026-12-08T22:08:44.638197+00:00",
   "Company boards (Greenhouse):stripe-8461461": "2026-12-08T17:08:47.419717+00:00",
+  "Company boards (Greenhouse):stripe-8465119": "2026-12-15T00:12:18.339723+00:00",
   "Company boards (Greenhouse):stripe-8484847": "2026-12-14T23:12:26.020590+00:00",
   "Company boards (Greenhouse):toast-8259263": "2026-10-21T22:08:35.999291+00:00",
   "Company boards (Greenhouse):toast-8304298": "2026-10-20T22:08:56.988964+00:00",
