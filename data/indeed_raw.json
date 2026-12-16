@@ -1,7 +1,25 @@
 {
-  "generated_at": "2026-12-16T10:12:49+00:00",
+  "generated_at": "2026-12-16T15:12:27+00:00",
   "note": "Populated by a Cowork task running a browser on Olia's computer (Indeed blocks GitHub's IPs). Do not hand-edit.",
   "jobs": [
+    {
+      "id": "8698411e13adaf0a",
+      "title": "Associate Project Manager",
+      "company": "ABM Industries Inc.",
+      "url": "https://www.indeed.com/viewjob?jk=8698411e13adaf0a",
+      "location": "Seattle, WA",
+      "snippet": "You may be eligible to participate in a Company incentive or bonus program. ABM participates in the U.S. Department of Homeland Security E-Verify program.",
+      "remote": false
+    },
+    {
+      "id": "817d00a79b30ed89",
+      "title": "Senior Project Manager, EV Infrastructure",
+      "company": "ABM Industries Inc.",
+      "url": "https://www.indeed.com/viewjob?jk=817d00a79b30ed89",
+      "location": "Seattle, WA",
+      "snippet": "ABM participates in the U.S. Department of Homeland Security E-Verify program. The successful candidate will be the primary point of contact for all site\u2026",
+      "remote": false
+    },
     {
       "id": "55703fbf2b456d46",
       "title": "Senior IT Project Manager",
@@ -66,48 +84,21 @@
       "remote": false
     },
     {
-      "id": "a3836db47b26919e",
-      "title": "Senior Hardware Technical Program Manager - Mechanical/Thermal",
-      "company": "CoreWeave",
-      "url": "https://www.indeed.com/viewjob?jk=a3836db47b26919e",
-      "location": "Bellevue, WA",
-      "snippet": "Communicate program status, risks, and critical decisions to senior leadership and executive stakeholders with clarity and conciseness.",
-      "remote": false
-    },
-    {
-      "id": "6714418f58806ee6",
-      "title": "Regional Program Manager",
-      "company": "Securitas Security Services",
-      "url": "https://www.indeed.com/viewjob?jk=6714418f58806ee6",
-      "location": "Redmond, WA",
-      "snippet": "Provide strategic direction for the security program , continuously improving and evolving program design and leadership. 8\u201310+ years of management experience.",
-      "remote": false
-    },
-    {
-      "id": "07a3eae93c4a6159",
-      "title": "Program Manager",
-      "company": "Arts Corps",
-      "url": "https://www.indeed.com/viewjob?jk=07a3eae93c4a6159",
-      "location": "Seattle, WA 98106",
-      "snippet": "Manage assigned program budgets, including supplies, snacks, and program celebrations. Compile quarterly program evaluation reports. 11 paid holidays per year.",
-      "remote": false
-    },
-    {
-      "id": "c368cd09ba6bce52",
-      "title": "Bilingual Program Manager (Spanish/English)",
-      "company": "Para Los Ni\u00f1os de Highline",
-      "url": "https://www.indeed.com/viewjob?jk=c368cd09ba6bce52",
-      "location": "Burien, WA 98166",
-      "snippet": "Prepare and submit timely program reports and year-end program summaries. Ensure program staff understand their responsibilities, program objectives, and\u2026",
-      "remote": false
-    },
-    {
       "id": "dcfcbcc219d1882c",
       "title": "Director, Partner Success",
       "company": "Meta",
       "url": "https://www.indeed.com/viewjob?jk=dcfcbcc219d1882c",
       "location": "Seattle, WA 98109",
       "snippet": "Build and lead a global team of program managers and program leads responsible for partner success. Assign a program manager to each priority partnership and\u2026",
+      "remote": false
+    },
+    {
+      "id": "a3836db47b26919e",
+      "title": "Senior Hardware Technical Program Manager - Mechanical/Thermal",
+      "company": "CoreWeave",
+      "url": "https://www.indeed.com/viewjob?jk=a3836db47b26919e",
+      "location": "Bellevue, WA",
+      "snippet": "Communicate program status, risks, and critical decisions to senior leadership and executive stakeholders with clarity and conciseness.",
       "remote": false
     },
     {
@@ -120,21 +111,30 @@
       "remote": false
     },
     {
-      "id": "7a27bd438f2b6a09",
-      "title": "Sr. Technical Program Manager",
-      "company": "Amazon.com Services LLC",
-      "url": "https://www.indeed.com/viewjob?jk=7a27bd438f2b6a09",
+      "id": "bef6ea94d79e5c52",
+      "title": "Technical Project Manager",
+      "company": "Bravens",
+      "url": "https://www.indeed.com/viewjob?jk=bef6ea94d79e5c52",
       "location": "Seattle, WA",
-      "snippet": "You will draft concise program updates for leadership, mentor other program managers, and connect regularly with cross-functional partners to keep complex\u2026",
+      "snippet": "Seeking an experienced Technical Project Manager to lead the delivery of customer-facing products and applications. 5 years of Project Management experience.",
       "remote": false
     },
     {
-      "id": "136e06abcb99c286",
-      "title": "Senior Program Manager, SSD Launch",
-      "company": "Amazon.com Services LLC",
-      "url": "https://www.indeed.com/viewjob?jk=136e06abcb99c286",
-      "location": "Bellevue, WA 98006",
-      "snippet": "Experience owning program strategy, end to end delivery, and communicating results to senior leadership. 5+ years of program or project management experience.",
+      "id": "d02477747cba39bd",
+      "title": "Project Manager",
+      "company": "Bravens",
+      "url": "https://www.indeed.com/viewjob?jk=d02477747cba39bd",
+      "location": "Seattle, WA",
+      "snippet": "Seeking an experienced Technical Project Manager to lead the delivery of customer-facing products and applications. 5 years of Project Management experience.",
+      "remote": false
+    },
+    {
+      "id": "6714418f58806ee6",
+      "title": "Regional Program Manager",
+      "company": "Securitas Security Services",
+      "url": "https://www.indeed.com/viewjob?jk=6714418f58806ee6",
+      "location": "Redmond, WA",
+      "snippet": "Provide strategic direction for the security program , continuously improving and evolving program design and leadership. 8\u201310+ years of management experience.",
       "remote": false
     },
     {
@@ -156,21 +156,48 @@
       "remote": false
     },
     {
-      "id": "6608562265572009",
-      "title": "Project Manager II (23289) - Seattle, WA",
-      "company": "Smartlink Group (HQ)",
-      "url": "https://www.indeed.com/viewjob?jk=6608562265572009",
+      "id": "2972e3ea6c92bc43",
+      "title": "Project Manager \u2013 Photography Production",
+      "company": "NW Recruiting Partners",
+      "url": "https://www.indeed.com/viewjob?jk=2972e3ea6c92bc43",
       "location": "Seattle, WA 98101",
-      "snippet": "Work closely with the internal executive team to develop business initiatives into clear objectives and concrete goals for the program teams.",
+      "snippet": "Seattle, WA* (4 days per week). 3-month contract* (possible extension or conversion). This multinational chain is seeking a Project Manager to oversee end-to-\u2026",
       "remote": false
     },
     {
-      "id": "987aeacee55e00e5",
-      "title": "Stroke Program Coordinator - Harborview",
-      "company": "University of Washington",
-      "url": "https://www.indeed.com/viewjob?jk=987aeacee55e00e5",
-      "location": "Seattle, WA",
-      "snippet": "Assist with maintaining program policies, procedures, and operational documentation in collaboration with program leadership.",
+      "id": "922e3498e8ed2030",
+      "title": "Office Manager \u2013 HR, Payroll & Bookkeeping",
+      "company": "Clearnet Communications",
+      "url": "https://www.indeed.com/viewjob?jk=922e3498e8ed2030",
+      "location": "Renton, WA 98057",
+      "snippet": "We're looking for an organized, upbeat office manager to run the business side of Clearnet. Clearnet Communications is a Renton-based commercial low-voltage\u2026",
+      "remote": false
+    },
+    {
+      "id": "12007f715aafcd56",
+      "title": "Community Manager",
+      "company": "Brighthaven",
+      "url": "https://www.indeed.com/viewjob?jk=12007f715aafcd56",
+      "location": "Maple Valley, WA",
+      "snippet": "2+ years of experience as a community/property manager. The incumbent in this role must possess a high degree of professionalism and positive engagement for our\u2026",
+      "remote": false
+    },
+    {
+      "id": "2ae83bca138d7a7c",
+      "title": "Assistant Community Manager",
+      "company": "Brighthaven",
+      "url": "https://www.indeed.com/viewjob?jk=2ae83bca138d7a7c",
+      "location": "Bellevue, WA",
+      "snippet": "The incumbent in this role must possess a high degree of professionalism and positive engagement for our residents and the workforce.",
+      "remote": false
+    },
+    {
+      "id": "886bb2fe57b3002a",
+      "title": "Multi-Site Community Manager E8-140",
+      "company": "Elev8 Residential",
+      "url": "https://www.indeed.com/viewjob?jk=886bb2fe57b3002a",
+      "location": "Seattle, WA 98105",
+      "snippet": "We prioritize personalized service and operational excellence to ensure resident satisfaction and long-term success for property owners.",
       "remote": false
     },
     {
@@ -180,6 +207,15 @@
       "url": "https://www.indeed.com/viewjob?jk=5bdc9ee6988238ab",
       "location": "Mukilteo, WA 98275",
       "snippet": "Leading the overall operation and performance of your restaurant. Delivering an exceptional guest experience and ensuring every customer receives a \"Sub Above\"\u2026",
+      "remote": false
+    },
+    {
+      "id": "2b276f670f00453c",
+      "title": "Community Manager E8-121",
+      "company": "Elev8 Residential",
+      "url": "https://www.indeed.com/viewjob?jk=2b276f670f00453c",
+      "location": "Poulsbo, WA 98370",
+      "snippet": "The Community Manager is responsible for the day-to-day operations of the assigned property, ensuring it operates smoothly and efficiently.",
       "remote": false
     },
     {
@@ -201,39 +237,12 @@
       "remote": false
     },
     {
-      "id": "9dc38e718a1a7290",
-      "title": "Assistant Property Manager | The Century",
-      "company": "Pillar Properties",
-      "url": "https://www.indeed.com/viewjob?jk=9dc38e718a1a7290",
-      "location": "Seattle, WA",
-      "snippet": "This includes managing rental payments, collections, and accounting records with strong organization, consistent follow-up, and a focus on building trust with\u2026",
-      "remote": false
-    },
-    {
-      "id": "06a7ae1b6efc7c93",
+      "id": "55bbb673a67b1bf0",
       "title": "General Manager",
-      "company": "18037 Jersey Mike's Lake Stevens",
-      "url": "https://www.indeed.com/viewjob?jk=06a7ae1b6efc7c93",
-      "location": "Lake Stevens, WA 98258",
+      "company": "18042 Jersey Mike's Marysville",
+      "url": "https://www.indeed.com/viewjob?jk=55bbb673a67b1bf0",
+      "location": "Marysville, WA 98270",
       "snippet": "Leading the overall operation and performance of your restaurant. Delivering an exceptional guest experience and ensuring every customer receives a \"Sub Above\"\u2026",
-      "remote": false
-    },
-    {
-      "id": "2b0ce94d0a98f873",
-      "title": "Multi-Site Community Manager E8-132",
-      "company": "Elev8 Residential",
-      "url": "https://www.indeed.com/viewjob?jk=2b0ce94d0a98f873",
-      "location": "Poulsbo, WA 98370",
-      "snippet": "We prioritize personalized service and operational excellence to ensure resident satisfaction and long-term success for property owners.",
-      "remote": false
-    },
-    {
-      "id": "608ec4dcd945e036",
-      "title": "Enterprise Business Development Manager - Service",
-      "company": "CoolSys",
-      "url": "https://www.indeed.com/viewjob?jk=608ec4dcd945e036",
-      "location": "United States",
-      "snippet": "Our services include HVAC and refrigeration equipment sourcing, installation, repair, maintenance, monitoring, and optimization. High school diploma or GED.",
       "remote": false
     },
     {
@@ -246,6 +255,15 @@
       "remote": false
     },
     {
+      "id": "987aeacee55e00e5",
+      "title": "Stroke Program Coordinator - Harborview",
+      "company": "University of Washington",
+      "url": "https://www.indeed.com/viewjob?jk=987aeacee55e00e5",
+      "location": "Seattle, WA",
+      "snippet": "Assist with maintaining program policies, procedures, and operational documentation in collaboration with program leadership.",
+      "remote": false
+    },
+    {
       "id": "1fb45db102e5e03d",
       "title": "Program Coordinator I",
       "company": "Seattle Children's Hospital",
@@ -255,21 +273,12 @@
       "remote": false
     },
     {
-      "id": "d6132c7d37209754",
-      "title": "Global RFx & Questionnaires Program Manager",
-      "company": "Databricks",
-      "url": "https://www.indeed.com/viewjob?jk=d6132c7d37209754",
-      "location": "Bellevue, WA",
-      "snippet": "Reporting into Legal Operations Leadership, the Global RFx & Questionnaires Project Manager will partner closely with the Global Proposal Program Manager to\u2026",
-      "remote": false
-    },
-    {
-      "id": "1dca8e6f27df03be",
-      "title": "Art Operations Coordinator",
-      "company": "Ravensburger North America, Inc.",
-      "url": "https://www.indeed.com/viewjob?jk=1dca8e6f27df03be",
-      "location": "Seattle, WA",
-      "snippet": "Own the pipeline tracking system, keeping it accurate and up to date. Lead day-to-day coordination across key stages of the art production pipeline, including\u2026",
+      "id": "5fff6232dec57824",
+      "title": "Fleet Manager and Assistant BC - FedEx Delivery Operations",
+      "company": "SMG Shipping Inc",
+      "url": "https://www.indeed.com/viewjob?jk=5fff6232dec57824",
+      "location": "Auburn, WA 98001",
+      "snippet": "Monitor delivery and pickup performance throughout the day. Be prepared to cover delivery routes when necessary. Pickup compliance and pickup time windows.",
       "remote": false
     },
     {
@@ -300,21 +309,12 @@
       "remote": false
     },
     {
-      "id": "503938b009cf847d",
-      "title": "Alternative Delivery Manager, Power Transmission, Substation, Distribution - Michels Preconstruction Services, Inc.",
-      "company": "Michels Corporation",
-      "url": "https://www.indeed.com/viewjob?jk=503938b009cf847d",
-      "location": "Renton, WA",
-      "snippet": "You enjoy providing leadership and project management guidance on design build pursuits and project delivery. Critical for success in this position is excellent\u2026",
-      "remote": false
-    },
-    {
-      "id": "4b294931b4234bcf",
-      "title": "Lead Coordinator, Learning Development & Delivery",
-      "company": "Cardinal Health",
-      "url": "https://www.indeed.com/viewjob?jk=4b294931b4234bcf",
-      "location": "Fife, WA 98424",
-      "snippet": "Learning develops, deploys and evaluates learning solutions to support employee development and build organizational capability in alignment to business\u2026",
+      "id": "8620ecb6aa5deed8",
+      "title": "Assistant Warehouse Manager",
+      "company": "RYNLO Staffing Solutions",
+      "url": "https://www.indeed.com/viewjob?jk=8620ecb6aa5deed8",
+      "location": "Tacoma, WA 98421",
+      "snippet": "Our client, an international fulfillment company, is seeking an Assistant Warehouse Manager in Tacoma, WA. Minimum of 5 years of management experience.",
       "remote": false
     },
     {
@@ -336,30 +336,48 @@
       "remote": false
     },
     {
+      "id": "503938b009cf847d",
+      "title": "Alternative Delivery Manager, Power Transmission, Substation, Distribution - Michels Preconstruction Services, Inc.",
+      "company": "Michels Corporation",
+      "url": "https://www.indeed.com/viewjob?jk=503938b009cf847d",
+      "location": "Renton, WA",
+      "snippet": "You enjoy providing leadership and project management guidance on design build pursuits and project delivery. Critical for success in this position is excellent\u2026",
+      "remote": false
+    },
+    {
+      "id": "c368cd09ba6bce52",
+      "title": "Bilingual Program Manager (Spanish/English)",
+      "company": "Para Los Ni\u00f1os de Highline",
+      "url": "https://www.indeed.com/viewjob?jk=c368cd09ba6bce52",
+      "location": "Burien, WA 98166",
+      "snippet": "Working closely with the Executive Director, the Program Manager serves as the liaison between organizational leadership and program staff, ensuring consistent\u2026",
+      "remote": false
+    },
+    {
+      "id": "07a3eae93c4a6159",
+      "title": "Program Manager",
+      "company": "Arts Corps",
+      "url": "https://www.indeed.com/viewjob?jk=07a3eae93c4a6159",
+      "location": "Seattle, WA 98106",
+      "snippet": "Employment Status: Full-time, 35 hours per week. Annual Salary: 65,000 -$70,000. Benefits: *Health, dental, and vision insurance; 401(k) retirement plan\u2026",
+      "remote": false
+    },
+    {
+      "id": "4b294931b4234bcf",
+      "title": "Lead Coordinator, Learning Development & Delivery",
+      "company": "Cardinal Health",
+      "url": "https://www.indeed.com/viewjob?jk=4b294931b4234bcf",
+      "location": "Fife, WA 98424",
+      "snippet": "Learning develops, deploys and evaluates learning solutions to support employee development and build organizational capability in alignment to business\u2026",
+      "remote": false
+    },
+    {
       "id": "5b0c53748764e63c",
       "title": "Senior Program Manager, Speed, PRISM, Last Mile Delivery Tech",
       "company": "Amazon.com Services LLC",
       "url": "https://www.indeed.com/viewjob?jk=5b0c53748764e63c",
       "location": "Bellevue, WA 98006",
       "snippet": "Experience owning program strategy, end to end delivery , and communicating results to senior leadership. Your morning starts by connecting the dots across teams\u2026",
-      "remote": false
-    },
-    {
-      "id": "9bb9b559146197fb",
-      "title": "Production Supervisor",
-      "company": "The Judge Group",
-      "url": "https://www.indeed.com/viewjob?jk=9bb9b559146197fb",
-      "location": "Bellevue, WA",
-      "snippet": "Supervise daily production operations and ensure compliance with Good Manufacturing Practices (GMP), food safety requirements, and sanitation standards.",
-      "remote": false
-    },
-    {
-      "id": "c9c7b178ecada00f",
-      "title": "Client Success Manager - Katapult Group",
-      "company": "Community Choice Financial Family of Brands",
-      "url": "https://www.indeed.com/viewjob?jk=c9c7b178ecada00f",
-      "location": "United States",
-      "snippet": "The Client Success Manager is responsible for the sales of the organization's LTO (lease -to-own) product nationally and provides ongoing support to retailers.",
       "remote": false
     },
     {
@@ -372,12 +390,12 @@
       "remote": false
     },
     {
-      "id": "fdce77de7a213532",
-      "title": "Ready Mix Sales Representative",
-      "company": "CalPortland",
-      "url": "https://www.indeed.com/viewjob?jk=fdce77de7a213532",
-      "location": "Federal Way, WA 98001",
-      "snippet": "The Ready-Mix Sales Representative is responsible for all sales and sales-related activities in the assigned territory. Company-paid life/AD&D insurance.",
+      "id": "568775f005115225",
+      "title": "Entry Level Assistant Manager",
+      "company": "Confidential",
+      "url": "https://www.indeed.com/viewjob?jk=568775f005115225",
+      "location": "Woodinville, WA 98072",
+      "snippet": "As an Entry Level Assistant Manager , you'll own the coordination between clients, your team, and AT&T Business's products\u2014ensuring seamless experiences that\u2026",
       "remote": false
     },
     {
@@ -390,6 +408,15 @@
       "remote": false
     },
     {
+      "id": "e3d58d015232175f",
+      "title": "Sales Operations, Manager",
+      "company": "Baker Tilly Advisory Group, LP",
+      "url": "https://www.indeed.com/viewjob?jk=e3d58d015232175f",
+      "location": "Seattle, WA 98104",
+      "snippet": "5 years of experience in sales operations or a related role preferred, including experience independently owning complex workstreams or regional business\u2026",
+      "remote": false
+    },
+    {
       "id": "d07b3731ef7c2d03",
       "title": "Sr. Business Development Mgr.",
       "company": "Amazon.com Services LLC",
@@ -399,21 +426,21 @@
       "remote": false
     },
     {
-      "id": "2ae83bca138d7a7c",
-      "title": "Assistant Community Manager",
-      "company": "Brighthaven",
-      "url": "https://www.indeed.com/viewjob?jk=2ae83bca138d7a7c",
-      "location": "Bellevue, WA",
-      "snippet": "Oversees property operations and staff in Community Manager's absence. The incumbent in this position is classified as essential staff and is expected to report\u2026",
+      "id": "72c08ec23b1d81a5",
+      "title": "Manager, Eye Services",
+      "company": "Cascade Eye & Skin Centers, P.C.",
+      "url": "https://www.indeed.com/viewjob?jk=72c08ec23b1d81a5",
+      "location": "Puyallup, WA 98371",
+      "snippet": "Conduct regular rotations through each clinic location to maintain visibility into operations and foster continuous problem-solving and process improvement.",
       "remote": false
     },
     {
-      "id": "12007f715aafcd56",
-      "title": "Community Manager",
-      "company": "Brighthaven",
-      "url": "https://www.indeed.com/viewjob?jk=12007f715aafcd56",
-      "location": "Maple Valley, WA",
-      "snippet": "2+ years of experience as a community/property manager. Coordinate and oversee on-site operations , including budget implementation, compliance matters, vendor\u2026",
+      "id": "c411aac4411bf4f2",
+      "title": "Office Manager for Medical Office",
+      "company": "Lakeside-Milam Recovery Centers",
+      "url": "https://www.indeed.com/viewjob?jk=c411aac4411bf4f2",
+      "location": "Kirkland, WA 98033",
+      "snippet": "In this role, you will manage the clerical operations of the office, greet all visitors, oversee office equipment and supply inventory, and serve as a financial\u2026",
       "remote": false
     },
     {
@@ -444,33 +471,6 @@
       "remote": false
     },
     {
-      "id": "c411aac4411bf4f2",
-      "title": "Office Manager for Medical Office",
-      "company": "Lakeside-Milam Recovery Centers",
-      "url": "https://www.indeed.com/viewjob?jk=c411aac4411bf4f2",
-      "location": "Kirkland, WA 98033",
-      "snippet": "In this role, you will manage the clerical operations of the office, greet all visitors, oversee office equipment and supply inventory, and serve as a financial\u2026",
-      "remote": false
-    },
-    {
-      "id": "72c08ec23b1d81a5",
-      "title": "Manager, Eye Services",
-      "company": "Cascade Eye & Skin Centers, P.C.",
-      "url": "https://www.indeed.com/viewjob?jk=72c08ec23b1d81a5",
-      "location": "Puyallup, WA 98371",
-      "snippet": "Conduct regular rotations through each clinic location to maintain visibility into operations and foster continuous problem-solving and process improvement.",
-      "remote": false
-    },
-    {
-      "id": "5eed091c438538b7",
-      "title": "Dental Office Manager",
-      "company": "Bremerton Dental",
-      "url": "https://www.indeed.com/viewjob?jk=5eed091c438538b7",
-      "location": "Bremerton, WA 98337",
-      "snippet": "As a Dental Office Manager , you'll keep daily practice operations organized, support a welcoming patient experience, and help the care team work effectively.",
-      "remote": false
-    },
-    {
       "id": "c43ff6905df42b3e",
       "title": "Office Operations Manager",
       "company": "Rain City Mechanical",
@@ -480,21 +480,12 @@
       "remote": false
     },
     {
-      "id": "c55a0e22c1a0b4c4",
-      "title": "Property Manager",
-      "company": "Pacific Crest Real Estate",
-      "url": "https://www.indeed.com/viewjob?jk=c55a0e22c1a0b4c4",
-      "location": "Seattle, WA 98133",
-      "snippet": "We are seeking a responsible, hardworking and detail oriented full time Property Manager for multiple properties located in North Seattle.",
-      "remote": false
-    },
-    {
-      "id": "70f0ee295a27ca87",
-      "title": "Administrative Assistant",
-      "company": "Northwest Church",
-      "url": "https://www.indeed.com/viewjob?jk=70f0ee295a27ca87",
-      "location": "Lynnwood, WA 98036",
-      "snippet": "Northwest Church* \u00b7 Lynnwood, Washington \u00b7 Full-time, 40 hours per week \u00b7 Hourly, non-exempt \u00b7 $21 to $24 per hour. Maintain files, records and documentation.",
+      "id": "767ed9430ca5cc78",
+      "title": "HR Business Partner (m/f/d) I Sumner, Washington, USA",
+      "company": "HERRENKNECHT TUNNELLING SYSTEMS USA",
+      "url": "https://www.indeed.com/viewjob?jk=767ed9430ca5cc78",
+      "location": "Sumner, WA 98390",
+      "snippet": "As a trusted HR partner, you will support managers and employees across the full employee lifecycle while ensuring professional HR operations and compliance.",
       "remote": false
     },
     {
@@ -507,12 +498,12 @@
       "remote": false
     },
     {
-      "id": "948a8e012dba79cb",
-      "title": "Industrial Security Representative",
-      "company": "Leidos",
-      "url": "https://www.indeed.com/viewjob?jk=948a8e012dba79cb",
-      "location": "Lynnwood, WA 98087",
-      "snippet": "Oversee day-to-day physical security operations for the site/facility. Responsibilities will include supporting critical elements derived from ICD-705 Technical\u2026",
+      "id": "c55a0e22c1a0b4c4",
+      "title": "Property Manager",
+      "company": "Pacific Crest Real Estate",
+      "url": "https://www.indeed.com/viewjob?jk=c55a0e22c1a0b4c4",
+      "location": "Seattle, WA 98133",
+      "snippet": "We are seeking a responsible, hardworking and detail oriented full time Property Manager for multiple properties located in North Seattle.",
       "remote": false
     },
     {
@@ -606,24 +597,6 @@
       "remote": false
     },
     {
-      "id": "5eef17792984965b",
-      "title": "Sourcing Manager - Facilities",
-      "company": "Teleion Consulting",
-      "url": "https://www.indeed.com/viewjob?jk=5eef17792984965b",
-      "location": "Seattle, WA",
-      "snippet": "5\u20137 years of experience in sourcing, procurement or contracting. Working with supplier and facility managers, this person will manage Request for Proposal (RFP)\u2026",
-      "remote": false
-    },
-    {
-      "id": "e336909ff1b722c4",
-      "title": "Sr Commodity Engineer- Mechanical and Fluid System Parts",
-      "company": "Blue Origin",
-      "url": "https://www.indeed.com/viewjob?jk=e336909ff1b722c4",
-      "location": "Seattle, WA",
-      "snippet": "MBA or advanced degree in Supply Chain, Engineering, or Business. Applicants for employment at Blue Origin must be a U.S. citizen or national, U.S. permanent\u2026",
-      "remote": false
-    },
-    {
       "id": "52db73c10dea94c8",
       "title": "Global Director, Cloud & Inference Partnerships",
       "company": "Meta",
@@ -633,12 +606,39 @@
       "remote": false
     },
     {
+      "id": "03e2783b0cf029d1",
+      "title": "Partnerships Director, Systems Integrators",
+      "company": "Meta",
+      "url": "https://www.indeed.com/viewjob?jk=03e2783b0cf029d1",
+      "location": "Seattle, WA 98109",
+      "snippet": "12+ years of experience in alliances, partnerships , or consulting. Experience building or running a technology practice with a global systems integrator, either\u2026",
+      "remote": false
+    },
+    {
+      "id": "de8d2fc69df56a8d",
+      "title": "Global Director, ISV & Developer Partnerships",
+      "company": "Meta",
+      "url": "https://www.indeed.com/viewjob?jk=de8d2fc69df56a8d",
+      "location": "Seattle, WA 98109",
+      "snippet": "15+ years of experience in partnerships , business development, or alliances within the software industry. Experience securing integrations or default placements\u2026",
+      "remote": false
+    },
+    {
       "id": "2e912ea417146a80",
       "title": "Senior Technical Program Manager",
       "company": "Anduril Industries",
       "url": "https://www.indeed.com/viewjob?jk=2e912ea417146a80",
       "location": "Seattle, WA",
       "snippet": "Stand up and maintain program KPIs that provide real signal on progress, health, and bottlenecks. Track and communicate program progress, defining efficient\u2026",
+      "remote": false
+    },
+    {
+      "id": "fc21558f3ca79e62",
+      "title": "Program Coordinator : Help Me Grow/ Universal Developmental Screening",
+      "company": "Afghan Health Initiative",
+      "url": "https://www.indeed.com/viewjob?jk=fc21558f3ca79e62",
+      "location": "Covington, WA 98042",
+      "snippet": "Track program supplies, participant incentives, Parent Champion stipends, and other program expenses. Monitor program spending and ensure purchases align with\u2026",
       "remote": false
     },
     {
@@ -660,15 +660,6 @@
       "remote": false
     },
     {
-      "id": "58ef715f50e3a050",
-      "title": "Program Coordinator/ Lead DSP",
-      "company": "Dungarvin",
-      "url": "https://www.indeed.com/viewjob?jk=58ef715f50e3a050",
-      "location": "Tacoma, WA",
-      "snippet": "Administrative duties such as assisting with schedules, one-on-one training of staff, documentation and follow-up of individual and program related issues, and\u2026",
-      "remote": false
-    },
-    {
       "id": "946fb606e307afe4",
       "title": "RN Care Manager - ICCOA Medicare Program",
       "company": "HealthPoint",
@@ -678,12 +669,12 @@
       "remote": false
     },
     {
-      "id": "686d489ed2238571",
-      "title": "ESIT Director (Early Supports Birth to 3)",
-      "company": "Encompass",
-      "url": "https://www.indeed.com/viewjob?jk=686d489ed2238571",
-      "location": "Snoqualmie, WA 98065",
-      "snippet": "Develop and oversee program budgets. Develop and implement program goals aligned with organizational priorities. Hours: 40 hours per week, 51 weeks per year.",
+      "id": "58ef715f50e3a050",
+      "title": "Program Coordinator/ Lead DSP",
+      "company": "Dungarvin",
+      "url": "https://www.indeed.com/viewjob?jk=58ef715f50e3a050",
+      "location": "Tacoma, WA",
+      "snippet": "Administrative duties such as assisting with schedules, one-on-one training of staff, documentation and follow-up of individual and program related issues, and\u2026",
       "remote": false
     }
   ]
