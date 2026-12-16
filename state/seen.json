@@ -802,41 +802,25 @@
   }
  ],
  "health": {
-  "Adobe": {
-   "fails": 20,
-   "last_error": "rate-limited/blocked (HTTP 429) by adobe.wd5.myworkdayjobs.com"
-  },
-  "Boeing": {
-   "fails": 28,
-   "last_error": "rate-limited/blocked (HTTP 429) by boeing.wd1.myworkdayjobs.com"
-  },
   "CrowdStrike": {
-   "fails": 12,
+   "fails": 13,
    "last_error": "rate-limited/blocked (HTTP 429) by crowdstrike.wd5.myworkdayjobs.com"
   },
   "LinkedIn": {
-   "fails": 67,
-   "last_error": "rate-limited/blocked (HTTP 429) by www.linkedin.com"
+   "fails": 68,
+   "last_error": "rate-limited/blocked (HTTP 429) by www.linkedin.com - only 10 jobs collected before the block"
   },
   "Microsoft": {
-   "fails": 7,
+   "fails": 8,
    "last_error": "rate-limited/blocked (HTTP 429) by apply.careers.microsoft.com"
   },
   "Netflix": {
    "fails": 1,
    "last_error": "HTTP 403 from https://explore.jobs.netflix.net/api/pcsx/search"
   },
-  "Nordstrom": {
-   "fails": 10,
-   "last_error": "rate-limited/blocked (HTTP 429) by nordstrom.wd501.myworkdayjobs.com"
-  },
   "T-Mobile": {
-   "fails": 20,
+   "fails": 21,
    "last_error": "rate-limited/blocked (HTTP 429) by tmobile.wd1.myworkdayjobs.com"
-  },
-  "Zillow": {
-   "fails": 9,
-   "last_error": "rate-limited/blocked (HTTP 429) by zillow.wd5.myworkdayjobs.com"
   }
  },
  "initialized": true,
@@ -2252,6 +2236,7 @@
   "Boeing:JR2026531522": "2026-12-11T15:27:03.276061+00:00",
   "Boeing:JR2026531723": "2026-12-13T07:43:43.472739+00:00",
   "Boeing:JR2026531871": "2026-12-14T22:12:22.251054+00:00",
+  "Boeing:JR2026531995": "2026-12-16T03:38:27.221970+00:00",
   "City of Seattle (gov):5451530": "2026-11-19T16:09:59.091415+00:00",
   "City of Seattle (gov):5467576": "2026-11-05T18:09:51.160698+00:00",
   "City of Seattle (gov):5526452": "2026-10-23T07:03:31.616583+00:00",
@@ -2678,6 +2663,7 @@
   "Company boards (Greenhouse):flexport-8439447": "2026-12-10T20:10:11.085829+00:00",
   "Company boards (Greenhouse):flexport-8471232": "2026-12-10T20:10:11.085829+00:00",
   "Company boards (Greenhouse):flexport-8473911": "2026-12-15T17:12:23.698426+00:00",
+  "Company boards (Greenhouse):flexport-8491306": "2026-12-16T03:38:27.221970+00:00",
   "Company boards (Greenhouse):gitlab-8872259002": "2026-10-20T19:10:30.498097+00:00",
   "Company boards (Greenhouse):gitlab-8907680002": "2026-10-22T17:52:03.404379+00:00",
   "Company boards (Greenhouse):gitlab-8928711002": "2026-11-05T22:08:26.613248+00:00",
