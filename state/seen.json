@@ -1,10 +1,6 @@
 {
  "alerts": [
   {
-   "s": 79,
-   "t": "2026-10-03T18:20:38.809405+00:00"
-  },
-  {
    "s": 88,
    "t": "2026-10-03T21:27:34.924165+00:00"
   },
@@ -799,43 +795,43 @@
   {
    "s": 75,
    "t": "2026-12-15T20:12:36.674872+00:00"
+  },
+  {
+   "s": 77,
+   "t": "2026-12-16T17:12:41.512811+00:00"
   }
  ],
  "health": {
   "Adobe": {
-   "fails": 3,
+   "fails": 4,
    "last_error": "rate-limited/blocked (HTTP 429) by adobe.wd5.myworkdayjobs.com"
   },
   "Boeing": {
-   "fails": 13,
+   "fails": 14,
    "last_error": "rate-limited/blocked (HTTP 429) by boeing.wd1.myworkdayjobs.com"
   },
   "CrowdStrike": {
-   "fails": 26,
+   "fails": 27,
    "last_error": "rate-limited/blocked (HTTP 429) by crowdstrike.wd5.myworkdayjobs.com"
   },
   "LinkedIn": {
-   "fails": 81,
+   "fails": 82,
    "last_error": "rate-limited/blocked (HTTP 429) by www.linkedin.com - only 10 jobs collected before the block"
-  },
-  "Microsoft": {
-   "fails": 5,
-   "last_error": "rate-limited/blocked (HTTP 429) by apply.careers.microsoft.com"
   },
   "Netflix": {
    "fails": 1,
    "last_error": "HTTP 403 from https://explore.jobs.netflix.net/api/pcsx/search"
   },
   "Nordstrom": {
-   "fails": 1,
+   "fails": 2,
    "last_error": "rate-limited/blocked (HTTP 429) by nordstrom.wd501.myworkdayjobs.com"
   },
   "T-Mobile": {
-   "fails": 34,
+   "fails": 35,
    "last_error": "rate-limited/blocked (HTTP 429) by tmobile.wd1.myworkdayjobs.com"
   },
   "Zillow": {
-   "fails": 13,
+   "fails": 14,
    "last_error": "rate-limited/blocked (HTTP 429) by zillow.wd5.myworkdayjobs.com"
   }
  },
@@ -1137,6 +1133,7 @@
   "9e351144c94d23f5": "2026-10-06T16:11:58.127634+00:00",
   "9ec8fb733e702f5b": "2026-11-06T02:08:42.793997+00:00",
   "9f12662f861c4b07": "2026-10-05T06:08:17.320649+00:00",
+  "9f38b989dbd3397d": "2026-12-16T17:12:41.512811+00:00",
   "9fd541afeba9f67f": "2026-12-08T17:08:47.419717+00:00",
   "9ff0ff7c775a7120": "2026-09-19T18:31:08.637985+00:00",
   "Alaska Air Group:4427AEB636F14E0FAFB5B4CA01A372E5": "2026-09-19T18:31:08.637985+00:00",
@@ -1330,6 +1327,7 @@
   "Company boards (Greenhouse):stripe-8234710": "2026-10-30T15:13:06.054317+00:00",
   "Company boards (Greenhouse):stripe-8248415": "2026-10-30T15:13:06.054317+00:00",
   "Company boards (Greenhouse):stripe-8248518": "2026-10-06T20:09:13.575994+00:00",
+  "Company boards (Greenhouse):stripe-8486956": "2026-12-16T17:12:41.512811+00:00",
   "Company boards (Greenhouse):twilio-8190721": "2026-10-05T21:34:20.019911+00:00",
   "Company boards (Greenhouse):twilio-8287927": "2026-10-23T17:25:32.124386+00:00",
   "Company boards (Greenhouse):twitch-8969110002": "2026-12-02T21:08:22.392812+00:00",
@@ -2151,6 +2149,7 @@
   "Amazon:10630295": "2026-12-16T02:52:09.466787+00:00",
   "Amazon:10630460": "2026-12-16T01:12:42.811922+00:00",
   "Amazon:10630480": "2026-12-16T01:12:42.811922+00:00",
+  "Amazon:10630921": "2026-12-16T17:12:41.512811+00:00",
   "Boeing:JR2026512782": "2026-11-21T00:19:27.173020+00:00",
   "Boeing:JR2026515431": "2026-10-23T14:13:33.243839+00:00",
   "Boeing:JR2026516201": "2026-10-21T15:43:38.436536+00:00",
@@ -2308,6 +2307,7 @@
   "Company boards (Ashby):openai-176b9de4-a5cf-4655-987c-872da1f5fe57": "2026-12-15T05:12:27.249780+00:00",
   "Company boards (Ashby):openai-18b4427e-b168-475e-a1e2-92a86c73f0f0": "2026-10-30T19:09:41.703774+00:00",
   "Company boards (Ashby):openai-1a17baf0-8b00-4020-acfa-fd530f20881f": "2026-11-19T23:08:49.947651+00:00",
+  "Company boards (Ashby):openai-1e45143e-df24-470c-b3e7-68b7da5330b0": "2026-12-16T17:12:41.512811+00:00",
   "Company boards (Ashby):openai-1ebb467e-f9f9-40fd-8093-ae6572cbfb5f": "2026-12-11T23:12:25.402046+00:00",
   "Company boards (Ashby):openai-1f1ea997-283b-4d49-b25b-e8dbe2491938": "2026-11-27T18:10:14.660387+00:00",
   "Company boards (Ashby):openai-20b2d81c-943b-4be7-a304-39c29bf33923": "2026-10-23T23:28:44.548124+00:00",
@@ -2367,6 +2367,7 @@
   "Company boards (Ashby):openai-7b70517d-8c96-4c4a-8e4a-37859cf68747": "2026-10-27T23:10:50.594432+00:00",
   "Company boards (Ashby):openai-811d3085-41fb-4e6d-8003-617fbde96818": "2026-11-23T16:40:29.113176+00:00",
   "Company boards (Ashby):openai-83ac3381-99c0-46a0-897c-abcd8699b466": "2026-11-19T04:23:53.000564+00:00",
+  "Company boards (Ashby):openai-841c2eff-bd6b-482f-bc1a-8a0780b26901": "2026-12-16T17:12:41.512811+00:00",
   "Company boards (Ashby):openai-88d4dce1-a3ef-495f-b711-54988812336b": "2026-10-29T18:11:24.342560+00:00",
   "Company boards (Ashby):openai-8d332d03-1f38-40e3-85be-b4c99231a896": "2026-11-03T20:09:14.296688+00:00",
   "Company boards (Ashby):openai-8f2d7c1e-7a76-4145-9a9d-b71a12ef9ad4": "2026-11-10T04:35:55.750448+00:00",
