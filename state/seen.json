@@ -803,39 +803,39 @@
  ],
  "health": {
   "Adobe": {
-   "fails": 5,
+   "fails": 6,
    "last_error": "rate-limited/blocked (HTTP 429) by adobe.wd5.myworkdayjobs.com"
   },
   "Boeing": {
-   "fails": 7,
+   "fails": 8,
    "last_error": "rate-limited/blocked (HTTP 429) by boeing.wd1.myworkdayjobs.com"
   },
   "CrowdStrike": {
-   "fails": 47,
+   "fails": 48,
    "last_error": "rate-limited/blocked (HTTP 429) by crowdstrike.wd5.myworkdayjobs.com"
   },
   "LinkedIn": {
-   "fails": 14,
-   "last_error": "rate-limited/blocked (HTTP 429) by www.linkedin.com"
+   "fails": 15,
+   "last_error": "rate-limited/blocked (HTTP 429) by www.linkedin.com - only 10 jobs collected before the block"
   },
   "Microsoft": {
-   "fails": 2,
+   "fails": 3,
    "last_error": "rate-limited/blocked (HTTP 429) by apply.careers.microsoft.com"
   },
   "Netflix": {
    "fails": 1,
    "last_error": "HTTP 403 from https://explore.jobs.netflix.net/api/pcsx/search"
   },
-  "Starbucks": {
+  "Nordstrom": {
    "fails": 1,
-   "last_error": "rate-limited/blocked (HTTP 429) by apply.starbucks.com"
+   "last_error": "rate-limited/blocked (HTTP 429) by nordstrom.wd501.myworkdayjobs.com"
   },
   "T-Mobile": {
-   "fails": 7,
+   "fails": 8,
    "last_error": "rate-limited/blocked (HTTP 429) by tmobile.wd1.myworkdayjobs.com"
   },
   "Zillow": {
-   "fails": 34,
+   "fails": 35,
    "last_error": "rate-limited/blocked (HTTP 429) by zillow.wd5.myworkdayjobs.com"
   }
  },
@@ -2572,6 +2572,7 @@
   "Company boards (Greenhouse):anthropic-5510744008": "2026-12-15T01:12:33.669718+00:00",
   "Company boards (Greenhouse):anthropic-5511483008": "2026-12-15T21:12:34.622615+00:00",
   "Company boards (Greenhouse):anthropic-5511626008": "2026-12-15T19:12:34.475994+00:00",
+  "Company boards (Greenhouse):anthropic-5513317008": "2026-12-17T23:12:23.151395+00:00",
   "Company boards (Greenhouse):anthropic-5513387008": "2026-12-17T15:27:13.819791+00:00",
   "Company boards (Greenhouse):asana-8262890": "2026-10-26T17:01:32.270577+00:00",
   "Company boards (Greenhouse):asana-8293752": "2026-12-03T17:26:12.751076+00:00",
@@ -4555,6 +4556,7 @@
   "Starbucks:481081944561": "2026-12-17T19:40:16.552103+00:00",
   "Starbucks:481082104039": "2026-12-10T03:32:48.669984+00:00",
   "Starbucks:481082193976": "2026-12-03T17:26:12.751076+00:00",
+  "Starbucks:481082204240": "2026-12-17T23:12:23.151395+00:00",
   "Starbucks:481082288696": "2026-12-09T02:08:39.496018+00:00",
   "Starbucks:481082288698": "2026-12-15T17:12:23.698426+00:00",
   "Starbucks:481082338160": "2026-12-11T20:43:38.896854+00:00",
