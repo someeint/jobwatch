@@ -1,10 +1,6 @@
 {
  "alerts": [
   {
-   "s": 80,
-   "t": "2026-10-05T06:08:17.320649+00:00"
-  },
-  {
    "s": 75,
    "t": "2026-10-05T17:09:04.989402+00:00"
   },
@@ -799,43 +795,43 @@
   {
    "s": 84,
    "t": "2026-12-16T22:24:13.279230+00:00"
+  },
+  {
+   "s": 77,
+   "t": "2026-12-17T18:24:29.486811+00:00"
   }
  ],
  "health": {
-  "Adobe": {
-   "fails": 18,
-   "last_error": "rate-limited/blocked (HTTP 429) by adobe.wd5.myworkdayjobs.com"
-  },
   "Boeing": {
-   "fails": 1,
+   "fails": 2,
    "last_error": "rate-limited/blocked (HTTP 429) by boeing.wd1.myworkdayjobs.com"
   },
   "CrowdStrike": {
-   "fails": 41,
+   "fails": 42,
    "last_error": "rate-limited/blocked (HTTP 429) by crowdstrike.wd5.myworkdayjobs.com"
   },
-  "Indeed": {
-   "fails": 5,
-   "last_error": "relay data is 18.0h old (>6h) - Olia's computer/Claude app needs to be online for this to refresh"
-  },
   "LinkedIn": {
-   "fails": 8,
+   "fails": 9,
    "last_error": "rate-limited/blocked (HTTP 429) by www.linkedin.com - only 10 jobs collected before the block"
   },
   "Microsoft": {
-   "fails": 3,
+   "fails": 4,
    "last_error": "rate-limited/blocked (HTTP 429) by apply.careers.microsoft.com"
   },
   "Netflix": {
    "fails": 1,
    "last_error": "HTTP 403 from https://explore.jobs.netflix.net/api/pcsx/search"
   },
-  "T-Mobile": {
+  "Nordstrom": {
    "fails": 1,
+   "last_error": "rate-limited/blocked (HTTP 429) by nordstrom.wd501.myworkdayjobs.com"
+  },
+  "T-Mobile": {
+   "fails": 2,
    "last_error": "rate-limited/blocked (HTTP 429) by tmobile.wd1.myworkdayjobs.com"
   },
   "Zillow": {
-   "fails": 28,
+   "fails": 29,
    "last_error": "rate-limited/blocked (HTTP 429) by zillow.wd5.myworkdayjobs.com"
   }
  },
@@ -1345,6 +1341,7 @@
   "CrowdStrike:R31135": "2026-12-12T02:12:26.653140+00:00",
   "Indeed:02476287c6263b2e": "2026-10-02T00:09:16.487928+00:00",
   "Indeed:02744acd702a8496": "2026-10-08T18:52:59.131833+00:00",
+  "Indeed:0d12e1d07c5ee371": "2026-12-17T18:24:29.486811+00:00",
   "Indeed:1161dca7f05cc609": "2026-09-26T18:00:53.245317+00:00",
   "Indeed:1703b0efe29aa7f0": "2026-10-24T19:48:01.511113+00:00",
   "Indeed:18884a3ff3f860e5": "2026-10-28T21:43:05.417128+00:00",
@@ -1789,6 +1786,7 @@
   "cc38b206ff788b7f": "2026-12-16T22:24:13.279230+00:00",
   "cca661e2411df5a1": "2026-12-16T22:24:13.279230+00:00",
   "cd2bf8e29b305c7d": "2026-09-19T18:31:08.637985+00:00",
+  "cd817cc999bf996e": "2026-12-17T18:24:29.486811+00:00",
   "cdecbebe9670131b": "2026-09-19T18:31:08.637985+00:00",
   "ce85284e724bab80": "2026-09-19T18:31:08.637985+00:00",
   "d02a4650036b7690": "2026-09-29T07:00:19.141617+00:00",
@@ -1901,6 +1899,7 @@
   "Accelerators (BambooHR):plugandplaytechcenter-1560": "2026-12-14T17:12:30.768302+00:00",
   "Accelerators (BambooHR):plugandplaytechcenter-1563": "2026-12-16T10:12:42.009585+00:00",
   "Accelerators (BambooHR):plugandplaytechcenter-1564": "2026-12-17T17:12:38.851543+00:00",
+  "Accelerators (BambooHR):plugandplaytechcenter-1565": "2026-12-17T18:24:29.486811+00:00",
   "Adobe:R163668": "2026-12-15T08:02:00.119669+00:00",
   "Adobe:R168181": "2026-12-08T01:08:45.401429+00:00",
   "Adobe:R168398": "2026-10-22T20:51:49.303795+00:00",
@@ -1926,6 +1925,8 @@
   "Adobe:R173931": "2026-12-11T00:12:28.585517+00:00",
   "Adobe:R173944": "2026-12-11T23:12:25.402046+00:00",
   "Adobe:R174178": "2026-12-15T08:02:00.119669+00:00",
+  "Adobe:R174218": "2026-12-17T18:24:29.486811+00:00",
+  "Adobe:R174219": "2026-12-17T18:24:29.486811+00:00",
   "Alaska Air Group:AC1571A1EC3C4113818FB2E12BA8D3EF": "2026-11-12T20:09:24.610500+00:00",
   "Amazon:10578732": "2026-10-26T19:10:17.558585+00:00",
   "Amazon:10579803": "2026-11-13T11:31:13.694505+00:00",
@@ -2429,6 +2430,7 @@
   "Company boards (Ashby):openai-df688f65-0159-4f0b-9944-0d9492c0b001": "2026-11-06T11:28:20.278089+00:00",
   "Company boards (Ashby):openai-e0f50751-123c-4200-adf2-aada78c3a6bb": "2026-10-26T21:10:19.037457+00:00",
   "Company boards (Ashby):openai-e49133e6-4030-4295-b393-1725aa410344": "2026-11-05T02:54:28.200176+00:00",
+  "Company boards (Ashby):openai-e4ae48d1-e212-4ab2-a008-27b907e53271": "2026-12-17T18:24:29.486811+00:00",
   "Company boards (Ashby):openai-ec0aa7c7-8995-4e01-9939-594a94549f85": "2026-10-30T15:13:06.054317+00:00",
   "Company boards (Ashby):openai-ec3a6550-7e29-46e7-abb8-0c326f39cc2b": "2026-11-12T11:10:46.021149+00:00",
   "Company boards (Ashby):openai-eecf56df-1a74-4497-a8cd-ea3890d4155a": "2026-11-24T20:35:28.093765+00:00",
@@ -3062,6 +3064,7 @@
   "Indeed:a5d648f0aef87ca2": "2026-12-08T17:08:47.419717+00:00",
   "Indeed:a7c6ea42821b7f81": "2026-10-19T19:09:12.441006+00:00",
   "Indeed:abb4b038135137a4": "2026-10-27T22:11:28.857080+00:00",
+  "Indeed:bcfdce8ea776547c": "2026-12-17T18:24:29.486811+00:00",
   "Indeed:be9c9bce0734c56e": "2026-12-03T00:09:35.657232+00:00",
   "Indeed:c798ce755916d79d": "2026-11-19T01:08:34.533398+00:00",
   "Indeed:cbb9f0621a2b8afa": "2026-12-04T22:09:12.928159+00:00",
@@ -4221,6 +4224,8 @@
   "LinkedIn:4502229882": "2026-12-14T23:12:26.020590+00:00",
   "LinkedIn:4502259690": "2026-12-16T22:24:13.279230+00:00",
   "LinkedIn:4502264493": "2026-12-16T22:24:13.279230+00:00",
+  "LinkedIn:4502331496": "2026-12-17T18:24:29.486811+00:00",
+  "LinkedIn:4502447809": "2026-12-17T18:24:29.486811+00:00",
   "LinkedIn:4502654754": "2026-12-15T20:12:36.674872+00:00",
   "LinkedIn:4502722990": "2026-12-15T20:12:36.674872+00:00",
   "LinkedIn:4502782188": "2026-12-16T22:24:13.279230+00:00",
@@ -4515,6 +4520,7 @@
   "Salesforce:JR370485": "2026-12-05T10:21:20.545089+00:00",
   "Salesforce:JR370559": "2026-12-05T10:21:20.545089+00:00",
   "Salesforce:JR370594": "2026-12-17T04:30:06.823370+00:00",
+  "Salesforce:JR370650": "2026-12-17T18:24:29.486811+00:00",
   "Salesforce:JR370728": "2026-12-08T01:08:45.401429+00:00",
   "Salesforce:JR371287": "2026-12-11T18:12:26.094266+00:00",
   "Salesforce:JR371431": "2026-12-09T16:08:46.887906+00:00",
@@ -4522,6 +4528,7 @@
   "Salesforce:JR371863": "2026-12-17T02:40:26.754159+00:00",
   "Salesforce:JR372189": "2026-12-14T13:12:34.993308+00:00",
   "Salesforce:JR372414": "2026-12-16T22:12:31.408412+00:00",
+  "Salesforce:JR373032": "2026-12-17T18:24:29.486811+00:00",
   "Snohomish County (gov):5570218": "2026-12-10T20:10:11.085829+00:00",
   "Starbucks:481081377529": "2026-10-29T07:13:02.030150+00:00",
   "Starbucks:481081455318": "2026-10-28T20:34:38.477357+00:00",
