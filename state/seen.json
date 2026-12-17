@@ -802,36 +802,36 @@
   }
  ],
  "health": {
+  "Adobe": {
+   "fails": 1,
+   "last_error": "rate-limited/blocked (HTTP 429) by adobe.wd5.myworkdayjobs.com"
+  },
   "Boeing": {
-   "fails": 2,
+   "fails": 3,
    "last_error": "rate-limited/blocked (HTTP 429) by boeing.wd1.myworkdayjobs.com"
   },
   "CrowdStrike": {
-   "fails": 42,
+   "fails": 43,
    "last_error": "rate-limited/blocked (HTTP 429) by crowdstrike.wd5.myworkdayjobs.com"
   },
   "LinkedIn": {
-   "fails": 9,
-   "last_error": "rate-limited/blocked (HTTP 429) by www.linkedin.com - only 10 jobs collected before the block"
+   "fails": 10,
+   "last_error": "rate-limited/blocked (HTTP 429) by www.linkedin.com"
   },
   "Microsoft": {
-   "fails": 4,
+   "fails": 5,
    "last_error": "rate-limited/blocked (HTTP 429) by apply.careers.microsoft.com"
   },
   "Netflix": {
    "fails": 1,
    "last_error": "HTTP 403 from https://explore.jobs.netflix.net/api/pcsx/search"
   },
-  "Nordstrom": {
-   "fails": 1,
-   "last_error": "rate-limited/blocked (HTTP 429) by nordstrom.wd501.myworkdayjobs.com"
-  },
   "T-Mobile": {
-   "fails": 2,
+   "fails": 3,
    "last_error": "rate-limited/blocked (HTTP 429) by tmobile.wd1.myworkdayjobs.com"
   },
   "Zillow": {
-   "fails": 29,
+   "fails": 30,
    "last_error": "rate-limited/blocked (HTTP 429) by zillow.wd5.myworkdayjobs.com"
   }
  },
@@ -2431,6 +2431,7 @@
   "Company boards (Ashby):openai-e0f50751-123c-4200-adf2-aada78c3a6bb": "2026-10-26T21:10:19.037457+00:00",
   "Company boards (Ashby):openai-e49133e6-4030-4295-b393-1725aa410344": "2026-11-05T02:54:28.200176+00:00",
   "Company boards (Ashby):openai-e4ae48d1-e212-4ab2-a008-27b907e53271": "2026-12-17T18:24:29.486811+00:00",
+  "Company boards (Ashby):openai-e86c5c00-30b7-4f96-a757-bf85629902b9": "2026-12-17T19:40:16.552103+00:00",
   "Company boards (Ashby):openai-ec0aa7c7-8995-4e01-9939-594a94549f85": "2026-10-30T15:13:06.054317+00:00",
   "Company boards (Ashby):openai-ec3a6550-7e29-46e7-abb8-0c326f39cc2b": "2026-11-12T11:10:46.021149+00:00",
   "Company boards (Ashby):openai-eecf56df-1a74-4497-a8cd-ea3890d4155a": "2026-11-24T20:35:28.093765+00:00",
@@ -2996,7 +2997,6 @@
   "Company boards (Lever):zoox-9794061d-dde9-42d1-996a-8e21d5ac2433": "2026-11-24T15:44:35.826403+00:00",
   "Company boards (Lever):zoox-9e5326f4-d879-465f-8118-4584b1ba6018": "2026-11-06T20:08:47.896499+00:00",
   "Company boards (Lever):zoox-a5483274-c09e-4338-b2e4-cf0b373655d1": "2026-11-05T22:08:26.613248+00:00",
-  "Company boards (Lever):zoox-aee9fb25-2129-4bf8-9d59-65e71ecba5cb": "2026-10-18T19:15:27.915907+00:00",
   "Company boards (Lever):zoox-ccddfb39-ba95-485c-b18e-b9c3cb08dcec": "2026-10-21T00:10:36.337647+00:00",
   "Company boards (Lever):zoox-d5926930-cbe2-4cfc-b0a1-d2e8ea54e398": "2026-11-23T18:29:04.827582+00:00",
   "Company boards (Lever):zoox-d8ea8136-b256-4705-9ad5-ea6ff020aeaf": "2026-12-17T02:40:26.754159+00:00",
@@ -4536,6 +4536,7 @@
   "Starbucks:481081543223": "2026-11-02T19:12:12.848760+00:00",
   "Starbucks:481081543229": "2026-11-04T21:08:27.418133+00:00",
   "Starbucks:481081829065": "2026-11-12T13:12:15.591594+00:00",
+  "Starbucks:481081944561": "2026-12-17T19:40:16.552103+00:00",
   "Starbucks:481082104039": "2026-12-10T03:32:48.669984+00:00",
   "Starbucks:481082193976": "2026-12-03T17:26:12.751076+00:00",
   "Starbucks:481082288696": "2026-12-09T02:08:39.496018+00:00",
