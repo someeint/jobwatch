@@ -803,35 +803,35 @@
  ],
  "health": {
   "Adobe": {
-   "fails": 19,
+   "fails": 20,
    "last_error": "rate-limited/blocked (HTTP 429) by adobe.wd5.myworkdayjobs.com"
   },
   "Boeing": {
-   "fails": 21,
+   "fails": 22,
    "last_error": "rate-limited/blocked (HTTP 429) by boeing.wd1.myworkdayjobs.com"
   },
   "CrowdStrike": {
-   "fails": 61,
+   "fails": 62,
    "last_error": "rate-limited/blocked (HTTP 429) by crowdstrike.wd5.myworkdayjobs.com"
   },
   "LinkedIn": {
-   "fails": 28,
+   "fails": 29,
    "last_error": "rate-limited/blocked (HTTP 429) by www.linkedin.com - only 10 jobs collected before the block"
+  },
+  "Microsoft": {
+   "fails": 1,
+   "last_error": "rate-limited/blocked (HTTP 429) by apply.careers.microsoft.com"
   },
   "Netflix": {
    "fails": 1,
    "last_error": "HTTP 403 from https://explore.jobs.netflix.net/api/pcsx/search"
   },
-  "Nordstrom": {
-   "fails": 1,
-   "last_error": "rate-limited/blocked (HTTP 429) by nordstrom.wd501.myworkdayjobs.com"
-  },
   "T-Mobile": {
-   "fails": 21,
+   "fails": 22,
    "last_error": "rate-limited/blocked (HTTP 429) by tmobile.wd1.myworkdayjobs.com"
   },
   "Zillow": {
-   "fails": 5,
+   "fails": 6,
    "last_error": "rate-limited/blocked (HTTP 429) by zillow.wd5.myworkdayjobs.com"
   }
  },
@@ -1940,7 +1940,6 @@
   "Alaska Air Group:AC1571A1EC3C4113818FB2E12BA8D3EF": "2026-11-12T20:09:24.610500+00:00",
   "Amazon:10578732": "2026-10-26T19:10:17.558585+00:00",
   "Amazon:10579803": "2026-11-13T11:31:13.694505+00:00",
-  "Amazon:10580125": "2026-10-19T19:09:12.441006+00:00",
   "Amazon:10580779": "2026-11-16T16:00:57.589874+00:00",
   "Amazon:10581114": "2026-10-28T16:12:40.271280+00:00",
   "Amazon:10581596": "2026-10-20T18:10:11.726414+00:00",
@@ -2126,6 +2125,7 @@
   "Amazon:10619611": "2026-12-03T00:09:35.657232+00:00",
   "Amazon:10620181": "2026-12-03T18:08:56.775021+00:00",
   "Amazon:10620357": "2026-12-03T19:22:27.375561+00:00",
+  "Amazon:10620376": "2026-12-18T19:12:28.956539+00:00",
   "Amazon:10620634": "2026-12-04T00:34:15.271110+00:00",
   "Amazon:10620677": "2026-12-04T09:09:25.273451+00:00",
   "Amazon:10621228": "2026-12-04T18:08:50.821850+00:00",
@@ -2316,7 +2316,6 @@
   "Company boards (Ashby):notion-1c58623e-73f8-43c7-a342-1475c2eab7af": "2026-12-05T01:58:53.031757+00:00",
   "Company boards (Ashby):notion-20490f51-73af-402e-b25c-47ee10b9b055": "2026-11-13T16:26:24.658224+00:00",
   "Company boards (Ashby):notion-2598a1ed-5164-40fd-be3a-28aa5e72f083": "2026-12-02T05:09:28.315287+00:00",
-  "Company boards (Ashby):notion-3129e7bd-f717-47d3-9fdd-c4df026bbf20": "2026-10-19T19:09:12.441006+00:00",
   "Company boards (Ashby):notion-414aea17-4326-4e95-84e6-09f87cb79468": "2026-10-26T04:58:00.971364+00:00",
   "Company boards (Ashby):notion-73b0e05e-317f-4f84-8fb2-58dc8c3790a6": "2026-11-06T17:54:34.410016+00:00",
   "Company boards (Ashby):notion-8d2532a9-a1a8-48ec-8de3-b3646bd70423": "2026-10-30T18:08:58.806463+00:00",
@@ -2419,6 +2418,7 @@
   "Company boards (Ashby):openai-ae41b4e9-17cf-4dc2-a285-4b734dbb99af": "2026-12-01T19:08:54.702773+00:00",
   "Company boards (Ashby):openai-b18fb9e0-a892-4ae5-a828-92daaaf12a3c": "2026-12-10T20:10:11.085829+00:00",
   "Company boards (Ashby):openai-b65bed61-32f9-470a-a857-51efc4c2cf40": "2026-12-04T20:09:37.692357+00:00",
+  "Company boards (Ashby):openai-b71316b6-2084-46bc-a68c-3c3b22188c0c": "2026-12-18T19:12:28.956539+00:00",
   "Company boards (Ashby):openai-bb214940-46ad-4441-9d8d-d8df894a6c49": "2026-12-03T19:22:27.375561+00:00",
   "Company boards (Ashby):openai-c0586c46-6b10-482f-af1c-a5b7eb196b3b": "2026-11-10T12:57:13.375824+00:00",
   "Company boards (Ashby):openai-c233b365-dcda-4104-b6c1-793cf20c2b1b": "2026-11-24T05:58:35.228423+00:00",
@@ -2578,6 +2578,8 @@
   "Company boards (Greenhouse):anthropic-5511626008": "2026-12-15T19:12:34.475994+00:00",
   "Company boards (Greenhouse):anthropic-5513317008": "2026-12-17T23:12:23.151395+00:00",
   "Company boards (Greenhouse):anthropic-5513387008": "2026-12-17T15:27:13.819791+00:00",
+  "Company boards (Greenhouse):anthropic-5514376008": "2026-12-18T19:12:28.956539+00:00",
+  "Company boards (Greenhouse):anthropic-5515203008": "2026-12-18T19:12:28.956539+00:00",
   "Company boards (Greenhouse):asana-8262890": "2026-10-26T17:01:32.270577+00:00",
   "Company boards (Greenhouse):asana-8293752": "2026-12-03T17:26:12.751076+00:00",
   "Company boards (Greenhouse):asana-8335920": "2026-11-09T17:59:50.930977+00:00",
@@ -3082,7 +3084,6 @@
   "Indeed:921c785e884abb97": "2026-11-06T18:08:40.555947+00:00",
   "Indeed:a1aa5dde4bc5357d": "2026-10-23T09:03:14.207353+00:00",
   "Indeed:a5d648f0aef87ca2": "2026-12-08T17:08:47.419717+00:00",
-  "Indeed:a7c6ea42821b7f81": "2026-10-19T19:09:12.441006+00:00",
   "Indeed:abb4b038135137a4": "2026-10-27T22:11:28.857080+00:00",
   "Indeed:bcfdce8ea776547c": "2026-12-17T18:24:29.486811+00:00",
   "Indeed:be9c9bce0734c56e": "2026-12-03T00:09:35.657232+00:00",
@@ -3105,7 +3106,6 @@
   "Indeed:fcba8793de0e3ff1": "2026-12-18T07:12:35.315023+00:00",
   "King County (gov):5490335": "2026-11-21T15:31:03.637357+00:00",
   "King County (gov):5519833": "2026-10-23T20:34:49.233535+00:00",
-  "King County (gov):5521210": "2026-10-19T19:09:12.441006+00:00",
   "King County (gov):5525780": "2026-10-22T20:38:56.897100+00:00",
   "King County (gov):5529429": "2026-12-11T01:12:29.502528+00:00",
   "King County (gov):5546662": "2026-11-13T11:31:13.694505+00:00",
