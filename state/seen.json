@@ -803,51 +803,35 @@
  ],
  "health": {
   "Adobe": {
-   "fails": 21,
+   "fails": 22,
    "last_error": "rate-limited/blocked (HTTP 429) by adobe.wd5.myworkdayjobs.com"
   },
   "Boeing": {
-   "fails": 23,
+   "fails": 24,
    "last_error": "rate-limited/blocked (HTTP 429) by boeing.wd1.myworkdayjobs.com"
   },
-  "City of Seattle (gov)": {
-   "fails": 1,
-   "last_error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=seattle&sort=PostingDate&isDescendingSort=true&page=1 (Caused by"
-  },
-  "City of Tacoma (gov)": {
-   "fails": 1,
-   "last_error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=tacoma&sort=PostingDate&isDescendingSort=true&page=1 (Caused by "
-  },
   "CrowdStrike": {
-   "fails": 63,
+   "fails": 64,
    "last_error": "rate-limited/blocked (HTTP 429) by crowdstrike.wd5.myworkdayjobs.com"
   },
-  "King County (gov)": {
-   "fails": 1,
-   "last_error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=kingcounty&sort=PostingDate&isDescendingSort=true&page=1 (Caused"
-  },
   "LinkedIn": {
-   "fails": 30,
-   "last_error": "rate-limited/blocked (HTTP 429) by www.linkedin.com"
+   "fails": 31,
+   "last_error": "rate-limited/blocked (HTTP 429) by www.linkedin.com - only 10 jobs collected before the block"
   },
   "Netflix": {
    "fails": 1,
    "last_error": "HTTP 403 from https://explore.jobs.netflix.net/api/pcsx/search"
   },
   "Nordstrom": {
-   "fails": 1,
+   "fails": 2,
    "last_error": "rate-limited/blocked (HTTP 429) by nordstrom.wd501.myworkdayjobs.com"
   },
-  "Snohomish County (gov)": {
-   "fails": 1,
-   "last_error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=snohomish&sort=PostingDate&isDescendingSort=true&page=1 (Caused "
-  },
   "T-Mobile": {
-   "fails": 23,
+   "fails": 24,
    "last_error": "rate-limited/blocked (HTTP 429) by tmobile.wd1.myworkdayjobs.com"
   },
   "Zillow": {
-   "fails": 7,
+   "fails": 8,
    "last_error": "rate-limited/blocked (HTTP 429) by zillow.wd5.myworkdayjobs.com"
   }
  },
@@ -2428,6 +2412,7 @@
   "Company boards (Ashby):openai-a00fce27-16ef-47f0-a584-a1ea37adbc96": "2026-11-12T06:08:47.645531+00:00",
   "Company boards (Ashby):openai-a1f5372d-a912-479d-8d12-7fc22298083d": "2026-11-19T23:08:49.947651+00:00",
   "Company boards (Ashby):openai-a2321d29-953b-4246-bdf3-f1e4168aa338": "2026-12-15T17:12:23.698426+00:00",
+  "Company boards (Ashby):openai-a2e1c212-4512-4261-a653-73c22e38eea9": "2026-12-18T20:12:38.600193+00:00",
   "Company boards (Ashby):openai-a433a2d5-dda5-434f-aae2-4675a90a0d3f": "2026-12-18T15:20:04.263362+00:00",
   "Company boards (Ashby):openai-a7c93962-2e9c-44ec-98b0-600a9ecff0da": "2026-12-10T20:10:11.085829+00:00",
   "Company boards (Ashby):openai-a89e4102-f422-4388-99b7-fcb04e5faa14": "2026-12-04T15:08:50.285966+00:00",
@@ -2995,7 +2980,6 @@
   "Company boards (Greenhouse):toast-8428702": "2026-12-11T15:27:03.276061+00:00",
   "Company boards (Greenhouse):toast-8447681": "2026-12-09T17:08:43.655271+00:00",
   "Company boards (Greenhouse):toast-8457006": "2026-12-09T17:08:43.655271+00:00",
-  "Company boards (Greenhouse):twilio-8281078": "2026-10-19T19:52:01.438557+00:00",
   "Company boards (Greenhouse):twilio-8332638": "2026-10-29T17:11:38.734301+00:00",
   "Company boards (Greenhouse):twilio-8370335": "2026-11-10T18:09:30.210296+00:00",
   "Company boards (Greenhouse):twilio-8469230": "2026-12-11T10:11:11.399003+00:00",
@@ -4335,7 +4319,6 @@
   "Microsoft:1970393557136829": "2026-12-15T16:12:16.951666+00:00",
   "Microsoft:1970393557138382": "2026-12-17T23:22:19.967665+00:00",
   "Nordstrom:R-872034": "2026-10-28T17:18:13.210720+00:00",
-  "Nordstrom:R-889185": "2026-10-19T19:52:01.438557+00:00",
   "Nordstrom:R-889542": "2026-11-09T23:08:32.231102+00:00",
   "Nordstrom:R-890389": "2026-10-21T20:50:49.539923+00:00",
   "Nordstrom:R-892606": "2026-10-28T16:12:40.271280+00:00",
