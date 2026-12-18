@@ -803,35 +803,39 @@
  ],
  "health": {
   "Adobe": {
-   "fails": 16,
+   "fails": 17,
    "last_error": "rate-limited/blocked (HTTP 429) by adobe.wd5.myworkdayjobs.com"
   },
   "Boeing": {
-   "fails": 18,
+   "fails": 19,
    "last_error": "rate-limited/blocked (HTTP 429) by boeing.wd1.myworkdayjobs.com"
   },
   "CrowdStrike": {
-   "fails": 58,
+   "fails": 59,
    "last_error": "rate-limited/blocked (HTTP 429) by crowdstrike.wd5.myworkdayjobs.com"
   },
   "Indeed": {
-   "fails": 2,
-   "last_error": "relay data is 9.2h old (>6h) - Olia's computer/Claude app needs to be online for this to refresh"
+   "fails": 3,
+   "last_error": "relay data is 10.6h old (>6h) - Olia's computer/Claude app needs to be online for this to refresh"
   },
   "LinkedIn": {
-   "fails": 25,
-   "last_error": "rate-limited/blocked (HTTP 429) by www.linkedin.com - only 40 jobs collected before the block"
+   "fails": 26,
+   "last_error": "rate-limited/blocked (HTTP 429) by www.linkedin.com - only 20 jobs collected before the block"
+  },
+  "Microsoft": {
+   "fails": 1,
+   "last_error": "rate-limited/blocked (HTTP 429) by apply.careers.microsoft.com"
   },
   "Netflix": {
    "fails": 1,
    "last_error": "HTTP 403 from https://explore.jobs.netflix.net/api/pcsx/search"
   },
   "T-Mobile": {
-   "fails": 18,
+   "fails": 19,
    "last_error": "rate-limited/blocked (HTTP 429) by tmobile.wd1.myworkdayjobs.com"
   },
   "Zillow": {
-   "fails": 2,
+   "fails": 3,
    "last_error": "rate-limited/blocked (HTTP 429) by zillow.wd5.myworkdayjobs.com"
   }
  },
@@ -2175,6 +2179,7 @@
   "Amazon:10631602": "2026-12-17T02:40:26.754159+00:00",
   "Amazon:10632045": "2026-12-17T17:12:38.851543+00:00",
   "Amazon:10632877": "2026-12-18T02:30:48.910589+00:00",
+  "Amazon:10633397": "2026-12-18T16:52:31.013126+00:00",
   "Boeing:JR2026512782": "2026-11-21T00:19:27.173020+00:00",
   "Boeing:JR2026515431": "2026-10-23T14:13:33.243839+00:00",
   "Boeing:JR2026516201": "2026-10-21T15:43:38.436536+00:00",
@@ -2968,6 +2973,7 @@
   "Company boards (Greenhouse):stripe-8484847": "2026-12-14T23:12:26.020590+00:00",
   "Company boards (Greenhouse):stripe-8486347": "2026-12-17T17:12:38.851543+00:00",
   "Company boards (Greenhouse):stripe-8486684": "2026-12-15T13:12:23.927967+00:00",
+  "Company boards (Greenhouse):stripe-8487886": "2026-12-18T16:52:31.013126+00:00",
   "Company boards (Greenhouse):stripe-8488861": "2026-12-17T15:27:13.819791+00:00",
   "Company boards (Greenhouse):stripe-8499408": "2026-12-17T20:12:27.494899+00:00",
   "Company boards (Greenhouse):toast-8259263": "2026-10-21T22:08:35.999291+00:00",
