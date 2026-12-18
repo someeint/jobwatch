@@ -803,39 +803,35 @@
  ],
  "health": {
   "Adobe": {
-   "fails": 17,
+   "fails": 18,
    "last_error": "rate-limited/blocked (HTTP 429) by adobe.wd5.myworkdayjobs.com"
   },
   "Boeing": {
-   "fails": 19,
+   "fails": 20,
    "last_error": "rate-limited/blocked (HTTP 429) by boeing.wd1.myworkdayjobs.com"
   },
   "CrowdStrike": {
-   "fails": 59,
+   "fails": 60,
    "last_error": "rate-limited/blocked (HTTP 429) by crowdstrike.wd5.myworkdayjobs.com"
   },
   "Indeed": {
-   "fails": 3,
-   "last_error": "relay data is 10.6h old (>6h) - Olia's computer/Claude app needs to be online for this to refresh"
+   "fails": 4,
+   "last_error": "relay data is 11.0h old (>6h) - Olia's computer/Claude app needs to be online for this to refresh"
   },
   "LinkedIn": {
-   "fails": 26,
+   "fails": 27,
    "last_error": "rate-limited/blocked (HTTP 429) by www.linkedin.com - only 20 jobs collected before the block"
-  },
-  "Microsoft": {
-   "fails": 1,
-   "last_error": "rate-limited/blocked (HTTP 429) by apply.careers.microsoft.com"
   },
   "Netflix": {
    "fails": 1,
    "last_error": "HTTP 403 from https://explore.jobs.netflix.net/api/pcsx/search"
   },
   "T-Mobile": {
-   "fails": 19,
+   "fails": 20,
    "last_error": "rate-limited/blocked (HTTP 429) by tmobile.wd1.myworkdayjobs.com"
   },
   "Zillow": {
-   "fails": 3,
+   "fails": 4,
    "last_error": "rate-limited/blocked (HTTP 429) by zillow.wd5.myworkdayjobs.com"
   }
  },
@@ -2359,7 +2355,6 @@
   "Company boards (Ashby):openai-30094f74-2213-4251-a924-806cab36a8be": "2026-11-17T18:09:18.390279+00:00",
   "Company boards (Ashby):openai-30f81604-869b-44f3-bc3a-93b38d5dcf55": "2026-11-30T20:09:35.840928+00:00",
   "Company boards (Ashby):openai-320f6132-7a72-425e-8045-4fd59f99f31c": "2026-11-11T16:10:49.149197+00:00",
-  "Company boards (Ashby):openai-3228eed1-9cb3-4330-82c3-19fb3dbb4408": "2026-10-19T17:09:10.922234+00:00",
   "Company boards (Ashby):openai-34d31401-4bf5-4c2b-9759-4e6dc51c9fd8": "2026-12-01T19:08:54.702773+00:00",
   "Company boards (Ashby):openai-34fdab9b-0b07-44ae-a924-b700afdcde1d": "2026-12-08T00:08:33.090428+00:00",
   "Company boards (Ashby):openai-38e66047-7d81-4347-8e64-2c16bc9a803a": "2026-11-13T17:16:51.257726+00:00",
@@ -2502,8 +2497,6 @@
   "Company boards (Greenhouse):affirm-8199159003": "2026-11-13T19:09:59.510231+00:00",
   "Company boards (Greenhouse):affirm-8209367003": "2026-12-08T15:08:28.907072+00:00",
   "Company boards (Greenhouse):affirm-8222343003": "2026-12-04T20:09:37.692357+00:00",
-  "Company boards (Greenhouse):airbnb-8279065": "2026-10-19T17:09:10.922234+00:00",
-  "Company boards (Greenhouse):airbnb-8279103": "2026-10-19T17:09:10.922234+00:00",
   "Company boards (Greenhouse):airbnb-8316843": "2026-10-23T17:25:32.124386+00:00",
   "Company boards (Greenhouse):airbnb-8330167": "2026-10-29T21:12:49.428006+00:00",
   "Company boards (Greenhouse):airbnb-8332540": "2026-10-29T03:36:58.220144+00:00",
@@ -2532,7 +2525,6 @@
   "Company boards (Greenhouse):airbnb-8486645": "2026-12-15T05:12:27.249780+00:00",
   "Company boards (Greenhouse):airbnb-8490917": "2026-12-18T02:30:48.910589+00:00",
   "Company boards (Greenhouse):airbnb-8498326": "2026-12-18T03:12:41.042823+00:00",
-  "Company boards (Greenhouse):anthropic-5390992008": "2026-10-19T17:09:10.922234+00:00",
   "Company boards (Greenhouse):anthropic-5449880008": "2026-11-04T20:10:13.259905+00:00",
   "Company boards (Greenhouse):anthropic-5453564008": "2026-10-19T18:09:19.613474+00:00",
   "Company boards (Greenhouse):anthropic-5458159008": "2026-11-11T05:04:24.713353+00:00",
@@ -2685,7 +2677,6 @@
   "Company boards (Greenhouse):databricks-8974811002": "2026-12-09T13:08:18.830843+00:00",
   "Company boards (Greenhouse):databricks-8979905002": "2026-12-11T15:27:03.276061+00:00",
   "Company boards (Greenhouse):datadog-8226352": "2026-10-20T18:10:11.726414+00:00",
-  "Company boards (Greenhouse):datadog-8247250": "2026-10-19T17:09:10.922234+00:00",
   "Company boards (Greenhouse):datadog-8306557": "2026-10-21T20:08:40.610092+00:00",
   "Company boards (Greenhouse):datadog-8312438": "2026-10-22T15:48:27.201077+00:00",
   "Company boards (Greenhouse):datadog-8328266": "2026-10-29T18:11:24.342560+00:00",
@@ -2718,7 +2709,6 @@
   "Company boards (Greenhouse):dropbox-8465428": "2026-12-17T15:27:13.819791+00:00",
   "Company boards (Greenhouse):duolingo-8933285002": "2026-11-06T16:12:37.062790+00:00",
   "Company boards (Greenhouse):duolingo-8971726002": "2026-12-04T00:34:15.271110+00:00",
-  "Company boards (Greenhouse):elastic-8285461": "2026-10-19T17:09:10.922234+00:00",
   "Company boards (Greenhouse):elastic-8327970": "2026-10-28T20:34:38.477357+00:00",
   "Company boards (Greenhouse):elastic-8433057": "2026-12-07T15:41:37.158126+00:00",
   "Company boards (Greenhouse):elastic-8477200": "2026-12-14T19:12:23.738434+00:00",
@@ -3090,7 +3080,6 @@
   "Indeed:813562800a78f510": "2026-11-12T01:15:33.749358+00:00",
   "Indeed:842f6c022e074d13": "2026-11-01T20:09:31.907633+00:00",
   "Indeed:886ea95356a183b5": "2026-11-06T23:08:31.739102+00:00",
-  "Indeed:8b50b1dd3dbb1cfa": "2026-10-19T17:09:10.922234+00:00",
   "Indeed:8cda9dda0e9cd1f5": "2026-11-18T19:09:13.450380+00:00",
   "Indeed:921c785e884abb97": "2026-11-06T18:08:40.555947+00:00",
   "Indeed:a1aa5dde4bc5357d": "2026-10-23T09:03:14.207353+00:00",
@@ -4338,6 +4327,7 @@
   "Microsoft:1970393557131450": "2026-12-16T21:12:52.016284+00:00",
   "Microsoft:1970393557132544": "2026-12-16T04:12:51.003185+00:00",
   "Microsoft:1970393557133879": "2026-12-11T17:12:48.956337+00:00",
+  "Microsoft:1970393557133886": "2026-12-18T17:12:38.080278+00:00",
   "Microsoft:1970393557133887": "2026-12-17T19:53:33.542915+00:00",
   "Microsoft:1970393557136350": "2026-12-17T19:53:33.542915+00:00",
   "Microsoft:1970393557136829": "2026-12-15T16:12:16.951666+00:00",
@@ -4552,6 +4542,7 @@
   "Starbucks:481082104039": "2026-12-10T03:32:48.669984+00:00",
   "Starbucks:481082193976": "2026-12-03T17:26:12.751076+00:00",
   "Starbucks:481082204240": "2026-12-17T23:12:23.151395+00:00",
+  "Starbucks:481082251424": "2026-12-18T17:12:38.080278+00:00",
   "Starbucks:481082288696": "2026-12-09T02:08:39.496018+00:00",
   "Starbucks:481082288698": "2026-12-15T17:12:23.698426+00:00",
   "Starbucks:481082338160": "2026-12-11T20:43:38.896854+00:00",
