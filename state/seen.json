@@ -803,39 +803,27 @@
  ],
  "health": {
   "Adobe": {
-   "fails": 33,
+   "fails": 34,
    "last_error": "rate-limited/blocked (HTTP 429) by adobe.wd5.myworkdayjobs.com"
   },
   "Boeing": {
-   "fails": 35,
+   "fails": 36,
    "last_error": "rate-limited/blocked (HTTP 429) by boeing.wd1.myworkdayjobs.com"
   },
-  "CrowdStrike": {
-   "fails": 3,
-   "last_error": "rate-limited/blocked (HTTP 429) by crowdstrike.wd5.myworkdayjobs.com"
-  },
   "LinkedIn": {
-   "fails": 42,
-   "last_error": "rate-limited/blocked (HTTP 429) by www.linkedin.com - only 20 jobs collected before the block"
-  },
-  "Microsoft": {
-   "fails": 1,
-   "last_error": "rate-limited/blocked (HTTP 429) by apply.careers.microsoft.com"
+   "fails": 43,
+   "last_error": "rate-limited/blocked (HTTP 429) by www.linkedin.com - only 38 jobs collected before the block"
   },
   "Netflix": {
    "fails": 1,
    "last_error": "HTTP 403 from https://explore.jobs.netflix.net/api/pcsx/search"
   },
-  "Nordstrom": {
-   "fails": 2,
-   "last_error": "rate-limited/blocked (HTTP 429) by nordstrom.wd501.myworkdayjobs.com"
-  },
   "T-Mobile": {
-   "fails": 35,
+   "fails": 36,
    "last_error": "rate-limited/blocked (HTTP 429) by tmobile.wd1.myworkdayjobs.com"
   },
   "Zillow": {
-   "fails": 19,
+   "fails": 20,
    "last_error": "rate-limited/blocked (HTTP 429) by zillow.wd5.myworkdayjobs.com"
   }
  },
@@ -3253,7 +3241,6 @@
   "LinkedIn:4480734833": "2026-10-21T01:51:10.940056+00:00",
   "LinkedIn:4480737789": "2026-10-21T01:51:10.940056+00:00",
   "LinkedIn:4480737791": "2026-10-21T01:51:10.940056+00:00",
-  "LinkedIn:4480739075": "2026-10-20T23:09:23.694842+00:00",
   "LinkedIn:4480743857": "2026-11-09T23:09:43.837160+00:00",
   "LinkedIn:4480753299": "2026-10-21T15:43:38.436536+00:00",
   "LinkedIn:4481002232": "2026-10-25T04:28:26.178242+00:00",
@@ -4201,10 +4188,12 @@
   "LinkedIn:4503220335": "2026-12-16T22:24:13.279230+00:00",
   "LinkedIn:4503238076": "2026-12-16T22:24:13.279230+00:00",
   "LinkedIn:4503265780": "2026-12-16T22:24:13.279230+00:00",
+  "LinkedIn:4503381481": "2026-12-19T23:29:13.199821+00:00",
   "LinkedIn:4503401295": "2026-12-18T03:12:41.042823+00:00",
   "LinkedIn:4503454029": "2026-12-18T15:28:27.893345+00:00",
   "LinkedIn:4503720284": "2026-12-18T15:28:27.893345+00:00",
   "LinkedIn:4503916472": "2026-12-18T15:28:27.893345+00:00",
+  "LinkedIn:4504104857": "2026-12-19T23:29:13.199821+00:00",
   "LinkedIn:4504148606": "2026-12-18T21:12:33.988533+00:00",
   "LinkedIn:4504161144": "2026-12-18T21:12:33.988533+00:00",
   "LinkedIn:4504196966": "2026-12-19T17:52:57.368748+00:00",
@@ -4220,7 +4209,6 @@
   "Microsoft:1970393557001415": "2026-12-04T09:09:25.273451+00:00",
   "Microsoft:1970393557022454": "2026-12-17T19:53:33.542915+00:00",
   "Microsoft:1970393557039020": "2026-10-24T19:48:01.511113+00:00",
-  "Microsoft:1970393557041134": "2026-10-20T23:09:23.694842+00:00",
   "Microsoft:1970393557042044": "2026-10-23T09:03:14.207353+00:00",
   "Microsoft:1970393557042278": "2026-10-26T19:10:17.558585+00:00",
   "Microsoft:1970393557043444": "2026-11-10T01:10:05.396083+00:00",
@@ -4343,7 +4331,6 @@
   "Salesforce:JR362139": "2026-12-08T18:46:19.630031+00:00",
   "Salesforce:JR362931": "2026-12-08T15:08:28.907072+00:00",
   "Salesforce:JR362933": "2026-12-14T13:12:34.993308+00:00",
-  "Salesforce:JR363023": "2026-10-20T23:09:23.694842+00:00",
   "Salesforce:JR363043": "2026-10-23T17:25:32.124386+00:00",
   "Salesforce:JR363267": "2026-11-12T02:43:25.976586+00:00",
   "Salesforce:JR363434": "2026-12-07T20:08:25.016859+00:00",
