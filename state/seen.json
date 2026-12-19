@@ -803,35 +803,43 @@
  ],
  "health": {
   "Adobe": {
-   "fails": 27,
+   "fails": 28,
    "last_error": "rate-limited/blocked (HTTP 429) by adobe.wd5.myworkdayjobs.com"
   },
   "Boeing": {
-   "fails": 29,
+   "fails": 30,
    "last_error": "rate-limited/blocked (HTTP 429) by boeing.wd1.myworkdayjobs.com"
   },
   "CrowdStrike": {
-   "fails": 69,
+   "fails": 70,
    "last_error": "rate-limited/blocked (HTTP 429) by crowdstrike.wd5.myworkdayjobs.com"
   },
+  "Indeed": {
+   "fails": 1,
+   "last_error": "relay data is 8.6h old (>6h) - Olia's computer/Claude app needs to be online for this to refresh"
+  },
   "LinkedIn": {
-   "fails": 36,
-   "last_error": "rate-limited/blocked (HTTP 429) by www.linkedin.com"
+   "fails": 37,
+   "last_error": "rate-limited/blocked (HTTP 429) by www.linkedin.com - only 20 jobs collected before the block"
+  },
+  "Microsoft": {
+   "fails": 1,
+   "last_error": "rate-limited/blocked (HTTP 429) by apply.careers.microsoft.com"
   },
   "Netflix": {
    "fails": 1,
    "last_error": "HTTP 403 from https://explore.jobs.netflix.net/api/pcsx/search"
   },
   "Nordstrom": {
-   "fails": 3,
+   "fails": 4,
    "last_error": "rate-limited/blocked (HTTP 429) by nordstrom.wd501.myworkdayjobs.com"
   },
   "T-Mobile": {
-   "fails": 29,
+   "fails": 30,
    "last_error": "rate-limited/blocked (HTTP 429) by tmobile.wd1.myworkdayjobs.com"
   },
   "Zillow": {
-   "fails": 13,
+   "fails": 14,
    "last_error": "rate-limited/blocked (HTTP 429) by zillow.wd5.myworkdayjobs.com"
   }
  },
@@ -3238,7 +3246,6 @@
   "LinkedIn:4478549071": "2026-11-09T21:09:04.398359+00:00",
   "LinkedIn:4478604212": "2026-11-10T17:48:39.834606+00:00",
   "LinkedIn:4478642005": "2026-10-20T17:18:27.607230+00:00",
-  "LinkedIn:4478649105": "2026-10-20T06:42:26.196316+00:00",
   "LinkedIn:4478675221": "2026-10-20T17:18:27.607230+00:00",
   "LinkedIn:4478733631": "2026-11-25T17:10:02.372702+00:00",
   "LinkedIn:4478925030": "2026-10-20T19:10:30.498097+00:00",
@@ -4208,6 +4215,7 @@
   "LinkedIn:4501825405": "2026-12-15T20:12:36.674872+00:00",
   "LinkedIn:4501989877": "2026-12-14T20:12:15.561482+00:00",
   "LinkedIn:4502006750": "2026-12-18T03:12:41.042823+00:00",
+  "LinkedIn:4502019266": "2026-12-19T07:47:58.631915+00:00",
   "LinkedIn:4502032877": "2026-12-18T15:28:27.893345+00:00",
   "LinkedIn:4502039657": "2026-12-18T21:12:33.988533+00:00",
   "LinkedIn:4502117720": "2026-12-16T22:24:13.279230+00:00",
@@ -4368,7 +4376,6 @@
   "Salesforce:JR352286": "2026-10-29T17:11:38.734301+00:00",
   "Salesforce:JR353459": "2026-11-24T04:08:21.636302+00:00",
   "Salesforce:JR354366": "2026-10-21T12:23:14.491775+00:00",
-  "Salesforce:JR355160": "2026-10-20T02:48:08.507343+00:00",
   "Salesforce:JR355624": "2026-11-02T17:37:48.740417+00:00",
   "Salesforce:JR355678": "2026-11-03T00:08:59.152075+00:00",
   "Salesforce:JR355896": "2026-10-30T09:41:11.093479+00:00",
@@ -4380,10 +4387,8 @@
   "Salesforce:JR361371": "2026-10-20T15:48:08.656395+00:00",
   "Salesforce:JR361669": "2026-11-25T10:12:21.358265+00:00",
   "Salesforce:JR362015": "2026-11-30T23:09:03.640082+00:00",
-  "Salesforce:JR362030": "2026-10-20T02:48:08.507343+00:00",
   "Salesforce:JR362074": "2026-12-05T10:21:20.545089+00:00",
   "Salesforce:JR362139": "2026-12-08T18:46:19.630031+00:00",
-  "Salesforce:JR362145": "2026-10-20T02:48:08.507343+00:00",
   "Salesforce:JR362931": "2026-12-08T15:08:28.907072+00:00",
   "Salesforce:JR362933": "2026-12-14T13:12:34.993308+00:00",
   "Salesforce:JR363023": "2026-10-20T23:09:23.694842+00:00",
@@ -4393,18 +4398,12 @@
   "Salesforce:JR363434": "2026-12-07T20:08:25.016859+00:00",
   "Salesforce:JR363583": "2026-10-20T15:48:08.656395+00:00",
   "Salesforce:JR363709": "2026-10-20T15:48:08.656395+00:00",
-  "Salesforce:JR363778": "2026-10-20T02:48:08.507343+00:00",
-  "Salesforce:JR363929": "2026-10-20T02:48:08.507343+00:00",
   "Salesforce:JR363941": "2026-10-21T20:08:40.610092+00:00",
   "Salesforce:JR364722": "2026-10-29T17:11:38.734301+00:00",
-  "Salesforce:JR364789": "2026-10-20T02:48:08.507343+00:00",
   "Salesforce:JR364808": "2026-10-21T15:43:38.436536+00:00",
   "Salesforce:JR364844": "2026-10-26T19:10:17.558585+00:00",
   "Salesforce:JR364868": "2026-10-28T20:34:38.477357+00:00",
-  "Salesforce:JR364975": "2026-10-20T02:48:08.507343+00:00",
-  "Salesforce:JR364976": "2026-10-20T02:48:08.507343+00:00",
   "Salesforce:JR364977": "2026-10-20T18:10:11.726414+00:00",
-  "Salesforce:JR364978": "2026-10-20T02:48:08.507343+00:00",
   "Salesforce:JR364980": "2026-10-20T18:10:11.726414+00:00",
   "Salesforce:JR365042": "2026-10-20T18:10:11.726414+00:00",
   "Salesforce:JR365063": "2026-10-22T17:52:03.404379+00:00",
