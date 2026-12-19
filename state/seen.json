@@ -803,35 +803,35 @@
  ],
  "health": {
   "Adobe": {
-   "fails": 30,
+   "fails": 31,
    "last_error": "rate-limited/blocked (HTTP 429) by adobe.wd5.myworkdayjobs.com"
   },
   "Boeing": {
-   "fails": 32,
+   "fails": 33,
    "last_error": "rate-limited/blocked (HTTP 429) by boeing.wd1.myworkdayjobs.com"
   },
+  "CrowdStrike": {
+   "fails": 1,
+   "last_error": "rate-limited/blocked (HTTP 429) by crowdstrike.wd5.myworkdayjobs.com"
+  },
   "Indeed": {
-   "fails": 3,
-   "last_error": "relay data is 18.7h old (>6h) - Olia's computer/Claude app needs to be online for this to refresh"
+   "fails": 4,
+   "last_error": "relay data is 21.4h old (>6h) - Olia's computer/Claude app needs to be online for this to refresh"
   },
   "LinkedIn": {
-   "fails": 39,
-   "last_error": "rate-limited/blocked (HTTP 429) by www.linkedin.com - only 38 jobs collected before the block"
-  },
-  "Microsoft": {
-   "fails": 1,
-   "last_error": "rate-limited/blocked (HTTP 429) by apply.careers.microsoft.com"
+   "fails": 40,
+   "last_error": "rate-limited/blocked (HTTP 429) by www.linkedin.com - only 20 jobs collected before the block"
   },
   "Netflix": {
    "fails": 1,
    "last_error": "HTTP 403 from https://explore.jobs.netflix.net/api/pcsx/search"
   },
   "T-Mobile": {
-   "fails": 32,
+   "fails": 33,
    "last_error": "rate-limited/blocked (HTTP 429) by tmobile.wd1.myworkdayjobs.com"
   },
   "Zillow": {
-   "fails": 16,
+   "fails": 17,
    "last_error": "rate-limited/blocked (HTTP 429) by zillow.wd5.myworkdayjobs.com"
   }
  },
@@ -1951,11 +1951,9 @@
   "Amazon:10579803": "2026-11-13T11:31:13.694505+00:00",
   "Amazon:10580779": "2026-11-16T16:00:57.589874+00:00",
   "Amazon:10581114": "2026-10-28T16:12:40.271280+00:00",
-  "Amazon:10581596": "2026-10-20T18:10:11.726414+00:00",
   "Amazon:10581619": "2026-10-23T20:34:49.233535+00:00",
   "Amazon:10581781": "2026-10-21T20:08:40.610092+00:00",
   "Amazon:10583254": "2026-10-21T20:08:40.610092+00:00",
-  "Amazon:10584578": "2026-10-20T20:10:00.889007+00:00",
   "Amazon:10585210": "2026-10-21T16:10:51.301214+00:00",
   "Amazon:10585279": "2026-10-21T17:10:01.988094+00:00",
   "Amazon:10585589": "2026-10-21T20:08:40.610092+00:00",
@@ -2219,7 +2217,6 @@
   "Boeing:JR2026525650": "2026-11-03T22:09:07.629550+00:00",
   "Boeing:JR2026525822": "2026-11-04T22:51:38.774403+00:00",
   "Boeing:JR2026525880": "2026-11-13T18:09:39.962995+00:00",
-  "Boeing:JR2026525947": "2026-10-20T19:10:30.498097+00:00",
   "Boeing:JR2026526022": "2026-10-29T20:10:38.298445+00:00",
   "Boeing:JR2026526247": "2026-10-29T18:11:24.342560+00:00",
   "Boeing:JR2026526318": "2026-11-16T23:09:11.069090+00:00",
@@ -2464,10 +2461,8 @@
   "Company boards (Ashby):openai-ec0aa7c7-8995-4e01-9939-594a94549f85": "2026-10-30T15:13:06.054317+00:00",
   "Company boards (Ashby):openai-ec3a6550-7e29-46e7-abb8-0c326f39cc2b": "2026-11-12T11:10:46.021149+00:00",
   "Company boards (Ashby):openai-eecf56df-1a74-4497-a8cd-ea3890d4155a": "2026-11-24T20:35:28.093765+00:00",
-  "Company boards (Ashby):openai-f42d2e1e-8c2d-47cf-bd29-4b459c06ae1a": "2026-10-20T18:10:11.726414+00:00",
   "Company boards (Ashby):openai-f7dbbb26-4880-4cf1-bdf9-b8aefa3572cd": "2026-11-04T16:09:50.571524+00:00",
   "Company boards (Ashby):openai-fbf1b934-dd62-4fbc-b36e-aadf697572b8": "2026-12-03T21:38:51.714931+00:00",
-  "Company boards (Ashby):openai-fd0a10a9-80e5-48c4-b313-c2403f009761": "2026-10-20T19:10:30.498097+00:00",
   "Company boards (Ashby):ramp-20e8c294-5cbb-45b4-ad1d-61adb804c516": "2026-12-08T22:08:44.638197+00:00",
   "Company boards (Ashby):ramp-390f4cd0-e0e4-451c-ae28-e6b19861dda9": "2026-11-04T16:09:50.571524+00:00",
   "Company boards (Ashby):ramp-657dedaa-a828-4f4f-ae67-9e976127d907": "2026-11-10T20:09:02.006811+00:00",
@@ -2635,7 +2630,6 @@
   "Company boards (Greenhouse):chime-8982114002": "2026-12-18T23:10:32.043677+00:00",
   "Company boards (Greenhouse):chime-8993858002": "2026-12-18T23:10:32.043677+00:00",
   "Company boards (Greenhouse):chime-8993859002": "2026-12-18T23:10:32.043677+00:00",
-  "Company boards (Greenhouse):cloudflare-8279302": "2026-10-20T18:10:11.726414+00:00",
   "Company boards (Greenhouse):cloudflare-8301509": "2026-10-21T20:08:40.610092+00:00",
   "Company boards (Greenhouse):cloudflare-8301592": "2026-10-21T20:08:40.610092+00:00",
   "Company boards (Greenhouse):cloudflare-8303150": "2026-11-02T20:10:18.887664+00:00",
@@ -2699,7 +2693,6 @@
   "Company boards (Greenhouse):databricks-8974809002": "2026-12-09T13:08:18.830843+00:00",
   "Company boards (Greenhouse):databricks-8974811002": "2026-12-09T13:08:18.830843+00:00",
   "Company boards (Greenhouse):databricks-8979905002": "2026-12-11T15:27:03.276061+00:00",
-  "Company boards (Greenhouse):datadog-8226352": "2026-10-20T18:10:11.726414+00:00",
   "Company boards (Greenhouse):datadog-8306557": "2026-10-21T20:08:40.610092+00:00",
   "Company boards (Greenhouse):datadog-8312438": "2026-10-22T15:48:27.201077+00:00",
   "Company boards (Greenhouse):datadog-8328266": "2026-10-29T18:11:24.342560+00:00",
@@ -2755,7 +2748,6 @@
   "Company boards (Greenhouse):flexport-8471232": "2026-12-10T20:10:11.085829+00:00",
   "Company boards (Greenhouse):flexport-8473911": "2026-12-15T17:12:23.698426+00:00",
   "Company boards (Greenhouse):flexport-8491306": "2026-12-16T03:38:27.221970+00:00",
-  "Company boards (Greenhouse):gitlab-8872259002": "2026-10-20T19:10:30.498097+00:00",
   "Company boards (Greenhouse):gitlab-8907680002": "2026-10-22T17:52:03.404379+00:00",
   "Company boards (Greenhouse):gitlab-8928711002": "2026-11-05T22:08:26.613248+00:00",
   "Company boards (Greenhouse):gitlab-8929468002": "2026-11-06T22:03:41.145209+00:00",
@@ -3207,7 +3199,6 @@
   "LinkedIn:4473182570": "2026-10-26T00:16:41.469213+00:00",
   "LinkedIn:4473591831": "2026-10-21T15:43:38.436536+00:00",
   "LinkedIn:4473943279": "2026-10-23T04:52:55.724244+00:00",
-  "LinkedIn:4474359623": "2026-10-20T20:10:00.889007+00:00",
   "LinkedIn:4474462975": "2026-12-13T05:12:26.531062+00:00",
   "LinkedIn:4474522704": "2026-10-25T13:45:27.018289+00:00",
   "LinkedIn:4474539510": "2026-10-25T13:45:27.018289+00:00",
@@ -3235,7 +3226,6 @@
   "LinkedIn:4478549071": "2026-11-09T21:09:04.398359+00:00",
   "LinkedIn:4478604212": "2026-11-10T17:48:39.834606+00:00",
   "LinkedIn:4478733631": "2026-11-25T17:10:02.372702+00:00",
-  "LinkedIn:4478925030": "2026-10-20T19:10:30.498097+00:00",
   "LinkedIn:4479137616": "2026-10-30T01:08:55.342536+00:00",
   "LinkedIn:4479212243": "2026-11-20T10:30:17.846870+00:00",
   "LinkedIn:4479245950": "2026-11-24T03:07:58.764320+00:00",
@@ -3266,8 +3256,6 @@
   "LinkedIn:4480664684": "2026-11-15T21:09:16.284551+00:00",
   "LinkedIn:4480668516": "2026-10-23T23:28:44.548124+00:00",
   "LinkedIn:4480677422": "2026-10-25T13:45:27.018289+00:00",
-  "LinkedIn:4480701803": "2026-10-20T19:10:30.498097+00:00",
-  "LinkedIn:4480702813": "2026-10-20T19:10:30.498097+00:00",
   "LinkedIn:4480734833": "2026-10-21T01:51:10.940056+00:00",
   "LinkedIn:4480737789": "2026-10-21T01:51:10.940056+00:00",
   "LinkedIn:4480737791": "2026-10-21T01:51:10.940056+00:00",
@@ -4237,10 +4225,8 @@
   "Microsoft:1970393556999267": "2026-10-27T20:47:12.496631+00:00",
   "Microsoft:1970393556999971": "2026-12-09T19:12:51.888733+00:00",
   "Microsoft:1970393557001415": "2026-12-04T09:09:25.273451+00:00",
-  "Microsoft:1970393557021845": "2026-10-20T18:10:11.726414+00:00",
   "Microsoft:1970393557022454": "2026-12-17T19:53:33.542915+00:00",
   "Microsoft:1970393557039020": "2026-10-24T19:48:01.511113+00:00",
-  "Microsoft:1970393557040867": "2026-10-20T18:10:11.726414+00:00",
   "Microsoft:1970393557041134": "2026-10-20T23:09:23.694842+00:00",
   "Microsoft:1970393557042044": "2026-10-23T09:03:14.207353+00:00",
   "Microsoft:1970393557042278": "2026-10-26T19:10:17.558585+00:00",
@@ -4347,7 +4333,6 @@
   "Salesforce:JR347430": "2026-12-05T10:21:20.545089+00:00",
   "Salesforce:JR350903": "2026-11-06T16:12:37.062790+00:00",
   "Salesforce:JR351656": "2026-10-30T20:52:47.802732+00:00",
-  "Salesforce:JR352235": "2026-10-20T19:10:30.498097+00:00",
   "Salesforce:JR352286": "2026-10-29T17:11:38.734301+00:00",
   "Salesforce:JR353459": "2026-11-24T04:08:21.636302+00:00",
   "Salesforce:JR354366": "2026-10-21T12:23:14.491775+00:00",
@@ -4374,9 +4359,6 @@
   "Salesforce:JR364808": "2026-10-21T15:43:38.436536+00:00",
   "Salesforce:JR364844": "2026-10-26T19:10:17.558585+00:00",
   "Salesforce:JR364868": "2026-10-28T20:34:38.477357+00:00",
-  "Salesforce:JR364977": "2026-10-20T18:10:11.726414+00:00",
-  "Salesforce:JR364980": "2026-10-20T18:10:11.726414+00:00",
-  "Salesforce:JR365042": "2026-10-20T18:10:11.726414+00:00",
   "Salesforce:JR365063": "2026-10-22T17:52:03.404379+00:00",
   "Salesforce:JR365070": "2026-10-26T04:58:00.971364+00:00",
   "Salesforce:JR365077": "2026-10-29T20:10:38.298445+00:00",
