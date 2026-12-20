@@ -803,39 +803,43 @@
  ],
  "health": {
   "Adobe": {
-   "fails": 41,
+   "fails": 42,
    "last_error": "rate-limited/blocked (HTTP 429) by adobe.wd5.myworkdayjobs.com"
   },
   "Boeing": {
-   "fails": 43,
+   "fails": 44,
    "last_error": "rate-limited/blocked (HTTP 429) by boeing.wd1.myworkdayjobs.com"
   },
   "CrowdStrike": {
-   "fails": 7,
+   "fails": 8,
    "last_error": "rate-limited/blocked (HTTP 429) by crowdstrike.wd5.myworkdayjobs.com"
   },
   "Indeed": {
-   "fails": 6,
-   "last_error": "relay data is 23.7h old (>6h) - Olia's computer/Claude app needs to be online for this to refresh"
+   "fails": 7,
+   "last_error": "relay data is 24.0h old (>6h) - Olia's computer/Claude app needs to be online for this to refresh"
   },
   "LinkedIn": {
-   "fails": 6,
-   "last_error": "rate-limited/blocked (HTTP 429) by www.linkedin.com - only 20 jobs collected before the block"
+   "fails": 7,
+   "last_error": "rate-limited/blocked (HTTP 429) by www.linkedin.com"
+  },
+  "Microsoft": {
+   "fails": 1,
+   "last_error": "rate-limited/blocked (HTTP 429) by apply.careers.microsoft.com"
   },
   "Netflix": {
    "fails": 1,
    "last_error": "HTTP 403 from https://explore.jobs.netflix.net/api/pcsx/search"
   },
-  "Nordstrom": {
+  "Starbucks": {
    "fails": 1,
-   "last_error": "rate-limited/blocked (HTTP 429) by nordstrom.wd501.myworkdayjobs.com"
+   "last_error": "rate-limited/blocked (HTTP 429) by apply.starbucks.com"
   },
   "T-Mobile": {
-   "fails": 43,
+   "fails": 44,
    "last_error": "rate-limited/blocked (HTTP 429) by tmobile.wd1.myworkdayjobs.com"
   },
   "Zillow": {
-   "fails": 27,
+   "fails": 28,
    "last_error": "rate-limited/blocked (HTTP 429) by zillow.wd5.myworkdayjobs.com"
   }
  },
@@ -1959,7 +1963,6 @@
   "Amazon:10581114": "2026-10-28T16:12:40.271280+00:00",
   "Amazon:10581619": "2026-10-23T20:34:49.233535+00:00",
   "Amazon:10585700": "2026-10-29T17:11:38.734301+00:00",
-  "Amazon:10585805": "2026-10-21T22:08:35.999291+00:00",
   "Amazon:10585865": "2026-10-21T23:44:02.413373+00:00",
   "Amazon:10585884": "2026-10-22T01:56:36.745076+00:00",
   "Amazon:10585885": "2026-11-11T00:08:50.153493+00:00",
@@ -2192,7 +2195,6 @@
   "Boeing:JR2026519212": "2026-11-05T21:09:28.804126+00:00",
   "Boeing:JR2026519407": "2026-10-22T20:38:56.897100+00:00",
   "Boeing:JR2026519568": "2026-11-25T10:12:21.358265+00:00",
-  "Boeing:JR2026519660": "2026-10-21T22:08:35.999291+00:00",
   "Boeing:JR2026520412": "2026-10-22T23:09:26.246947+00:00",
   "Boeing:JR2026520419": "2026-10-22T22:08:55.993067+00:00",
   "Boeing:JR2026520454": "2026-11-11T19:09:56.521236+00:00",
@@ -2952,7 +2954,6 @@
   "Company boards (Greenhouse):stripe-8487886": "2026-12-18T16:52:31.013126+00:00",
   "Company boards (Greenhouse):stripe-8488861": "2026-12-17T15:27:13.819791+00:00",
   "Company boards (Greenhouse):stripe-8499408": "2026-12-17T20:12:27.494899+00:00",
-  "Company boards (Greenhouse):toast-8259263": "2026-10-21T22:08:35.999291+00:00",
   "Company boards (Greenhouse):toast-8306681": "2026-11-12T01:15:33.749358+00:00",
   "Company boards (Greenhouse):toast-8306683": "2026-10-26T23:55:33.488420+00:00",
   "Company boards (Greenhouse):toast-8326864": "2026-11-02T10:04:11.045846+00:00",
