@@ -803,19 +803,27 @@
  ],
  "health": {
   "Adobe": {
-   "fails": 35,
+   "fails": 36,
    "last_error": "rate-limited/blocked (HTTP 429) by adobe.wd5.myworkdayjobs.com"
   },
   "Boeing": {
-   "fails": 37,
+   "fails": 38,
    "last_error": "rate-limited/blocked (HTTP 429) by boeing.wd1.myworkdayjobs.com"
   },
   "CrowdStrike": {
-   "fails": 1,
+   "fails": 2,
    "last_error": "rate-limited/blocked (HTTP 429) by crowdstrike.wd5.myworkdayjobs.com"
   },
-  "Microsoft": {
+  "Indeed": {
    "fails": 1,
+   "last_error": "relay data is 9.9h old (>6h) - Olia's computer/Claude app needs to be online for this to refresh"
+  },
+  "LinkedIn": {
+   "fails": 1,
+   "last_error": "rate-limited/blocked (HTTP 429) by www.linkedin.com - only 10 jobs collected before the block"
+  },
+  "Microsoft": {
+   "fails": 2,
    "last_error": "rate-limited/blocked (HTTP 429) by apply.careers.microsoft.com"
   },
   "Netflix": {
@@ -823,19 +831,15 @@
    "last_error": "HTTP 403 from https://explore.jobs.netflix.net/api/pcsx/search"
   },
   "Nordstrom": {
-   "fails": 1,
+   "fails": 2,
    "last_error": "rate-limited/blocked (HTTP 429) by nordstrom.wd501.myworkdayjobs.com"
   },
-  "Starbucks": {
-   "fails": 1,
-   "last_error": "rate-limited/blocked (HTTP 429) by apply.starbucks.com"
-  },
   "T-Mobile": {
-   "fails": 37,
+   "fails": 38,
    "last_error": "rate-limited/blocked (HTTP 429) by tmobile.wd1.myworkdayjobs.com"
   },
   "Zillow": {
-   "fails": 21,
+   "fails": 22,
    "last_error": "rate-limited/blocked (HTTP 429) by zillow.wd5.myworkdayjobs.com"
   }
  },
@@ -2821,7 +2825,6 @@
   "Company boards (Greenhouse):okta-8284216": "2026-11-03T21:09:11.323847+00:00",
   "Company boards (Greenhouse):okta-8300291": "2026-10-21T12:23:14.491775+00:00",
   "Company boards (Greenhouse):okta-8305245": "2026-10-21T16:10:51.301214+00:00",
-  "Company boards (Greenhouse):okta-8305257": "2026-10-21T06:39:02.047304+00:00",
   "Company boards (Greenhouse):okta-8336707": "2026-11-02T17:37:48.740417+00:00",
   "Company boards (Greenhouse):okta-8336713": "2026-11-02T17:37:48.740417+00:00",
   "Company boards (Greenhouse):okta-8336721": "2026-11-03T15:11:10.399789+00:00",
