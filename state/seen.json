@@ -803,43 +803,27 @@
  ],
  "health": {
   "Adobe": {
-   "fails": 44,
+   "fails": 45,
    "last_error": "rate-limited/blocked (HTTP 429) by adobe.wd5.myworkdayjobs.com"
   },
   "Boeing": {
-   "fails": 46,
+   "fails": 47,
    "last_error": "rate-limited/blocked (HTTP 429) by boeing.wd1.myworkdayjobs.com"
   },
   "CrowdStrike": {
-   "fails": 10,
+   "fails": 11,
    "last_error": "rate-limited/blocked (HTTP 429) by crowdstrike.wd5.myworkdayjobs.com"
   },
-  "Indeed": {
-   "fails": 9,
-   "last_error": "relay data is 26.0h old (>6h) - Olia's computer/Claude app needs to be online for this to refresh"
-  },
   "LinkedIn": {
-   "fails": 9,
-   "last_error": "rate-limited/blocked (HTTP 429) by www.linkedin.com - only 62 jobs collected before the block"
-  },
-  "Microsoft": {
-   "fails": 3,
-   "last_error": "rate-limited/blocked (HTTP 429) by apply.careers.microsoft.com"
+   "fails": 10,
+   "last_error": "rate-limited/blocked (HTTP 429) by www.linkedin.com - only 82 jobs collected before the block"
   },
   "Netflix": {
    "fails": 1,
    "last_error": "HTTP 403 from https://explore.jobs.netflix.net/api/pcsx/search"
   },
-  "Nordstrom": {
-   "fails": 2,
-   "last_error": "rate-limited/blocked (HTTP 429) by nordstrom.wd501.myworkdayjobs.com"
-  },
-  "T-Mobile": {
-   "fails": 46,
-   "last_error": "rate-limited/blocked (HTTP 429) by tmobile.wd1.myworkdayjobs.com"
-  },
   "Zillow": {
-   "fails": 30,
+   "fails": 31,
    "last_error": "rate-limited/blocked (HTTP 429) by zillow.wd5.myworkdayjobs.com"
   }
  },
@@ -3133,6 +3117,7 @@
   "LinkedIn:4460528972": "2026-11-01T19:09:05.109305+00:00",
   "LinkedIn:4460733385": "2026-11-09T21:09:04.398359+00:00",
   "LinkedIn:4460740626": "2026-11-09T21:09:04.398359+00:00",
+  "LinkedIn:4460746261": "2026-12-21T00:56:40.247155+00:00",
   "LinkedIn:4460904352": "2026-11-26T20:26:40.133401+00:00",
   "LinkedIn:4461326091": "2026-11-05T10:26:10.858473+00:00",
   "LinkedIn:4461331066": "2026-11-07T15:54:46.920738+00:00",
@@ -4059,6 +4044,7 @@
   "LinkedIn:4498681257": "2026-12-08T15:08:28.907072+00:00",
   "LinkedIn:4498821528": "2026-12-06T17:01:45.960912+00:00",
   "LinkedIn:4499059411": "2026-12-13T05:12:26.531062+00:00",
+  "LinkedIn:4499072040": "2026-12-21T00:56:40.247155+00:00",
   "LinkedIn:4499136919": "2026-12-13T05:12:26.531062+00:00",
   "LinkedIn:4499136921": "2026-12-13T05:12:26.531062+00:00",
   "LinkedIn:4499187481": "2026-12-13T05:12:26.531062+00:00",
@@ -4153,6 +4139,7 @@
   "LinkedIn:4502554125": "2026-12-20T02:11:34.705076+00:00",
   "LinkedIn:4502570371": "2026-12-18T23:10:32.043677+00:00",
   "LinkedIn:4502576086": "2026-12-20T02:11:34.705076+00:00",
+  "LinkedIn:4502590713": "2026-12-21T00:56:40.247155+00:00",
   "LinkedIn:4502654754": "2026-12-15T20:12:36.674872+00:00",
   "LinkedIn:4502722990": "2026-12-15T20:12:36.674872+00:00",
   "LinkedIn:4502782188": "2026-12-16T22:24:13.279230+00:00",
@@ -4511,6 +4498,7 @@
   "T-Mobile:REQ383206": "2026-12-12T01:12:16.913729+00:00",
   "T-Mobile:REQ383328": "2026-12-16T22:24:13.279230+00:00",
   "T-Mobile:REQ383584": "2026-11-20T02:41:25.354841+00:00",
+  "T-Mobile:REQ385771": "2026-12-21T00:56:40.247155+00:00",
   "Zillow:P751716": "2026-11-26T23:09:09.433113+00:00",
   "Zillow:P752177": "2026-12-14T22:12:22.251054+00:00"
  }
