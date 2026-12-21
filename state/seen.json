@@ -803,23 +803,35 @@
  ],
  "health": {
   "Adobe": {
-   "fails": 48,
+   "fails": 49,
    "last_error": "rate-limited/blocked (HTTP 429) by adobe.wd5.myworkdayjobs.com"
   },
   "Boeing": {
-   "fails": 50,
+   "fails": 51,
    "last_error": "rate-limited/blocked (HTTP 429) by boeing.wd1.myworkdayjobs.com"
   },
+  "City of Seattle (gov)": {
+   "fails": 1,
+   "last_error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=seattle&sort=PostingDate&isDescendingSort=true&page=1 (Caused by"
+  },
+  "City of Tacoma (gov)": {
+   "fails": 1,
+   "last_error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=tacoma&sort=PostingDate&isDescendingSort=true&page=1 (Caused by "
+  },
   "CrowdStrike": {
-   "fails": 14,
+   "fails": 15,
    "last_error": "rate-limited/blocked (HTTP 429) by crowdstrike.wd5.myworkdayjobs.com"
   },
+  "King County (gov)": {
+   "fails": 1,
+   "last_error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=kingcounty&sort=PostingDate&isDescendingSort=true&page=1 (Caused"
+  },
   "LinkedIn": {
-   "fails": 13,
-   "last_error": "rate-limited/blocked (HTTP 429) by www.linkedin.com - only 10 jobs collected before the block"
+   "fails": 14,
+   "last_error": "rate-limited/blocked (HTTP 429) by www.linkedin.com - only 20 jobs collected before the block"
   },
   "Microsoft": {
-   "fails": 1,
+   "fails": 2,
    "last_error": "rate-limited/blocked (HTTP 429) by apply.careers.microsoft.com"
   },
   "Netflix": {
@@ -827,15 +839,19 @@
    "last_error": "HTTP 403 from https://explore.jobs.netflix.net/api/pcsx/search"
   },
   "Nordstrom": {
-   "fails": 1,
+   "fails": 2,
    "last_error": "rate-limited/blocked (HTTP 429) by nordstrom.wd501.myworkdayjobs.com"
   },
+  "Snohomish County (gov)": {
+   "fails": 1,
+   "last_error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=snohomish&sort=PostingDate&isDescendingSort=true&page=1 (Caused "
+  },
   "T-Mobile": {
-   "fails": 3,
+   "fails": 4,
    "last_error": "rate-limited/blocked (HTTP 429) by tmobile.wd1.myworkdayjobs.com"
   },
   "Zillow": {
-   "fails": 1,
+   "fails": 2,
    "last_error": "rate-limited/blocked (HTTP 429) by zillow.wd5.myworkdayjobs.com"
   }
  },
@@ -2673,6 +2689,7 @@
   "Company boards (Greenhouse):databricks-8974809002": "2026-12-09T13:08:18.830843+00:00",
   "Company boards (Greenhouse):databricks-8974811002": "2026-12-09T13:08:18.830843+00:00",
   "Company boards (Greenhouse):databricks-8979905002": "2026-12-11T15:27:03.276061+00:00",
+  "Company boards (Greenhouse):databricks-8994844002": "2026-12-21T04:13:06.974609+00:00",
   "Company boards (Greenhouse):datadog-8312438": "2026-10-22T15:48:27.201077+00:00",
   "Company boards (Greenhouse):datadog-8328266": "2026-10-29T18:11:24.342560+00:00",
   "Company boards (Greenhouse):datadog-8335262": "2026-11-05T19:50:27.386727+00:00",
@@ -3184,6 +3201,7 @@
   "LinkedIn:4477722934": "2026-11-08T20:27:45.026158+00:00",
   "LinkedIn:4477731567": "2026-11-08T20:27:45.026158+00:00",
   "LinkedIn:4477734748": "2026-11-08T20:27:45.026158+00:00",
+  "LinkedIn:4477741044": "2026-12-21T04:13:06.974609+00:00",
   "LinkedIn:4477746038": "2026-12-20T02:11:34.705076+00:00",
   "LinkedIn:4477779690": "2026-11-09T21:09:04.398359+00:00",
   "LinkedIn:4477848548": "2026-11-02T17:37:48.740417+00:00",
@@ -4190,6 +4208,7 @@
   "LinkedIn:4504323708": "2026-12-20T02:11:34.705076+00:00",
   "LinkedIn:4504324013": "2026-12-20T02:11:34.705076+00:00",
   "LinkedIn:4504329361": "2026-12-19T17:52:57.368748+00:00",
+  "LinkedIn:4504345537": "2026-12-21T04:13:06.974609+00:00",
   "LinkedIn:4504346593": "2026-12-20T02:11:34.705076+00:00",
   "LinkedIn:4504365220": "2026-12-20T02:11:34.705076+00:00",
   "LinkedIn:4504374832": "2026-12-20T02:11:34.705076+00:00",
