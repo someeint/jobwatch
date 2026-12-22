@@ -1,10 +1,6 @@
 {
  "alerts": [
   {
-   "s": 100,
-   "t": "2026-10-07T19:06:50.961237+00:00"
-  },
-  {
    "s": 84,
    "t": "2026-10-07T19:06:50.961237+00:00"
   },
@@ -799,59 +795,51 @@
   {
    "s": 81,
    "t": "2026-12-22T03:58:12.025298+00:00"
+  },
+  {
+   "s": 80,
+   "t": "2026-12-22T07:12:20.134704+00:00"
   }
  ],
  "health": {
   "Adobe": {
-   "fails": 66,
+   "fails": 67,
    "last_error": "rate-limited/blocked (HTTP 429) by adobe.wd5.myworkdayjobs.com"
   },
   "Boeing": {
-   "fails": 68,
+   "fails": 69,
    "last_error": "rate-limited/blocked (HTTP 429) by boeing.wd1.myworkdayjobs.com"
   },
-  "City of Seattle (gov)": {
-   "fails": 1,
-   "last_error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=seattle&sort=PostingDate&isDescendingSort=true&page=1 (Caused by"
-  },
-  "City of Tacoma (gov)": {
-   "fails": 1,
-   "last_error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=tacoma&sort=PostingDate&isDescendingSort=true&page=1 (Caused by "
-  },
   "CrowdStrike": {
-   "fails": 32,
+   "fails": 33,
    "last_error": "rate-limited/blocked (HTTP 429) by crowdstrike.wd5.myworkdayjobs.com"
   },
-  "King County (gov)": {
+  "Indeed": {
    "fails": 1,
-   "last_error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=kingcounty&sort=PostingDate&isDescendingSort=true&page=1 (Caused"
+   "last_error": "relay data is 6.0h old (>6h) - Olia's computer/Claude app needs to be online for this to refresh"
   },
   "LinkedIn": {
-   "fails": 31,
-   "last_error": "rate-limited/blocked (HTTP 429) by www.linkedin.com - only 21 jobs collected before the block"
+   "fails": 32,
+   "last_error": "rate-limited/blocked (HTTP 429) by www.linkedin.com - only 38 jobs collected before the block"
   },
   "Microsoft": {
-   "fails": 3,
+   "fails": 4,
    "last_error": "rate-limited/blocked (HTTP 429) by apply.careers.microsoft.com"
   },
   "Netflix": {
    "fails": 1,
    "last_error": "HTTP 403 from https://explore.jobs.netflix.net/api/pcsx/search"
   },
-  "Snohomish County (gov)": {
-   "fails": 1,
-   "last_error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=snohomish&sort=PostingDate&isDescendingSort=true&page=1 (Caused "
-  },
   "Starbucks": {
-   "fails": 1,
+   "fails": 2,
    "last_error": "rate-limited/blocked (HTTP 429) by apply.starbucks.com"
   },
   "T-Mobile": {
-   "fails": 21,
+   "fails": 22,
    "last_error": "rate-limited/blocked (HTTP 429) by tmobile.wd1.myworkdayjobs.com"
   },
   "Zillow": {
-   "fails": 19,
+   "fails": 20,
    "last_error": "rate-limited/blocked (HTTP 429) by zillow.wd5.myworkdayjobs.com"
   }
  },
@@ -906,6 +894,7 @@
   "1a914361ba2d85d1": "2026-09-20T07:07:10.258753+00:00",
   "1a9a5bf957912897": "2026-09-20T18:03:35.867206+00:00",
   "1a9c75430c182a70": "2026-09-19T18:31:08.637985+00:00",
+  "1aac7f6951be220d": "2026-12-22T07:12:20.134704+00:00",
   "1bb379799cc92454": "2026-09-19T18:31:08.637985+00:00",
   "1c0dbf770520bd35": "2026-09-19T18:31:08.637985+00:00",
   "1c1c1a0818b8b752": "2026-09-19T18:31:08.637985+00:00",
@@ -1666,6 +1655,7 @@
   "LinkedIn:4504138966": "2026-12-18T21:12:33.988533+00:00",
   "LinkedIn:4504186955": "2026-12-20T02:11:34.705076+00:00",
   "LinkedIn:4504344599": "2026-12-19T17:52:57.368748+00:00",
+  "LinkedIn:4504434204": "2026-12-22T07:12:20.134704+00:00",
   "LinkedIn:4504569921": "2026-12-21T21:12:33.631589+00:00",
   "LinkedIn:4504876722": "2026-12-22T04:12:20.913224+00:00",
   "Microsoft:1970393556924491": "2026-10-05T23:08:42.174848+00:00",
@@ -2306,7 +2296,6 @@
   "Boeing:JR2026532113": "2026-12-17T16:12:21.352492+00:00",
   "City of Seattle (gov):5451530": "2026-11-19T16:09:59.091415+00:00",
   "City of Seattle (gov):5467576": "2026-11-05T18:09:51.160698+00:00",
-  "City of Seattle (gov):5526452": "2026-10-23T07:03:31.616583+00:00",
   "City of Seattle (gov):5527279": "2026-10-23T20:34:49.233535+00:00",
   "City of Seattle (gov):5538774": "2026-11-03T20:09:14.296688+00:00",
   "City of Seattle (gov):5567517": "2026-12-15T18:12:20.679112+00:00",
@@ -3062,7 +3051,6 @@
   "Indeed:32de4fdffe02a8ef": "2026-12-09T17:08:43.655271+00:00",
   "Indeed:33335f510d62fa81": "2026-11-20T07:09:20.386736+00:00",
   "Indeed:3495aa78395eb450": "2026-11-20T05:09:15.124352+00:00",
-  "Indeed:3b8a1ed61007b4cf": "2026-10-23T06:13:20.388436+00:00",
   "Indeed:3cdaac6b44fdcba0": "2026-12-06T02:08:47.819840+00:00",
   "Indeed:3f38595dae328810": "2026-11-22T11:08:12.608899+00:00",
   "Indeed:4255f684c2d3f133": "2026-11-11T00:08:50.153493+00:00",
@@ -3073,7 +3061,6 @@
   "Indeed:5596d3bf3baecf8e": "2026-11-18T16:31:38.243200+00:00",
   "Indeed:5abb4786c7de64bd": "2026-12-14T20:12:15.561482+00:00",
   "Indeed:5f58c1d8741b148b": "2026-11-02T19:12:12.848760+00:00",
-  "Indeed:5fb948c602fbdb2b": "2026-10-23T06:13:20.388436+00:00",
   "Indeed:608ec4dcd945e036": "2026-12-15T07:12:18.097427+00:00",
   "Indeed:60ff58e2fde10be9": "2026-11-19T18:09:18.451565+00:00",
   "Indeed:6482458a728f3aaf": "2026-11-25T17:10:02.372702+00:00",
@@ -3309,10 +3296,7 @@
   "LinkedIn:4482656511": "2026-10-25T04:28:26.178242+00:00",
   "LinkedIn:4482669711": "2026-10-25T13:45:27.018289+00:00",
   "LinkedIn:4482689382": "2026-10-26T04:58:00.971364+00:00",
-  "LinkedIn:4482744575": "2026-10-23T06:13:20.388436+00:00",
-  "LinkedIn:4482762392": "2026-10-23T07:03:31.616583+00:00",
   "LinkedIn:4482780359": "2026-11-02T19:12:12.848760+00:00",
-  "LinkedIn:4482788760": "2026-10-23T07:03:31.616583+00:00",
   "LinkedIn:4482813155": "2026-10-23T09:03:14.207353+00:00",
   "LinkedIn:4482825354": "2026-10-23T09:03:14.207353+00:00",
   "LinkedIn:4482835240": "2026-10-23T09:03:14.207353+00:00",
