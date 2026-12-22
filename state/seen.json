@@ -1,10 +1,6 @@
 {
  "alerts": [
   {
-   "s": 81,
-   "t": "2026-10-08T18:52:59.131833+00:00"
-  },
-  {
    "s": 79,
    "t": "2026-10-08T18:52:59.131833+00:00"
   },
@@ -799,43 +795,43 @@
   {
    "s": 75,
    "t": "2026-12-22T20:12:22.949875+00:00"
+  },
+  {
+   "s": 77,
+   "t": "2026-12-22T21:12:37.324861+00:00"
   }
  ],
  "health": {
   "Adobe": {
-   "fails": 74,
+   "fails": 75,
    "last_error": "rate-limited/blocked (HTTP 429) by adobe.wd5.myworkdayjobs.com"
   },
   "Boeing": {
-   "fails": 76,
+   "fails": 77,
    "last_error": "rate-limited/blocked (HTTP 429) by boeing.wd1.myworkdayjobs.com"
   },
   "CrowdStrike": {
-   "fails": 40,
+   "fails": 41,
    "last_error": "rate-limited/blocked (HTTP 429) by crowdstrike.wd5.myworkdayjobs.com"
   },
   "Indeed": {
-   "fails": 8,
-   "last_error": "relay data is 19.0h old (>6h) - Olia's computer/Claude app needs to be online for this to refresh"
+   "fails": 9,
+   "last_error": "relay data is 20.0h old (>6h) - Olia's computer/Claude app needs to be online for this to refresh"
   },
   "LinkedIn": {
-   "fails": 39,
-   "last_error": "rate-limited/blocked (HTTP 429) by www.linkedin.com - only 31 jobs collected before the block"
-  },
-  "Microsoft": {
-   "fails": 2,
-   "last_error": "rate-limited/blocked (HTTP 429) by apply.careers.microsoft.com"
+   "fails": 40,
+   "last_error": "rate-limited/blocked (HTTP 429) by www.linkedin.com - only 20 jobs collected before the block"
   },
   "Netflix": {
    "fails": 1,
    "last_error": "HTTP 403 from https://explore.jobs.netflix.net/api/pcsx/search"
   },
   "T-Mobile": {
-   "fails": 29,
+   "fails": 30,
    "last_error": "rate-limited/blocked (HTTP 429) by tmobile.wd1.myworkdayjobs.com"
   },
   "Zillow": {
-   "fails": 27,
+   "fails": 28,
    "last_error": "rate-limited/blocked (HTTP 429) by zillow.wd5.myworkdayjobs.com"
   }
  },
@@ -982,6 +978,7 @@
   "4a2fe9189db95eb6": "2026-09-19T18:31:08.637985+00:00",
   "4af775532ff17f6d": "2026-09-24T17:08:34.169066+00:00",
   "4b1f19a4821f8176": "2026-10-25T22:05:53.364625+00:00",
+  "4c29107c5f20fea3": "2026-12-22T21:12:37.324861+00:00",
   "4c641f00cbf3619c": "2026-09-19T18:31:08.637985+00:00",
   "4cb8ec955c8cd9c0": "2026-09-19T18:31:08.637985+00:00",
   "4d17a546fff8438a": "2026-11-22T07:57:32.123183+00:00",
@@ -1307,6 +1304,7 @@
   "Company boards (Ashby):snowflake-452349cf-7114-4234-9fa5-1b5d0e8e7ce6": "2026-09-20T01:42:03.941384+00:00",
   "Company boards (Ashby):snowflake-570cbac3-875a-4ce4-83b4-3c19e4b279db": "2026-10-14T20:53:02.374355+00:00",
   "Company boards (Ashby):snowflake-7dead18f-9364-4b83-a638-bb8ae816c285": "2026-12-08T18:46:19.630031+00:00",
+  "Company boards (Ashby):snowflake-9c7ebc37-2613-428a-91ed-2111174414b5": "2026-12-22T21:12:37.324861+00:00",
   "Company boards (Ashby):snowflake-ac1ccf75-4e70-4b9f-97f3-c753be92b5d2": "2026-12-09T18:12:45.597888+00:00",
   "Company boards (Ashby):vanta-ffdee1c4-c463-4e6f-a98a-ef8240e34868": "2026-09-20T01:42:03.941384+00:00",
   "Company boards (Greenhouse):affirm-8031364003": "2026-10-15T22:08:41.491499+00:00",
@@ -1970,10 +1968,8 @@
   "Amazon:10579803": "2026-11-13T11:31:13.694505+00:00",
   "Amazon:10580779": "2026-11-16T16:00:57.589874+00:00",
   "Amazon:10581114": "2026-10-28T16:12:40.271280+00:00",
-  "Amazon:10581619": "2026-10-23T20:34:49.233535+00:00",
   "Amazon:10585700": "2026-10-29T17:11:38.734301+00:00",
   "Amazon:10585885": "2026-11-11T00:08:50.153493+00:00",
-  "Amazon:10587774": "2026-10-23T20:34:49.233535+00:00",
   "Amazon:10589022": "2026-10-27T16:19:05.095066+00:00",
   "Amazon:10589025": "2026-10-26T19:10:17.558585+00:00",
   "Amazon:10589085": "2026-11-23T16:40:29.113176+00:00",
@@ -2300,7 +2296,6 @@
   "Boeing:JR2026532113": "2026-12-17T16:12:21.352492+00:00",
   "City of Seattle (gov):5451530": "2026-11-19T16:09:59.091415+00:00",
   "City of Seattle (gov):5467576": "2026-11-05T18:09:51.160698+00:00",
-  "City of Seattle (gov):5527279": "2026-10-23T20:34:49.233535+00:00",
   "City of Seattle (gov):5538774": "2026-11-03T20:09:14.296688+00:00",
   "City of Seattle (gov):5567517": "2026-12-15T18:12:20.679112+00:00",
   "City of Seattle (gov):5571352": "2026-12-16T19:12:25.964565+00:00",
@@ -2480,7 +2475,6 @@
   "Company boards (Ashby):ramp-b18f851e-8784-452f-9eb1-43b57e8c2871": "2026-11-20T23:08:38.817715+00:00",
   "Company boards (Ashby):ramp-b599c5a9-9c9d-4826-b67a-ca5e012faaad": "2026-12-05T21:08:54.043345+00:00",
   "Company boards (Ashby):ramp-b5bd9c30-4bc3-435e-aec1-43405474d317": "2026-11-23T18:29:04.827582+00:00",
-  "Company boards (Ashby):ramp-e0cca3aa-24f7-46ca-9493-9984a7ae2285": "2026-10-23T20:34:49.233535+00:00",
   "Company boards (Ashby):ramp-ed41c87a-f944-447c-b1aa-7d8a2c005560": "2026-11-25T01:23:42.239872+00:00",
   "Company boards (Ashby):ramp-f2495eb1-ca1c-48ee-bdac-d50b0c8c0d16": "2026-11-20T23:08:38.817715+00:00",
   "Company boards (Ashby):ramp-fe280d10-4258-420a-b0bb-0dc9021bd803": "2026-11-04T02:33:50.098881+00:00",
@@ -2885,7 +2879,6 @@
   "Company boards (Greenhouse):pinterest-8444348": "2026-12-14T21:12:16.972985+00:00",
   "Company boards (Greenhouse):pinterest-8454917": "2026-12-14T21:41:16.980018+00:00",
   "Company boards (Greenhouse):reddit-8237375": "2026-11-19T23:08:49.947651+00:00",
-  "Company boards (Greenhouse):reddit-8282305": "2026-10-23T20:34:49.233535+00:00",
   "Company boards (Greenhouse):reddit-8289304": "2026-10-26T21:10:19.037457+00:00",
   "Company boards (Greenhouse):reddit-8319764": "2026-10-30T23:08:23.199961+00:00",
   "Company boards (Greenhouse):reddit-8329278": "2026-10-28T20:34:38.477357+00:00",
@@ -3113,7 +3106,6 @@
   "Indeed:fc8badeb24cfcb68": "2026-11-24T07:08:59.953724+00:00",
   "Indeed:fcba8793de0e3ff1": "2026-12-18T07:12:35.315023+00:00",
   "King County (gov):5490335": "2026-11-21T15:31:03.637357+00:00",
-  "King County (gov):5519833": "2026-10-23T20:34:49.233535+00:00",
   "King County (gov):5529429": "2026-12-11T01:12:29.502528+00:00",
   "King County (gov):5546662": "2026-11-13T11:31:13.694505+00:00",
   "King County (gov):5551108": "2026-11-16T20:09:18.062353+00:00",
@@ -4236,7 +4228,6 @@
   "Microsoft:1970393557043448": "2026-11-20T02:41:25.354841+00:00",
   "Microsoft:1970393557043782": "2026-10-24T14:51:29.462787+00:00",
   "Microsoft:1970393557044623": "2026-10-29T07:13:02.030150+00:00",
-  "Microsoft:1970393557045747": "2026-10-23T20:34:49.233535+00:00",
   "Microsoft:1970393557045937": "2026-10-28T21:09:01.520939+00:00",
   "Microsoft:1970393557046215": "2026-11-06T16:12:37.062790+00:00",
   "Microsoft:1970393557046310": "2026-11-04T20:10:13.259905+00:00",
@@ -4326,7 +4317,6 @@
   "Salesforce:JR323094": "2026-10-24T01:50:30.312822+00:00",
   "Salesforce:JR340479": "2026-12-02T21:08:22.392812+00:00",
   "Salesforce:JR343757": "2026-11-11T13:12:10.553721+00:00",
-  "Salesforce:JR344986": "2026-10-23T20:34:49.233535+00:00",
   "Salesforce:JR345316": "2026-10-30T20:10:01.686285+00:00",
   "Salesforce:JR347430": "2026-12-05T10:21:20.545089+00:00",
   "Salesforce:JR350903": "2026-11-06T16:12:37.062790+00:00",
@@ -4493,7 +4483,6 @@
   "T-Mobile:REQ366092": "2026-11-25T17:10:02.372702+00:00",
   "T-Mobile:REQ367196": "2026-10-26T17:01:32.270577+00:00",
   "T-Mobile:REQ370818": "2026-11-02T20:10:18.887664+00:00",
-  "T-Mobile:REQ372297": "2026-10-23T20:34:49.233535+00:00",
   "T-Mobile:REQ374677": "2026-11-05T18:09:51.160698+00:00",
   "T-Mobile:REQ375940": "2026-12-06T12:09:10.251446+00:00",
   "T-Mobile:REQ378747": "2026-11-13T23:09:27.753888+00:00",
