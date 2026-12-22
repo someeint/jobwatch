@@ -803,43 +803,39 @@
  ],
  "health": {
   "Adobe": {
-   "fails": 67,
+   "fails": 68,
    "last_error": "rate-limited/blocked (HTTP 429) by adobe.wd5.myworkdayjobs.com"
   },
   "Boeing": {
-   "fails": 69,
+   "fails": 70,
    "last_error": "rate-limited/blocked (HTTP 429) by boeing.wd1.myworkdayjobs.com"
   },
   "CrowdStrike": {
-   "fails": 33,
+   "fails": 34,
    "last_error": "rate-limited/blocked (HTTP 429) by crowdstrike.wd5.myworkdayjobs.com"
   },
   "Indeed": {
-   "fails": 1,
-   "last_error": "relay data is 6.0h old (>6h) - Olia's computer/Claude app needs to be online for this to refresh"
+   "fails": 2,
+   "last_error": "relay data is 7.0h old (>6h) - Olia's computer/Claude app needs to be online for this to refresh"
   },
   "LinkedIn": {
-   "fails": 32,
-   "last_error": "rate-limited/blocked (HTTP 429) by www.linkedin.com - only 38 jobs collected before the block"
+   "fails": 33,
+   "last_error": "rate-limited/blocked (HTTP 429) by www.linkedin.com"
   },
   "Microsoft": {
-   "fails": 4,
+   "fails": 5,
    "last_error": "rate-limited/blocked (HTTP 429) by apply.careers.microsoft.com"
   },
   "Netflix": {
    "fails": 1,
    "last_error": "HTTP 403 from https://explore.jobs.netflix.net/api/pcsx/search"
   },
-  "Starbucks": {
-   "fails": 2,
-   "last_error": "rate-limited/blocked (HTTP 429) by apply.starbucks.com"
-  },
   "T-Mobile": {
-   "fails": 22,
+   "fails": 23,
    "last_error": "rate-limited/blocked (HTTP 429) by tmobile.wd1.myworkdayjobs.com"
   },
   "Zillow": {
-   "fails": 20,
+   "fails": 21,
    "last_error": "rate-limited/blocked (HTTP 429) by zillow.wd5.myworkdayjobs.com"
   }
  },
@@ -2806,6 +2802,11 @@
   "Company boards (Greenhouse):lyft-8989760002": "2026-12-17T15:27:13.819791+00:00",
   "Company boards (Greenhouse):lyft-8993190002": "2026-12-21T20:12:41.441131+00:00",
   "Company boards (Greenhouse):lyft-8993363002": "2026-12-21T20:12:41.441131+00:00",
+  "Company boards (Greenhouse):lyft-8995168002": "2026-12-22T08:12:32.039631+00:00",
+  "Company boards (Greenhouse):lyft-8995187002": "2026-12-22T08:12:32.039631+00:00",
+  "Company boards (Greenhouse):lyft-8995297002": "2026-12-22T08:12:32.039631+00:00",
+  "Company boards (Greenhouse):lyft-8995335002": "2026-12-22T08:12:32.039631+00:00",
+  "Company boards (Greenhouse):lyft-8996436002": "2026-12-22T08:12:32.039631+00:00",
   "Company boards (Greenhouse):mongodb-8274035": "2026-11-05T18:09:51.160698+00:00",
   "Company boards (Greenhouse):mongodb-8335237": "2026-11-13T16:26:24.658224+00:00",
   "Company boards (Greenhouse):mongodb-8337355": "2026-11-02T17:37:48.740417+00:00",
@@ -4467,6 +4468,7 @@
   "Salesforce:JR372189": "2026-12-14T13:12:34.993308+00:00",
   "Salesforce:JR372414": "2026-12-16T22:12:31.408412+00:00",
   "Salesforce:JR373032": "2026-12-17T18:24:29.486811+00:00",
+  "Salesforce:JR373440": "2026-12-22T08:12:32.039631+00:00",
   "Snohomish County (gov):5570218": "2026-12-10T20:10:11.085829+00:00",
   "Starbucks:481081377529": "2026-10-29T07:13:02.030150+00:00",
   "Starbucks:481081455318": "2026-10-28T20:34:38.477357+00:00",
