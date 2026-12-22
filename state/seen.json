@@ -803,39 +803,43 @@
  ],
  "health": {
   "Adobe": {
-   "fails": 72,
+   "fails": 73,
    "last_error": "rate-limited/blocked (HTTP 429) by adobe.wd5.myworkdayjobs.com"
   },
   "Boeing": {
-   "fails": 74,
+   "fails": 75,
    "last_error": "rate-limited/blocked (HTTP 429) by boeing.wd1.myworkdayjobs.com"
   },
   "CrowdStrike": {
-   "fails": 38,
+   "fails": 39,
    "last_error": "rate-limited/blocked (HTTP 429) by crowdstrike.wd5.myworkdayjobs.com"
   },
   "Indeed": {
-   "fails": 6,
-   "last_error": "relay data is 17.0h old (>6h) - Olia's computer/Claude app needs to be online for this to refresh"
+   "fails": 7,
+   "last_error": "relay data is 18.0h old (>6h) - Olia's computer/Claude app needs to be online for this to refresh"
   },
   "LinkedIn": {
-   "fails": 37,
+   "fails": 38,
    "last_error": "rate-limited/blocked (HTTP 429) by www.linkedin.com - only 20 jobs collected before the block"
+  },
+  "Microsoft": {
+   "fails": 1,
+   "last_error": "rate-limited/blocked (HTTP 429) by apply.careers.microsoft.com"
   },
   "Netflix": {
    "fails": 1,
    "last_error": "HTTP 403 from https://explore.jobs.netflix.net/api/pcsx/search"
   },
   "Nordstrom": {
-   "fails": 1,
+   "fails": 2,
    "last_error": "rate-limited/blocked (HTTP 429) by nordstrom.wd501.myworkdayjobs.com"
   },
   "T-Mobile": {
-   "fails": 27,
+   "fails": 28,
    "last_error": "rate-limited/blocked (HTTP 429) by tmobile.wd1.myworkdayjobs.com"
   },
   "Zillow": {
-   "fails": 25,
+   "fails": 26,
    "last_error": "rate-limited/blocked (HTTP 429) by zillow.wd5.myworkdayjobs.com"
   }
  },
@@ -2577,6 +2581,7 @@
   "Company boards (Greenhouse):anthropic-5506708008": "2026-12-14T19:12:23.738434+00:00",
   "Company boards (Greenhouse):anthropic-5506885008": "2026-12-09T22:12:33.514764+00:00",
   "Company boards (Greenhouse):anthropic-5507996008": "2026-12-11T22:12:39.785252+00:00",
+  "Company boards (Greenhouse):anthropic-5508454008": "2026-12-22T19:12:39.569638+00:00",
   "Company boards (Greenhouse):anthropic-5509049008": "2026-12-16T19:12:25.964565+00:00",
   "Company boards (Greenhouse):anthropic-5509591008": "2026-12-14T12:12:50.297191+00:00",
   "Company boards (Greenhouse):anthropic-5509593008": "2026-12-14T12:12:50.297191+00:00",
@@ -2987,6 +2992,7 @@
   "Company boards (Greenhouse):stripe-8486684": "2026-12-15T13:12:23.927967+00:00",
   "Company boards (Greenhouse):stripe-8487886": "2026-12-18T16:52:31.013126+00:00",
   "Company boards (Greenhouse):stripe-8488861": "2026-12-17T15:27:13.819791+00:00",
+  "Company boards (Greenhouse):stripe-8498676": "2026-12-22T19:12:39.569638+00:00",
   "Company boards (Greenhouse):stripe-8499408": "2026-12-17T20:12:27.494899+00:00",
   "Company boards (Greenhouse):stripe-8499999": "2026-12-21T16:40:31.849796+00:00",
   "Company boards (Greenhouse):toast-8306681": "2026-11-12T01:15:33.749358+00:00",
@@ -4476,6 +4482,7 @@
   "Starbucks:481082288696": "2026-12-09T02:08:39.496018+00:00",
   "Starbucks:481082288698": "2026-12-15T17:12:23.698426+00:00",
   "Starbucks:481082338160": "2026-12-11T20:43:38.896854+00:00",
+  "Starbucks:481082389734": "2026-12-22T19:12:39.569638+00:00",
   "Starbucks:481082442835": "2026-12-15T22:12:29.566437+00:00",
   "T-Mobile:REQ349332": "2026-10-27T16:19:05.095066+00:00",
   "T-Mobile:REQ362630": "2026-11-24T07:08:59.953724+00:00",
