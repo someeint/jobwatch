@@ -802,40 +802,28 @@
   }
  ],
  "health": {
-  "Adobe": {
-   "fails": 5,
-   "last_error": "rate-limited/blocked (HTTP 429) by adobe.wd5.myworkdayjobs.com"
-  },
   "Boeing": {
-   "fails": 13,
+   "fails": 14,
    "last_error": "rate-limited/blocked (HTTP 429) by boeing.wd1.myworkdayjobs.com"
   },
   "CrowdStrike": {
-   "fails": 6,
+   "fails": 7,
    "last_error": "rate-limited/blocked (HTTP 429) by crowdstrike.wd5.myworkdayjobs.com"
   },
   "LinkedIn": {
-   "fails": 60,
-   "last_error": "rate-limited/blocked (HTTP 429) by www.linkedin.com - only 20 jobs collected before the block"
+   "fails": 61,
+   "last_error": "rate-limited/blocked (HTTP 429) by www.linkedin.com - only 21 jobs collected before the block"
   },
   "Microsoft": {
-   "fails": 2,
+   "fails": 3,
    "last_error": "rate-limited/blocked (HTTP 429) by apply.careers.microsoft.com"
   },
   "Netflix": {
    "fails": 1,
    "last_error": "HTTP 403 from https://explore.jobs.netflix.net/api/pcsx/search"
   },
-  "Nordstrom": {
-   "fails": 1,
-   "last_error": "rate-limited/blocked (HTTP 429) by nordstrom.wd501.myworkdayjobs.com"
-  },
-  "T-Mobile": {
-   "fails": 6,
-   "last_error": "rate-limited/blocked (HTTP 429) by tmobile.wd1.myworkdayjobs.com"
-  },
   "Zillow": {
-   "fails": 5,
+   "fails": 6,
    "last_error": "rate-limited/blocked (HTTP 429) by zillow.wd5.myworkdayjobs.com"
   }
  },
@@ -3165,7 +3153,6 @@
   "LinkedIn:4455790852": "2026-12-05T16:04:33.096250+00:00",
   "LinkedIn:4455906769": "2026-11-02T17:37:48.740417+00:00",
   "LinkedIn:4455908300": "2026-12-04T19:19:37.366476+00:00",
-  "LinkedIn:4455909895": "2026-10-24T14:51:29.462787+00:00",
   "LinkedIn:4455918806": "2026-11-15T23:08:41.373598+00:00",
   "LinkedIn:4455921289": "2026-12-07T20:08:25.016859+00:00",
   "LinkedIn:4455938416": "2026-12-06T14:08:57.632960+00:00",
@@ -4243,7 +4230,6 @@
   "Microsoft:1970393557042278": "2026-10-26T19:10:17.558585+00:00",
   "Microsoft:1970393557043444": "2026-11-10T01:10:05.396083+00:00",
   "Microsoft:1970393557043448": "2026-11-20T02:41:25.354841+00:00",
-  "Microsoft:1970393557043782": "2026-10-24T14:51:29.462787+00:00",
   "Microsoft:1970393557044623": "2026-10-29T07:13:02.030150+00:00",
   "Microsoft:1970393557045937": "2026-10-28T21:09:01.520939+00:00",
   "Microsoft:1970393557046215": "2026-11-06T16:12:37.062790+00:00",
