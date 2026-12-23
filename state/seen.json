@@ -802,32 +802,44 @@
   }
  ],
  "health": {
+  "Adobe": {
+   "fails": 1,
+   "last_error": "rate-limited/blocked (HTTP 429) by adobe.wd5.myworkdayjobs.com"
+  },
+  "Alaska Air Group": {
+   "fails": 1,
+   "last_error": "ConnectionError: HTTPSConnectionPool(host='prod-search-api.jobsyn.org', port=443): Max retries exceeded with url: /api/v1/solr/search?page=2&num_items=10&sort=date (Caused by ReadTimeoutError(\"HTTPSCo"
+  },
   "Boeing": {
-   "fails": 3,
+   "fails": 4,
    "last_error": "rate-limited/blocked (HTTP 429) by boeing.wd1.myworkdayjobs.com"
   },
   "CrowdStrike": {
-   "fails": 5,
+   "fails": 6,
    "last_error": "rate-limited/blocked (HTTP 429) by crowdstrike.wd5.myworkdayjobs.com"
   },
   "LinkedIn": {
-   "fails": 50,
-   "last_error": "rate-limited/blocked (HTTP 429) by www.linkedin.com - only 76 jobs collected before the block"
+   "fails": 51,
+   "last_error": "rate-limited/blocked (HTTP 429) by www.linkedin.com"
   },
   "Microsoft": {
-   "fails": 2,
+   "fails": 3,
    "last_error": "rate-limited/blocked (HTTP 429) by apply.careers.microsoft.com"
   },
   "Netflix": {
    "fails": 1,
    "last_error": "HTTP 403 from https://explore.jobs.netflix.net/api/pcsx/search"
   },
+  "Nordstrom": {
+   "fails": 1,
+   "last_error": "rate-limited/blocked (HTTP 429) by nordstrom.wd501.myworkdayjobs.com"
+  },
   "T-Mobile": {
-   "fails": 40,
+   "fails": 41,
    "last_error": "rate-limited/blocked (HTTP 429) by tmobile.wd1.myworkdayjobs.com"
   },
   "Zillow": {
-   "fails": 38,
+   "fails": 39,
    "last_error": "rate-limited/blocked (HTTP 429) by zillow.wd5.myworkdayjobs.com"
   }
  },
@@ -2423,6 +2435,7 @@
   "Company boards (Ashby):openai-a1f5372d-a912-479d-8d12-7fc22298083d": "2026-11-19T23:08:49.947651+00:00",
   "Company boards (Ashby):openai-a2321d29-953b-4246-bdf3-f1e4168aa338": "2026-12-15T17:12:23.698426+00:00",
   "Company boards (Ashby):openai-a2e1c212-4512-4261-a653-73c22e38eea9": "2026-12-18T20:12:38.600193+00:00",
+  "Company boards (Ashby):openai-a419f833-613c-4530-9c34-bcd578cd27c3": "2026-12-23T06:12:31.785481+00:00",
   "Company boards (Ashby):openai-a433a2d5-dda5-434f-aae2-4675a90a0d3f": "2026-12-18T15:20:04.263362+00:00",
   "Company boards (Ashby):openai-a7c93962-2e9c-44ec-98b0-600a9ecff0da": "2026-12-10T20:10:11.085829+00:00",
   "Company boards (Ashby):openai-a89e4102-f422-4388-99b7-fcb04e5faa14": "2026-12-04T15:08:50.285966+00:00",
