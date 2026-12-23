@@ -803,19 +803,15 @@
  ],
  "health": {
   "Adobe": {
-   "fails": 81,
+   "fails": 82,
    "last_error": "rate-limited/blocked (HTTP 429) by adobe.wd5.myworkdayjobs.com"
   },
-  "Boeing": {
-   "fails": 83,
-   "last_error": "rate-limited/blocked (HTTP 429) by boeing.wd1.myworkdayjobs.com"
-  },
   "CrowdStrike": {
-   "fails": 1,
+   "fails": 2,
    "last_error": "rate-limited/blocked (HTTP 429) by crowdstrike.wd5.myworkdayjobs.com"
   },
   "LinkedIn": {
-   "fails": 46,
+   "fails": 47,
    "last_error": "rate-limited/blocked (HTTP 429) by www.linkedin.com - only 20 jobs collected before the block"
   },
   "Netflix": {
@@ -823,11 +819,11 @@
    "last_error": "HTTP 403 from https://explore.jobs.netflix.net/api/pcsx/search"
   },
   "T-Mobile": {
-   "fails": 36,
+   "fails": 37,
    "last_error": "rate-limited/blocked (HTTP 429) by tmobile.wd1.myworkdayjobs.com"
   },
   "Zillow": {
-   "fails": 34,
+   "fails": 35,
    "last_error": "rate-limited/blocked (HTTP 429) by zillow.wd5.myworkdayjobs.com"
   }
  },
@@ -2202,6 +2198,7 @@
   "Boeing:JR2026520629": "2026-11-02T20:10:18.887664+00:00",
   "Boeing:JR2026520704": "2026-11-10T21:09:13.911995+00:00",
   "Boeing:JR2026521649": "2026-10-27T23:10:50.594432+00:00",
+  "Boeing:JR2026522247": "2026-12-23T02:57:53.974159+00:00",
   "Boeing:JR2026522858": "2026-11-04T20:10:13.259905+00:00",
   "Boeing:JR2026522998": "2026-11-20T02:41:25.354841+00:00",
   "Boeing:JR2026523175": "2026-11-04T17:36:19.849810+00:00",
@@ -2276,6 +2273,7 @@
   "Boeing:JR2026530170": "2026-11-25T10:12:21.358265+00:00",
   "Boeing:JR2026530257": "2026-11-25T10:12:21.358265+00:00",
   "Boeing:JR2026530316": "2026-12-05T16:08:51.875031+00:00",
+  "Boeing:JR2026530446": "2026-12-23T02:57:53.974159+00:00",
   "Boeing:JR2026530748": "2026-11-26T03:06:53.184567+00:00",
   "Boeing:JR2026530781": "2026-12-14T22:12:22.251054+00:00",
   "Boeing:JR2026530804": "2026-11-30T21:08:32.243481+00:00",
@@ -2291,6 +2289,7 @@
   "Boeing:JR2026531871": "2026-12-14T22:12:22.251054+00:00",
   "Boeing:JR2026531995": "2026-12-16T03:38:27.221970+00:00",
   "Boeing:JR2026532113": "2026-12-17T16:12:21.352492+00:00",
+  "Boeing:JR2026532145": "2026-12-23T02:57:53.974159+00:00",
   "City of Seattle (gov):5451530": "2026-11-19T16:09:59.091415+00:00",
   "City of Seattle (gov):5467576": "2026-11-05T18:09:51.160698+00:00",
   "City of Seattle (gov):5538774": "2026-11-03T20:09:14.296688+00:00",
