@@ -802,32 +802,32 @@
   }
  ],
  "health": {
-  "Adobe": {
-   "fails": 3,
-   "last_error": "rate-limited/blocked (HTTP 429) by adobe.wd5.myworkdayjobs.com"
-  },
   "Boeing": {
-   "fails": 17,
+   "fails": 18,
    "last_error": "rate-limited/blocked (HTTP 429) by boeing.wd1.myworkdayjobs.com"
   },
   "CrowdStrike": {
-   "fails": 10,
+   "fails": 11,
    "last_error": "rate-limited/blocked (HTTP 429) by crowdstrike.wd5.myworkdayjobs.com"
   },
   "LinkedIn": {
-   "fails": 64,
-   "last_error": "rate-limited/blocked (HTTP 429) by www.linkedin.com - only 30 jobs collected before the block"
+   "fails": 65,
+   "last_error": "rate-limited/blocked (HTTP 429) by www.linkedin.com - only 41 jobs collected before the block"
+  },
+  "Microsoft": {
+   "fails": 1,
+   "last_error": "rate-limited/blocked (HTTP 429) by apply.careers.microsoft.com"
   },
   "Netflix": {
    "fails": 1,
    "last_error": "HTTP 403 from https://explore.jobs.netflix.net/api/pcsx/search"
   },
   "T-Mobile": {
-   "fails": 3,
+   "fails": 4,
    "last_error": "rate-limited/blocked (HTTP 429) by tmobile.wd1.myworkdayjobs.com"
   },
   "Zillow": {
-   "fails": 9,
+   "fails": 10,
    "last_error": "rate-limited/blocked (HTTP 429) by zillow.wd5.myworkdayjobs.com"
   }
  },
@@ -2200,6 +2200,7 @@
   "Amazon:10635387": "2026-12-22T17:55:53.762467+00:00",
   "Amazon:10635413": "2026-12-22T17:55:53.762467+00:00",
   "Amazon:10635961": "2026-12-22T20:12:22.949875+00:00",
+  "Amazon:10636547": "2026-12-23T18:12:33.722728+00:00",
   "Amazon:10636592": "2026-12-23T16:12:33.569498+00:00",
   "Boeing:JR2026512782": "2026-11-21T00:19:27.173020+00:00",
   "Boeing:JR2026519028": "2026-10-30T23:08:23.199961+00:00",
@@ -2496,6 +2497,7 @@
   "Company boards (Ashby):snowflake-2c400fc5-2a0b-44ae-a6ab-501bb942f50f": "2026-12-07T16:57:50.703181+00:00",
   "Company boards (Ashby):snowflake-34f83a57-280d-4ee6-9f99-bcc06d8ab4ea": "2026-11-06T19:09:34.476156+00:00",
   "Company boards (Ashby):snowflake-35320566-ce01-4204-b366-80b1b914c785": "2026-12-08T21:08:31.512764+00:00",
+  "Company boards (Ashby):snowflake-3aa4159f-3132-416d-b46c-9e8a198c3810": "2026-12-23T18:12:33.722728+00:00",
   "Company boards (Ashby):snowflake-6a3ddb3d-916e-4d67-ab69-246d4e74cd2b": "2026-10-28T00:05:07.188381+00:00",
   "Company boards (Ashby):snowflake-70ae927e-3714-4dd5-9c39-fcebb0cbd387": "2026-11-11T08:30:56.596891+00:00",
   "Company boards (Ashby):snowflake-8d740569-d700-454a-9242-18c5488a7f19": "2026-11-05T02:54:28.200176+00:00",
@@ -3259,8 +3261,6 @@
   "LinkedIn:4480743857": "2026-11-09T23:09:43.837160+00:00",
   "LinkedIn:4480840288": "2026-12-20T20:12:46.776521+00:00",
   "LinkedIn:4481002232": "2026-10-25T04:28:26.178242+00:00",
-  "LinkedIn:4481015595": "2026-10-24T17:40:26.908409+00:00",
-  "LinkedIn:4481018178": "2026-10-24T17:40:26.908409+00:00",
   "LinkedIn:4481035065": "2026-10-25T04:28:26.178242+00:00",
   "LinkedIn:4481042271": "2026-10-25T13:45:27.018289+00:00",
   "LinkedIn:4481093832": "2026-10-25T22:05:53.364625+00:00",
@@ -3321,7 +3321,6 @@
   "LinkedIn:4483295184": "2026-10-27T16:19:05.095066+00:00",
   "LinkedIn:4483295479": "2026-10-27T11:00:10.078502+00:00",
   "LinkedIn:4483297647": "2026-10-27T11:00:10.078502+00:00",
-  "LinkedIn:4483318687": "2026-10-24T17:40:26.908409+00:00",
   "LinkedIn:4483339827": "2026-10-25T19:44:24.987960+00:00",
   "LinkedIn:4483355749": "2026-10-26T00:16:41.469213+00:00",
   "LinkedIn:4483356764": "2026-10-25T22:05:53.364625+00:00",
