@@ -803,35 +803,39 @@
  ],
  "health": {
   "Adobe": {
-   "fails": 3,
+   "fails": 4,
    "last_error": "rate-limited/blocked (HTTP 429) by adobe.wd5.myworkdayjobs.com"
   },
   "Boeing": {
-   "fails": 21,
+   "fails": 22,
    "last_error": "rate-limited/blocked (HTTP 429) by boeing.wd1.myworkdayjobs.com"
   },
   "CrowdStrike": {
-   "fails": 14,
+   "fails": 15,
    "last_error": "rate-limited/blocked (HTTP 429) by crowdstrike.wd5.myworkdayjobs.com"
   },
   "LinkedIn": {
-   "fails": 68,
-   "last_error": "rate-limited/blocked (HTTP 429) by www.linkedin.com - only 89 jobs collected before the block"
+   "fails": 69,
+   "last_error": "rate-limited/blocked (HTTP 429) by www.linkedin.com - only 32 jobs collected before the block"
   },
   "Microsoft": {
-   "fails": 1,
+   "fails": 2,
    "last_error": "rate-limited/blocked (HTTP 429) by apply.careers.microsoft.com"
   },
   "Netflix": {
    "fails": 1,
    "last_error": "HTTP 403 from https://explore.jobs.netflix.net/api/pcsx/search"
   },
-  "T-Mobile": {
+  "Nordstrom": {
    "fails": 1,
+   "last_error": "rate-limited/blocked (HTTP 429) by nordstrom.wd501.myworkdayjobs.com"
+  },
+  "T-Mobile": {
+   "fails": 2,
    "last_error": "rate-limited/blocked (HTTP 429) by tmobile.wd1.myworkdayjobs.com"
   },
   "Zillow": {
-   "fails": 13,
+   "fails": 14,
    "last_error": "rate-limited/blocked (HTTP 429) by zillow.wd5.myworkdayjobs.com"
   }
  },
@@ -4485,6 +4489,7 @@
   "Salesforce:JR372414": "2026-12-16T22:12:31.408412+00:00",
   "Salesforce:JR373032": "2026-12-17T18:24:29.486811+00:00",
   "Salesforce:JR373440": "2026-12-22T08:12:32.039631+00:00",
+  "Salesforce:JR373823": "2026-12-23T21:39:59.020153+00:00",
   "Snohomish County (gov):5570218": "2026-12-10T20:10:11.085829+00:00",
   "Starbucks:481081377529": "2026-10-29T07:13:02.030150+00:00",
   "Starbucks:481081455318": "2026-10-28T20:34:38.477357+00:00",
