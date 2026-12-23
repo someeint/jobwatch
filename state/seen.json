@@ -802,32 +802,36 @@
   }
  ],
  "health": {
+  "Adobe": {
+   "fails": 1,
+   "last_error": "rate-limited/blocked (HTTP 429) by adobe.wd5.myworkdayjobs.com"
+  },
   "Boeing": {
-   "fails": 18,
+   "fails": 19,
    "last_error": "rate-limited/blocked (HTTP 429) by boeing.wd1.myworkdayjobs.com"
   },
   "CrowdStrike": {
-   "fails": 11,
+   "fails": 12,
    "last_error": "rate-limited/blocked (HTTP 429) by crowdstrike.wd5.myworkdayjobs.com"
   },
   "LinkedIn": {
-   "fails": 65,
-   "last_error": "rate-limited/blocked (HTTP 429) by www.linkedin.com - only 41 jobs collected before the block"
-  },
-  "Microsoft": {
-   "fails": 1,
-   "last_error": "rate-limited/blocked (HTTP 429) by apply.careers.microsoft.com"
+   "fails": 66,
+   "last_error": "rate-limited/blocked (HTTP 429) by www.linkedin.com - only 31 jobs collected before the block"
   },
   "Netflix": {
    "fails": 1,
    "last_error": "HTTP 403 from https://explore.jobs.netflix.net/api/pcsx/search"
   },
+  "Starbucks": {
+   "fails": 1,
+   "last_error": "rate-limited/blocked (HTTP 429) by apply.starbucks.com"
+  },
   "T-Mobile": {
-   "fails": 4,
+   "fails": 5,
    "last_error": "rate-limited/blocked (HTTP 429) by tmobile.wd1.myworkdayjobs.com"
   },
   "Zillow": {
-   "fails": 10,
+   "fails": 11,
    "last_error": "rate-limited/blocked (HTTP 429) by zillow.wd5.myworkdayjobs.com"
   }
  },
@@ -2817,6 +2821,7 @@
   "Company boards (Greenhouse):lyft-8971623002": "2026-12-04T17:24:01.250544+00:00",
   "Company boards (Greenhouse):lyft-8971627002": "2026-12-07T19:08:00.440557+00:00",
   "Company boards (Greenhouse):lyft-8971629002": "2026-12-04T09:09:25.273451+00:00",
+  "Company boards (Greenhouse):lyft-8982345002": "2026-12-23T19:12:35.752057+00:00",
   "Company boards (Greenhouse):lyft-8989760002": "2026-12-17T15:27:13.819791+00:00",
   "Company boards (Greenhouse):lyft-8993190002": "2026-12-21T20:12:41.441131+00:00",
   "Company boards (Greenhouse):lyft-8993363002": "2026-12-21T20:12:41.441131+00:00",
