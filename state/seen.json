@@ -803,35 +803,27 @@
  ],
  "health": {
   "Adobe": {
-   "fails": 1,
+   "fails": 2,
    "last_error": "rate-limited/blocked (HTTP 429) by adobe.wd5.myworkdayjobs.com"
   },
   "Boeing": {
-   "fails": 19,
+   "fails": 20,
    "last_error": "rate-limited/blocked (HTTP 429) by boeing.wd1.myworkdayjobs.com"
   },
   "CrowdStrike": {
-   "fails": 12,
+   "fails": 13,
    "last_error": "rate-limited/blocked (HTTP 429) by crowdstrike.wd5.myworkdayjobs.com"
   },
   "LinkedIn": {
-   "fails": 66,
-   "last_error": "rate-limited/blocked (HTTP 429) by www.linkedin.com - only 31 jobs collected before the block"
+   "fails": 67,
+   "last_error": "rate-limited/blocked (HTTP 429) by www.linkedin.com"
   },
   "Netflix": {
    "fails": 1,
    "last_error": "HTTP 403 from https://explore.jobs.netflix.net/api/pcsx/search"
   },
-  "Starbucks": {
-   "fails": 1,
-   "last_error": "rate-limited/blocked (HTTP 429) by apply.starbucks.com"
-  },
-  "T-Mobile": {
-   "fails": 5,
-   "last_error": "rate-limited/blocked (HTTP 429) by tmobile.wd1.myworkdayjobs.com"
-  },
   "Zillow": {
-   "fails": 11,
+   "fails": 12,
    "last_error": "rate-limited/blocked (HTTP 429) by zillow.wd5.myworkdayjobs.com"
   }
  },
@@ -2634,6 +2626,8 @@
   "Company boards (Greenhouse):brex-8997326002": "2026-12-22T22:12:45.373450+00:00",
   "Company boards (Greenhouse):brex-8997957002": "2026-12-22T22:12:45.373450+00:00",
   "Company boards (Greenhouse):brex-8997961002": "2026-12-22T22:12:45.373450+00:00",
+  "Company boards (Greenhouse):brex-8999214002": "2026-12-23T20:12:26.430203+00:00",
+  "Company boards (Greenhouse):brex-8999222002": "2026-12-23T20:12:26.430203+00:00",
   "Company boards (Greenhouse):carta-8032568003": "2026-10-28T23:42:01.229138+00:00",
   "Company boards (Greenhouse):carta-8046185003": "2026-10-27T18:32:42.558929+00:00",
   "Company boards (Greenhouse):carta-8203811003": "2026-11-13T23:09:27.753888+00:00",
@@ -2880,6 +2874,7 @@
   "Company boards (Greenhouse):okta-8486465": "2026-12-16T06:12:38.153305+00:00",
   "Company boards (Greenhouse):okta-8486469": "2026-12-15T02:12:18.832039+00:00",
   "Company boards (Greenhouse):okta-8495217": "2026-12-17T21:12:55.741677+00:00",
+  "Company boards (Greenhouse):okta-8498492": "2026-12-23T20:12:26.430203+00:00",
   "Company boards (Greenhouse):okta-8505865": "2026-12-21T16:40:31.849796+00:00",
   "Company boards (Greenhouse):okta-8508640": "2026-12-22T17:55:53.762467+00:00",
   "Company boards (Greenhouse):pinterest-8016646": "2026-11-02T10:04:11.045846+00:00",
@@ -3302,7 +3297,6 @@
   "LinkedIn:4482568396": "2026-10-29T17:11:38.734301+00:00",
   "LinkedIn:4482570236": "2026-11-21T15:31:03.637357+00:00",
   "LinkedIn:4482597005": "2026-10-29T23:36:19.824570+00:00",
-  "LinkedIn:4482646701": "2026-10-24T19:48:01.511113+00:00",
   "LinkedIn:4482656511": "2026-10-25T04:28:26.178242+00:00",
   "LinkedIn:4482669711": "2026-10-25T13:45:27.018289+00:00",
   "LinkedIn:4482689382": "2026-10-26T04:58:00.971364+00:00",
@@ -4237,7 +4231,6 @@
   "Microsoft:1970393556999971": "2026-12-09T19:12:51.888733+00:00",
   "Microsoft:1970393557001415": "2026-12-04T09:09:25.273451+00:00",
   "Microsoft:1970393557022454": "2026-12-17T19:53:33.542915+00:00",
-  "Microsoft:1970393557039020": "2026-10-24T19:48:01.511113+00:00",
   "Microsoft:1970393557042278": "2026-10-26T19:10:17.558585+00:00",
   "Microsoft:1970393557043444": "2026-11-10T01:10:05.396083+00:00",
   "Microsoft:1970393557043448": "2026-11-20T02:41:25.354841+00:00",
@@ -4308,6 +4301,7 @@
   "Microsoft:1970393557136350": "2026-12-17T19:53:33.542915+00:00",
   "Microsoft:1970393557136829": "2026-12-15T16:12:16.951666+00:00",
   "Microsoft:1970393557138382": "2026-12-17T23:22:19.967665+00:00",
+  "Microsoft:1970393557140511": "2026-12-23T20:12:26.430203+00:00",
   "Microsoft:1970393557150457": "2026-12-23T17:12:35.966193+00:00",
   "Nordstrom:R-872034": "2026-10-28T17:18:13.210720+00:00",
   "Nordstrom:R-889542": "2026-11-09T23:08:32.231102+00:00",
