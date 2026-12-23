@@ -1,10 +1,6 @@
 {
  "alerts": [
   {
-   "s": 77,
-   "t": "2026-10-08T18:52:59.131833+00:00"
-  },
-  {
    "s": 75,
    "t": "2026-10-08T18:52:59.131833+00:00"
   },
@@ -799,28 +795,32 @@
   {
    "s": 81,
    "t": "2026-12-23T07:12:39.693276+00:00"
+  },
+  {
+   "s": 77,
+   "t": "2026-12-23T09:38:04.887642+00:00"
   }
  ],
  "health": {
   "Boeing": {
-   "fails": 7,
+   "fails": 8,
    "last_error": "rate-limited/blocked (HTTP 429) by boeing.wd1.myworkdayjobs.com"
   },
-  "LinkedIn": {
-   "fails": 54,
-   "last_error": "rate-limited/blocked (HTTP 429) by www.linkedin.com - only 10 jobs collected before the block"
+  "CrowdStrike": {
+   "fails": 1,
+   "last_error": "rate-limited/blocked (HTTP 429) by crowdstrike.wd5.myworkdayjobs.com"
   },
-  "Microsoft": {
-   "fails": 6,
-   "last_error": "rate-limited/blocked (HTTP 429) by apply.careers.microsoft.com"
+  "LinkedIn": {
+   "fails": 55,
+   "last_error": "rate-limited/blocked (HTTP 429) by www.linkedin.com"
   },
   "Netflix": {
    "fails": 1,
    "last_error": "HTTP 403 from https://explore.jobs.netflix.net/api/pcsx/search"
   },
-  "Zillow": {
-   "fails": 42,
-   "last_error": "rate-limited/blocked (HTTP 429) by zillow.wd5.myworkdayjobs.com"
+  "T-Mobile": {
+   "fails": 1,
+   "last_error": "rate-limited/blocked (HTTP 429) by tmobile.wd1.myworkdayjobs.com"
   }
  },
  "initialized": true,
@@ -1363,6 +1363,7 @@
   "Indeed:47967d74f20a7e2a": "2026-12-12T18:12:15.322116+00:00",
   "Indeed:4b12f22a1c2d6d68": "2026-10-08T18:52:59.131833+00:00",
   "Indeed:4bc870178cdc9c21": "2026-10-06T16:11:58.127634+00:00",
+  "Indeed:5b08e0de3b1360da": "2026-12-23T09:38:04.887642+00:00",
   "Indeed:6bb3442eb5981057": "2026-11-06T01:08:33.449456+00:00",
   "Indeed:6ef635670a9d67fa": "2026-10-23T09:11:08.497179+00:00",
   "Indeed:7411ea862dac8190": "2026-12-23T07:12:39.693276+00:00",
@@ -1729,6 +1730,7 @@
   "a414d877b092d9a6": "2026-12-07T15:41:37.158126+00:00",
   "a731fdfa7d9b73e7": "2026-11-19T19:09:27.519008+00:00",
   "a77dd508f47d98e9": "2026-12-18T21:12:33.988533+00:00",
+  "a7af75e4bfa85a0a": "2026-12-23T09:38:04.887642+00:00",
   "a7cad023d9bed3d1": "2026-12-01T00:08:38.535134+00:00",
   "a7d144f1b86708b3": "2026-09-19T18:31:08.637985+00:00",
   "a848b149bd25a6bf": "2026-09-23T00:08:33.567522+00:00",
@@ -3073,6 +3075,7 @@
   "Indeed:60ff58e2fde10be9": "2026-11-19T18:09:18.451565+00:00",
   "Indeed:6482458a728f3aaf": "2026-11-25T17:10:02.372702+00:00",
   "Indeed:685592aa546dc486": "2026-11-01T20:09:31.907633+00:00",
+  "Indeed:6e5529d10cc62475": "2026-12-23T09:38:04.887642+00:00",
   "Indeed:71dc1f6aff269513": "2026-12-15T16:12:16.951666+00:00",
   "Indeed:722a426d58501e0f": "2026-11-25T07:09:29.530907+00:00",
   "Indeed:73d44596a2695dac": "2026-10-28T23:42:01.229138+00:00",
@@ -4499,6 +4502,7 @@
   "T-Mobile:REQ383584": "2026-11-20T02:41:25.354841+00:00",
   "T-Mobile:REQ384748": "2026-12-23T09:12:30.984050+00:00",
   "T-Mobile:REQ385771": "2026-12-21T00:56:40.247155+00:00",
+  "Zillow:P751305": "2026-12-23T09:38:04.887642+00:00",
   "Zillow:P751716": "2026-11-26T23:09:09.433113+00:00",
   "Zillow:P752177": "2026-12-14T22:12:22.251054+00:00"
  }
