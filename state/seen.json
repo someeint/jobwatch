@@ -802,36 +802,24 @@
   }
  ],
  "health": {
-  "Adobe": {
-   "fails": 3,
-   "last_error": "rate-limited/blocked (HTTP 429) by adobe.wd5.myworkdayjobs.com"
-  },
   "Boeing": {
-   "fails": 6,
+   "fails": 7,
    "last_error": "rate-limited/blocked (HTTP 429) by boeing.wd1.myworkdayjobs.com"
   },
-  "CrowdStrike": {
-   "fails": 8,
-   "last_error": "rate-limited/blocked (HTTP 429) by crowdstrike.wd5.myworkdayjobs.com"
-  },
   "LinkedIn": {
-   "fails": 53,
+   "fails": 54,
    "last_error": "rate-limited/blocked (HTTP 429) by www.linkedin.com - only 10 jobs collected before the block"
   },
   "Microsoft": {
-   "fails": 5,
+   "fails": 6,
    "last_error": "rate-limited/blocked (HTTP 429) by apply.careers.microsoft.com"
   },
   "Netflix": {
    "fails": 1,
    "last_error": "HTTP 403 from https://explore.jobs.netflix.net/api/pcsx/search"
   },
-  "T-Mobile": {
-   "fails": 43,
-   "last_error": "rate-limited/blocked (HTTP 429) by tmobile.wd1.myworkdayjobs.com"
-  },
   "Zillow": {
-   "fails": 41,
+   "fails": 42,
    "last_error": "rate-limited/blocked (HTTP 429) by zillow.wd5.myworkdayjobs.com"
   }
  },
@@ -3053,6 +3041,7 @@
   "CrowdStrike:R31133": "2026-12-06T00:38:01.819653+00:00",
   "CrowdStrike:R31268": "2026-12-23T01:40:35.557530+00:00",
   "CrowdStrike:R31391": "2026-12-23T01:40:35.557530+00:00",
+  "CrowdStrike:R31395": "2026-12-23T09:12:30.984050+00:00",
   "Indeed:071baf539cb6f30d": "2026-12-18T07:12:35.315023+00:00",
   "Indeed:0f4fe799f8e23593": "2026-12-01T20:08:44.755219+00:00",
   "Indeed:0ffeb6b41d156f00": "2026-12-17T02:40:26.754159+00:00",
@@ -4501,12 +4490,14 @@
   "T-Mobile:REQ382176": "2026-12-05T23:08:30.617204+00:00",
   "T-Mobile:REQ382341": "2026-11-20T02:41:25.354841+00:00",
   "T-Mobile:REQ382647": "2026-12-05T23:08:30.617204+00:00",
+  "T-Mobile:REQ382725": "2026-12-23T09:12:30.984050+00:00",
   "T-Mobile:REQ382729": "2026-12-05T23:08:30.617204+00:00",
   "T-Mobile:REQ382731": "2026-12-05T23:08:30.617204+00:00",
   "T-Mobile:REQ383048": "2026-11-20T02:41:25.354841+00:00",
   "T-Mobile:REQ383206": "2026-12-12T01:12:16.913729+00:00",
   "T-Mobile:REQ383328": "2026-12-16T22:24:13.279230+00:00",
   "T-Mobile:REQ383584": "2026-11-20T02:41:25.354841+00:00",
+  "T-Mobile:REQ384748": "2026-12-23T09:12:30.984050+00:00",
   "T-Mobile:REQ385771": "2026-12-21T00:56:40.247155+00:00",
   "Zillow:P751716": "2026-11-26T23:09:09.433113+00:00",
   "Zillow:P752177": "2026-12-14T22:12:22.251054+00:00"
