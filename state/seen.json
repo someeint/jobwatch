@@ -802,25 +802,41 @@
   }
  ],
  "health": {
+  "Adobe": {
+   "fails": 1,
+   "last_error": "rate-limited/blocked (HTTP 429) by adobe.wd5.myworkdayjobs.com"
+  },
   "Boeing": {
-   "fails": 8,
+   "fails": 9,
    "last_error": "rate-limited/blocked (HTTP 429) by boeing.wd1.myworkdayjobs.com"
   },
   "CrowdStrike": {
-   "fails": 1,
+   "fails": 2,
    "last_error": "rate-limited/blocked (HTTP 429) by crowdstrike.wd5.myworkdayjobs.com"
   },
   "LinkedIn": {
-   "fails": 55,
-   "last_error": "rate-limited/blocked (HTTP 429) by www.linkedin.com"
+   "fails": 56,
+   "last_error": "rate-limited/blocked (HTTP 429) by www.linkedin.com - only 20 jobs collected before the block"
+  },
+  "Microsoft": {
+   "fails": 1,
+   "last_error": "rate-limited/blocked (HTTP 429) by apply.careers.microsoft.com"
   },
   "Netflix": {
    "fails": 1,
    "last_error": "HTTP 403 from https://explore.jobs.netflix.net/api/pcsx/search"
   },
-  "T-Mobile": {
+  "Nordstrom": {
    "fails": 1,
+   "last_error": "rate-limited/blocked (HTTP 429) by nordstrom.wd501.myworkdayjobs.com"
+  },
+  "T-Mobile": {
+   "fails": 2,
    "last_error": "rate-limited/blocked (HTTP 429) by tmobile.wd1.myworkdayjobs.com"
+  },
+  "Zillow": {
+   "fails": 1,
+   "last_error": "rate-limited/blocked (HTTP 429) by zillow.wd5.myworkdayjobs.com"
   }
  },
  "initialized": true,
@@ -4196,6 +4212,7 @@
   "LinkedIn:4504416932": "2026-12-22T18:12:36.758291+00:00",
   "LinkedIn:4504433220": "2026-12-23T00:12:52.806897+00:00",
   "LinkedIn:4504638545": "2026-12-23T05:12:39.422789+00:00",
+  "LinkedIn:4504661045": "2026-12-23T10:12:39.696473+00:00",
   "LinkedIn:4504825783": "2026-12-22T04:12:20.913224+00:00",
   "LinkedIn:4504853621": "2026-12-22T04:12:20.913224+00:00",
   "LinkedIn:4504854961": "2026-12-21T20:12:41.441131+00:00",
