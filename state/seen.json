@@ -803,35 +803,31 @@
  ],
  "health": {
   "Adobe": {
-   "fails": 7,
+   "fails": 8,
    "last_error": "rate-limited/blocked (HTTP 429) by adobe.wd5.myworkdayjobs.com"
   },
   "Boeing": {
-   "fails": 1,
+   "fails": 2,
    "last_error": "rate-limited/blocked (HTTP 429) by boeing.wd1.myworkdayjobs.com"
   },
   "CrowdStrike": {
-   "fails": 18,
+   "fails": 19,
    "last_error": "rate-limited/blocked (HTTP 429) by crowdstrike.wd5.myworkdayjobs.com"
   },
   "LinkedIn": {
-   "fails": 72,
+   "fails": 73,
    "last_error": "rate-limited/blocked (HTTP 429) by www.linkedin.com - only 32 jobs collected before the block"
-  },
-  "Microsoft": {
-   "fails": 1,
-   "last_error": "rate-limited/blocked (HTTP 429) by apply.careers.microsoft.com"
   },
   "Netflix": {
    "fails": 1,
    "last_error": "HTTP 403 from https://explore.jobs.netflix.net/api/pcsx/search"
   },
   "T-Mobile": {
-   "fails": 5,
+   "fails": 6,
    "last_error": "rate-limited/blocked (HTTP 429) by tmobile.wd1.myworkdayjobs.com"
   },
   "Zillow": {
-   "fails": 17,
+   "fails": 18,
    "last_error": "rate-limited/blocked (HTTP 429) by zillow.wd5.myworkdayjobs.com"
   }
  },
@@ -1713,6 +1709,7 @@
   "Microsoft:1970393557072868": "2026-11-13T16:26:24.658224+00:00",
   "Microsoft:1970393557076086": "2026-12-03T19:22:27.375561+00:00",
   "Microsoft:1970393557136355": "2026-12-17T19:53:33.542915+00:00",
+  "Microsoft:1970393557147351": "2026-12-24T01:12:20.027356+00:00",
   "Salesforce:JR355677": "2026-09-19T18:31:08.637985+00:00",
   "Salesforce:JR357797": "2026-10-16T03:08:19.301249+00:00",
   "Salesforce:JR357805": "2026-10-16T03:08:19.301249+00:00",
@@ -2351,6 +2348,7 @@
   "Company boards (Ashby):notion-e4b7c4d5-9c71-4f82-bf32-0af60e1f2a9f": "2026-11-10T19:12:34.667575+00:00",
   "Company boards (Ashby):openai-022e1807-d356-43ec-9a8e-5d569cd74ae7": "2026-12-15T23:12:47.718557+00:00",
   "Company boards (Ashby):openai-033f4305-b6ba-4827-9463-46f736ebfb66": "2026-12-09T02:08:39.496018+00:00",
+  "Company boards (Ashby):openai-046e0795-a31d-4436-8cd2-e02b764e36b1": "2026-12-24T01:12:20.027356+00:00",
   "Company boards (Ashby):openai-071802bc-4af9-467b-8c64-b111db58eb12": "2026-12-22T00:12:22.781541+00:00",
   "Company boards (Ashby):openai-08e8d03a-df94-46af-8664-cd9aab1af445": "2026-11-19T23:08:49.947651+00:00",
   "Company boards (Ashby):openai-0c190360-7ba6-423d-94da-5ffa33e4ddf3": "2026-11-24T05:58:35.228423+00:00",
@@ -4319,6 +4317,7 @@
   "Microsoft:1970393557136829": "2026-12-15T16:12:16.951666+00:00",
   "Microsoft:1970393557138382": "2026-12-17T23:22:19.967665+00:00",
   "Microsoft:1970393557140511": "2026-12-23T20:12:26.430203+00:00",
+  "Microsoft:1970393557146913": "2026-12-24T01:12:20.027356+00:00",
   "Microsoft:1970393557150457": "2026-12-23T17:12:35.966193+00:00",
   "Nordstrom:R-872034": "2026-10-28T17:18:13.210720+00:00",
   "Nordstrom:R-889542": "2026-11-09T23:08:32.231102+00:00",
