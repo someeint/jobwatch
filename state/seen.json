@@ -803,31 +803,35 @@
  ],
  "health": {
   "Adobe": {
-   "fails": 9,
+   "fails": 10,
    "last_error": "rate-limited/blocked (HTTP 429) by adobe.wd5.myworkdayjobs.com"
   },
   "Boeing": {
-   "fails": 3,
+   "fails": 4,
    "last_error": "rate-limited/blocked (HTTP 429) by boeing.wd1.myworkdayjobs.com"
   },
   "CrowdStrike": {
-   "fails": 20,
+   "fails": 21,
    "last_error": "rate-limited/blocked (HTTP 429) by crowdstrike.wd5.myworkdayjobs.com"
   },
   "LinkedIn": {
-   "fails": 74,
-   "last_error": "rate-limited/blocked (HTTP 429) by www.linkedin.com"
+   "fails": 75,
+   "last_error": "rate-limited/blocked (HTTP 429) by www.linkedin.com - only 20 jobs collected before the block"
+  },
+  "Microsoft": {
+   "fails": 1,
+   "last_error": "rate-limited/blocked (HTTP 429) by apply.careers.microsoft.com"
   },
   "Netflix": {
    "fails": 1,
    "last_error": "HTTP 403 from https://explore.jobs.netflix.net/api/pcsx/search"
   },
   "T-Mobile": {
-   "fails": 7,
+   "fails": 8,
    "last_error": "rate-limited/blocked (HTTP 429) by tmobile.wd1.myworkdayjobs.com"
   },
   "Zillow": {
-   "fails": 19,
+   "fails": 20,
    "last_error": "rate-limited/blocked (HTTP 429) by zillow.wd5.myworkdayjobs.com"
   }
  },
@@ -4236,6 +4240,7 @@
   "LinkedIn:4505487987": "2026-12-23T21:12:33.148369+00:00",
   "LinkedIn:4505924850": "2026-12-23T21:12:33.148369+00:00",
   "LinkedIn:4505999390": "2026-12-23T21:12:33.148369+00:00",
+  "LinkedIn:4506108695": "2026-12-24T02:12:32.585054+00:00",
   "Microsoft:1970393556858332": "2026-10-27T20:47:12.496631+00:00",
   "Microsoft:1970393556943156": "2026-12-02T17:08:38.040854+00:00",
   "Microsoft:1970393556945411": "2026-11-03T22:27:00.143094+00:00",
@@ -4503,6 +4508,7 @@
   "Starbucks:481082338160": "2026-12-11T20:43:38.896854+00:00",
   "Starbucks:481082389734": "2026-12-22T19:12:39.569638+00:00",
   "Starbucks:481082442835": "2026-12-15T22:12:29.566437+00:00",
+  "Starbucks:481082666719": "2026-12-24T02:12:32.585054+00:00",
   "T-Mobile:REQ349332": "2026-10-27T16:19:05.095066+00:00",
   "T-Mobile:REQ362630": "2026-11-24T07:08:59.953724+00:00",
   "T-Mobile:REQ365679": "2026-10-30T18:08:58.806463+00:00",
