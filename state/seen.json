@@ -1,10 +1,6 @@
 {
  "alerts": [
   {
-   "s": 85,
-   "t": "2026-10-08T20:09:31.100923+00:00"
-  },
-  {
    "s": 80,
    "t": "2026-10-09T09:15:14.169769+00:00"
   },
@@ -799,39 +795,35 @@
   {
    "s": 80,
    "t": "2026-12-23T13:12:22.928000+00:00"
+  },
+  {
+   "s": 77,
+   "t": "2026-12-25T15:09:50.614000+00:00"
   }
  ],
  "health": {
   "Adobe": {
-   "fails": 3,
+   "fails": 4,
    "last_error": "rate-limited/blocked (HTTP 429) by adobe.wd5.myworkdayjobs.com"
   },
   "Boeing": {
-   "fails": 8,
+   "fails": 9,
    "last_error": "rate-limited/blocked (HTTP 429) by boeing.wd1.myworkdayjobs.com"
   },
-  "Indeed": {
-   "fails": 11,
-   "last_error": "relay data is 279.9h old (>6h) - Olia's computer/Claude app needs to be online for this to refresh"
+  "CrowdStrike": {
+   "fails": 1,
+   "last_error": "rate-limited/blocked (HTTP 429) by crowdstrike.wd5.myworkdayjobs.com"
   },
   "LinkedIn": {
-   "fails": 6,
+   "fails": 7,
    "last_error": "rate-limited/blocked (HTTP 429) by www.linkedin.com - only 20 jobs collected before the block"
-  },
-  "Microsoft": {
-   "fails": 2,
-   "last_error": "rate-limited/blocked (HTTP 429) by apply.careers.microsoft.com"
   },
   "Netflix": {
    "fails": 1,
    "last_error": "HTTP 403 from https://explore.jobs.netflix.net/api/pcsx/search"
   },
-  "T-Mobile": {
-   "fails": 8,
-   "last_error": "rate-limited/blocked (HTTP 429) by tmobile.wd1.myworkdayjobs.com"
-  },
   "Zillow": {
-   "fails": 20,
+   "fails": 21,
    "last_error": "rate-limited/blocked (HTTP 429) by zillow.wd5.myworkdayjobs.com"
   }
  },
@@ -1388,6 +1380,7 @@
   "Indeed:80f604afec14329b": "2026-10-13T05:08:50.999681+00:00",
   "Indeed:8cf86fc76048632c": "2026-12-19T00:12:36.882822+00:00",
   "Indeed:8f01f77367aff491": "2026-09-28T18:09:05.543892+00:00",
+  "Indeed:8fb0915d2e51e2a7": "2026-12-25T15:09:50.614000+00:00",
   "Indeed:93ecbd17b2fe665e": "2026-11-06T03:39:02.930091+00:00",
   "Indeed:968a77e3d7be357e": "2026-11-20T18:44:29.378076+00:00",
   "Indeed:a0d6dea6073eb12c": "2026-11-04T17:36:19.849810+00:00",
@@ -1855,6 +1848,7 @@
   "dc814e363b0910a1": "2026-12-21T21:12:33.631589+00:00",
   "dc8ff469746e708a": "2026-11-24T03:07:58.764320+00:00",
   "dd5185ea52ace73a": "2026-09-19T18:31:08.637985+00:00",
+  "de58c8fa89d3c98d": "2026-12-25T15:09:50.614000+00:00",
   "df0073c710db7e7d": "2026-11-02T17:37:48.740417+00:00",
   "df0a766e7a992f2d": "2026-10-09T18:09:19.538871+00:00",
   "df670e3a54e37d0b": "2026-10-05T18:12:29.272165+00:00",
