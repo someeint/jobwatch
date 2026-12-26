@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T23:15:00.946Z",
+  "generated_at": "2026-12-26T00:12:29+00:00",
   "note": "Populated by a Cowork task running a browser on Olia's computer (Indeed blocks GitHub's IPs). Do not hand-edit.",
   "jobs": [
     {
@@ -8,7 +8,7 @@
       "company": "Amazon.com Services LLC",
       "url": "https://www.indeed.com/viewjob?jk=8fb0915d2e51e2a7",
       "location": "Bellevue, WA 98006",
-      "snippet": "Experience owning program strategy, end to end delivery, and communicating results to senior leadership. 5+ years of program or project management experience.",
+      "snippet": "Develop business development strategies and evaluate internal and external partnership opportunities that enable new operating models and accelerate business…",
       "remote": false
     },
     {
@@ -53,7 +53,7 @@
       "company": "Microsoft",
       "url": "https://www.indeed.com/viewjob?jk=3e5bc56eb9ac9e9b",
       "location": "Redmond, WA 98052",
-      "snippet": "Hold both the program view and the people view, moving between a delivery plan and a sensitive talent conversation in the same day.",
+      "snippet": "Keep programs aligned to hiring goals and business strategy, maintaining a single source of truth for scope, milestones, owners, risks, and dependencies.",
       "remote": false
     },
     {
@@ -80,7 +80,7 @@
       "company": "Nintendo",
       "url": "https://www.indeed.com/viewjob?jk=9a8587b70e94a9cc",
       "location": "Redmond, WA",
-      "snippet": "Interfaces regularly with senior management to provide strategic and tactical advice on resource utilization, program/project planning, and execution.",
+      "snippet": "Responsible for day-to-day operational management of all activities and functions related to the project management program , including developing, implementing,…",
       "remote": false
     },
     {
@@ -89,7 +89,7 @@
       "company": "Amazon Kuiper Manufacturing Enterprises LLC",
       "url": "https://www.indeed.com/viewjob?jk=046f17fc0891afa8",
       "location": "Redmond, WA",
-      "snippet": "You will draft and refine program documents, prepare updates for senior leadership, and collaborate across teams to keep complex initiatives on track.",
+      "snippet": "Partner with engineering and business stakeholders to prioritize initiatives, align on trade-offs between time, effort, and features, and ensure architectural…",
       "remote": false
     },
     {
@@ -120,21 +120,21 @@
       "remote": false
     },
     {
+      "id": "caedd30fd2807c2f",
+      "title": "Program Director",
+      "company": "UG2 LLC",
+      "url": "https://www.indeed.com/viewjob?jk=caedd30fd2807c2f",
+      "location": "Seattle, WA 98113",
+      "snippet": "Suggest, select, negotiate, and manage contracts with vendors and service providers to ensure quality work and timely delivery.",
+      "remote": false
+    },
+    {
       "id": "39fe40bb308406ea",
       "title": "program manager, Global Concepts Environments & Special Projects",
       "company": "Starbucks",
       "url": "https://www.indeed.com/viewjob?jk=39fe40bb308406ea",
       "location": "Seattle, WA 98134",
       "snippet": "Starbucks also offers eligible partners participation in a 401(k) retirement plan with employer match, a discounted company stock program (S.I.P.), Starbucks…",
-      "remote": false
-    },
-    {
-      "id": "ae04f2c56d3a7c3b",
-      "title": "Sr. Engineering Program Manager, Apple Information Security",
-      "company": "Apple",
-      "url": "https://www.indeed.com/viewjob?jk=ae04f2c56d3a7c3b",
-      "location": "Seattle, WA 98105",
-      "snippet": "Strong communication, writing, and presentation skills across audiences ranging from individual engineers to senior executives.",
       "remote": false
     },
     {
@@ -179,7 +179,7 @@
       "company": "DFX Technical Services",
       "url": "https://www.indeed.com/viewjob?jk=8be614710c0565bd",
       "location": "United States",
-      "snippet": "This role is critical to ensuring operational excellence, safety compliance, and profitability while driving customer satisfaction and business growth.",
+      "snippet": "Pursue new business opportunities and maintain existing client relationships. This role is critical to ensuring operational excellence, safety compliance, and…",
       "remote": false
     },
     {
@@ -233,7 +233,7 @@
       "company": "4Legz LLC",
       "url": "https://www.indeed.com/viewjob?jk=b4a6cc3d858c8c99",
       "location": "Washington State",
-      "snippet": "Job Type:* Contract – Independent Sales Representative. Coffee chains and drive-through coffee stands. Identify, pursue and secure new wholesale accounts.",
+      "snippet": "Established business relationships and professional networks preferred. Generate repeat business and identify opportunities to increase sales.",
       "remote": false
     },
     {
@@ -246,21 +246,21 @@
       "remote": false
     },
     {
-      "id": "dd4cedae49b9d3af",
-      "title": "Superintendent, Interiors Night Shift",
-      "company": "Abbott Construction",
-      "url": "https://www.indeed.com/viewjob?jk=dd4cedae49b9d3af",
-      "location": "Seattle, WA 98134",
-      "snippet": "The Special Projects Superintendent manages field operations, site logistics, and planning for special projects within Abbott's Commercial Interiors group.",
-      "remote": false
-    },
-    {
       "id": "d9a80cedb7d778f4",
       "title": "Customer Account Representative (Portuguese)",
       "company": "IDD Aerospace - Safran Group",
       "url": "https://www.indeed.com/viewjob?jk=d9a80cedb7d778f4",
       "location": "Redmond, WA 98052",
       "snippet": "Work with Production Planners to confirm delivery to customer need date. Reports to: Manager of Customer Service. Proposal, contract experience a plus.",
+      "remote": false
+    },
+    {
+      "id": "dd4cedae49b9d3af",
+      "title": "Superintendent, Interiors Night Shift",
+      "company": "Abbott Construction",
+      "url": "https://www.indeed.com/viewjob?jk=dd4cedae49b9d3af",
+      "location": "Seattle, WA 98134",
+      "snippet": "The Special Projects Superintendent manages field operations, site logistics, and planning for special projects within Abbott's Commercial Interiors group.",
       "remote": false
     },
     {
@@ -279,6 +279,15 @@
       "url": "https://www.indeed.com/viewjob?jk=18da4c30efcf900f",
       "location": "Lynnwood, WA 98037",
       "snippet": "The Assistant Manager is responsible for the daily operations of the restaurant. They ensure compliance and company standards are maintained, as well as direct…",
+      "remote": false
+    },
+    {
+      "id": "06b673c48d1fd46e",
+      "title": "Operations Manager",
+      "company": "VELIT Cooling & Heating",
+      "url": "https://www.indeed.com/viewjob?jk=06b673c48d1fd46e",
+      "location": "Renton, WA 98057",
+      "snippet": "What We're Looking For - 3+ years of hands-on experience in warehouse operations , hardware/electronics operations , or supply chain management.",
       "remote": false
     },
     {
@@ -306,15 +315,6 @@
       "url": "https://www.indeed.com/viewjob?jk=f04571a721fdff9b",
       "location": "Redmond, WA 98052",
       "snippet": "The Senior Business Manager will own TTG's core business operations , including budget and rhythm of business (ROB), anticipate issues, and drive work from…",
-      "remote": false
-    },
-    {
-      "id": "9cf62a8a175f7a40",
-      "title": "Anderson School Pub Assistant Assistant Manager",
-      "company": "MCMENAMINS ANDERSON SCHOOL",
-      "url": "https://www.indeed.com/viewjob?jk=9cf62a8a175f7a40",
-      "location": "Bothell, WA 98011",
-      "snippet": "The primary responsibility of AAM is assist in all pub operations under the guidance and direction of the Pub Manager.",
       "remote": false
     },
     {
@@ -377,7 +377,7 @@
       "company": "Meta",
       "url": "https://www.indeed.com/viewjob?jk=18f0b815c910a1a5",
       "location": "Bellevue, WA 98005",
-      "snippet": "Meta is seeking an experienced technical and product leader to oversee procurement operations and source-to-pay capabilities for Meta's global infrastructure.",
+      "snippet": "Experience building or scaling capacity planning tooling, automation, or data pipelines to support large hardware portfolios.",
       "remote": false
     },
     {
@@ -390,12 +390,12 @@
       "remote": false
     },
     {
-      "id": "b100dfa016a7da56",
-      "title": "Director, Operational Excellence",
-      "company": "Blink Health",
-      "url": "https://www.indeed.com/viewjob?jk=b100dfa016a7da56",
-      "location": "Seattle, WA",
-      "snippet": "AI fluent: you use AI in your daily workflows and have implemented it to improve operations at scale. Partner with Product & Engineering to automate and scale…",
+      "id": "9cf62a8a175f7a40",
+      "title": "Anderson School Pub Assistant Assistant Manager",
+      "company": "MCMENAMINS ANDERSON SCHOOL",
+      "url": "https://www.indeed.com/viewjob?jk=9cf62a8a175f7a40",
+      "location": "Bothell, WA 98011",
+      "snippet": "The primary responsibility of AAM is assist in all pub operations under the guidance and direction of the Pub Manager.",
       "remote": false
     },
     {
@@ -525,6 +525,33 @@
       "remote": false
     },
     {
+      "id": "1975e5af8b6ed113",
+      "title": "Board Certified Behavior Analyst (BCBA) School-Based ! LBA/LABA/BCBA/BCaBA",
+      "company": "Emerald Learning Center",
+      "url": "https://www.indeed.com/viewjob?jk=1975e5af8b6ed113",
+      "location": "Tacoma, WA",
+      "snippet": "Write behavior support plans (BSPs) and behavior management goals for students in our school program; Our team utilizes progressive, trauma-informed ABA; we…",
+      "remote": false
+    },
+    {
+      "id": "aea818920f4f6f71",
+      "title": "Board Certified Behavior Analyst (BCBA) School-Based $5,000 Sign-On Bonus!!!",
+      "company": "Emerald Learning Center",
+      "url": "https://www.indeed.com/viewjob?jk=aea818920f4f6f71",
+      "location": "Seattle, WA 98101",
+      "snippet": "Write behavior support plans (BSPs) and behavior management goals for students in our school program. Our team utilizes progressive, trauma-informed ABA (PFA…",
+      "remote": false
+    },
+    {
+      "id": "b9b454bc808db150",
+      "title": "RN / Trauma Program Manager - Emergency Department - UW Medical Center-Northwest",
+      "company": "University of Washington",
+      "url": "https://www.indeed.com/viewjob?jk=b9b454bc808db150",
+      "location": "Seattle, WA",
+      "snippet": "Meets the quality and process improvement program requirements to maintain our Level IV Trauma Center designation. Monday-Friday only (no weekends).",
+      "remote": false
+    },
+    {
       "id": "b8cc1547ad1beb15",
       "title": "Manager, Proposals and Growth Operations",
       "company": "TransWest Mobility",
@@ -534,21 +561,12 @@
       "remote": false
     },
     {
-      "id": "686d489ed2238571",
-      "title": "ESIT Director (Early Supports Birth to 3)",
-      "company": "Encompass",
-      "url": "https://www.indeed.com/viewjob?jk=686d489ed2238571",
-      "location": "Snoqualmie, WA 98065",
-      "snippet": "Develop and oversee program budgets. Develop and implement program goals aligned with organizational priorities. Hours: 40 hours per week, 51 weeks per year.",
-      "remote": false
-    },
-    {
-      "id": "07a3eae93c4a6159",
-      "title": "Program Manager",
-      "company": "Arts Corps",
-      "url": "https://www.indeed.com/viewjob?jk=07a3eae93c4a6159",
-      "location": "Seattle, WA 98106",
-      "snippet": "Manage assigned program budgets, including supplies, snacks, and program celebrations. Compile quarterly program evaluation reports. 11 paid holidays per year.",
+      "id": "c368cd09ba6bce52",
+      "title": "Bilingual Program Manager (Spanish/English)",
+      "company": "Para Los Niños de Highline",
+      "url": "https://www.indeed.com/viewjob?jk=c368cd09ba6bce52",
+      "location": "Burien, WA 98166",
+      "snippet": "Prepare and submit timely program reports and year-end program summaries. Ensure program staff understand their responsibilities, program objectives, and…",
       "remote": false
     }
   ]
