@@ -803,23 +803,19 @@
  ],
  "health": {
   "Adobe": {
-   "fails": 9,
+   "fails": 10,
    "last_error": "rate-limited/blocked (HTTP 429) by adobe.wd5.myworkdayjobs.com"
   },
   "Boeing": {
-   "fails": 14,
+   "fails": 15,
    "last_error": "rate-limited/blocked (HTTP 429) by boeing.wd1.myworkdayjobs.com"
   },
   "CrowdStrike": {
-   "fails": 6,
+   "fails": 7,
    "last_error": "rate-limited/blocked (HTTP 429) by crowdstrike.wd5.myworkdayjobs.com"
   },
-  "Indeed": {
-   "fails": 5,
-   "last_error": "relay data is 11.0h old (>6h) - Olia's computer/Claude app needs to be online for this to refresh"
-  },
   "LinkedIn": {
-   "fails": 12,
+   "fails": 13,
    "last_error": "rate-limited/blocked (HTTP 429) by www.linkedin.com"
   },
   "Netflix": {
@@ -827,11 +823,11 @@
    "last_error": "HTTP 403 from https://explore.jobs.netflix.net/api/pcsx/search"
   },
   "T-Mobile": {
-   "fails": 3,
+   "fails": 4,
    "last_error": "rate-limited/blocked (HTTP 429) by tmobile.wd1.myworkdayjobs.com"
   },
   "Zillow": {
-   "fails": 3,
+   "fails": 4,
    "last_error": "rate-limited/blocked (HTTP 429) by zillow.wd5.myworkdayjobs.com"
   }
  },
@@ -1983,8 +1979,6 @@
   "Amazon:10585885": "2026-11-11T00:08:50.153493+00:00",
   "Amazon:10589022": "2026-10-27T16:19:05.095066+00:00",
   "Amazon:10589085": "2026-11-23T16:40:29.113176+00:00",
-  "Amazon:10589413": "2026-10-26T23:55:33.488420+00:00",
-  "Amazon:10589414": "2026-10-26T23:55:33.488420+00:00",
   "Amazon:10589526": "2026-10-27T04:31:39.699886+00:00",
   "Amazon:10589739": "2026-10-27T16:19:05.095066+00:00",
   "Amazon:10589748": "2026-10-27T16:19:05.095066+00:00",
@@ -3012,7 +3006,6 @@
   "Company boards (Greenhouse):stripe-8499999": "2026-12-21T16:40:31.849796+00:00",
   "Company boards (Greenhouse):stripe-8506653": "2026-12-22T22:47:26.104250+00:00",
   "Company boards (Greenhouse):toast-8306681": "2026-11-12T01:15:33.749358+00:00",
-  "Company boards (Greenhouse):toast-8306683": "2026-10-26T23:55:33.488420+00:00",
   "Company boards (Greenhouse):toast-8326864": "2026-11-02T10:04:11.045846+00:00",
   "Company boards (Greenhouse):toast-8327113": "2026-11-04T21:08:27.418133+00:00",
   "Company boards (Greenhouse):toast-8392824": "2026-11-20T15:10:21.360479+00:00",
@@ -4253,7 +4246,6 @@
   "Microsoft:1970393557045937": "2026-10-28T21:09:01.520939+00:00",
   "Microsoft:1970393557046215": "2026-11-06T16:12:37.062790+00:00",
   "Microsoft:1970393557046310": "2026-11-04T20:10:13.259905+00:00",
-  "Microsoft:1970393557046320": "2026-10-26T23:55:33.488420+00:00",
   "Microsoft:1970393557046335": "2026-11-03T22:27:00.143094+00:00",
   "Microsoft:1970393557046371": "2026-11-03T02:26:16.054939+00:00",
   "Microsoft:1970393557047514": "2026-11-17T21:08:50.794615+00:00",
