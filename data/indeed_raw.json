@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T00:12:29+00:00",
+  "generated_at": "2026-12-26T01:12:05+00:00",
   "note": "Populated by a Cowork task running a browser on Olia's computer (Indeed blocks GitHub's IPs). Do not hand-edit.",
   "jobs": [
     {
@@ -8,7 +8,7 @@
       "company": "Amazon.com Services LLC",
       "url": "https://www.indeed.com/viewjob?jk=8fb0915d2e51e2a7",
       "location": "Bellevue, WA 98006",
-      "snippet": "Develop business development strategies and evaluate internal and external partnership opportunities that enable new operating models and accelerate business…",
+      "snippet": "Experience owning program strategy, end to end delivery, and communicating results to senior leadership. 5+ years of program or project management experience.",
       "remote": false
     },
     {
@@ -53,7 +53,7 @@
       "company": "Microsoft",
       "url": "https://www.indeed.com/viewjob?jk=3e5bc56eb9ac9e9b",
       "location": "Redmond, WA 98052",
-      "snippet": "Keep programs aligned to hiring goals and business strategy, maintaining a single source of truth for scope, milestones, owners, risks, and dependencies.",
+      "snippet": "Hold both the program view and the people view, moving between a delivery plan and a sensitive talent conversation in the same day.",
       "remote": false
     },
     {
@@ -66,30 +66,12 @@
       "remote": false
     },
     {
-      "id": "1281448c4dea8eea",
-      "title": "Senior Program Coordinator",
-      "company": "KBC Advisors LLC",
-      "url": "https://www.indeed.com/viewjob?jk=1281448c4dea8eea",
-      "location": "Bellevue, WA 98004",
-      "snippet": "Work closely with the client's internal Standards and Solutions team, including other program managers, to carry out system improvement projects and ensure…",
-      "remote": false
-    },
-    {
-      "id": "9a8587b70e94a9cc",
-      "title": "Sr Manager, Gaming Platforms & Services",
-      "company": "Nintendo",
-      "url": "https://www.indeed.com/viewjob?jk=9a8587b70e94a9cc",
-      "location": "Redmond, WA",
-      "snippet": "Responsible for day-to-day operational management of all activities and functions related to the project management program , including developing, implementing,…",
-      "remote": false
-    },
-    {
       "id": "046f17fc0891afa8",
       "title": "Senior Technical Program Manager, Network Operations",
       "company": "Amazon Kuiper Manufacturing Enterprises LLC",
       "url": "https://www.indeed.com/viewjob?jk=046f17fc0891afa8",
       "location": "Redmond, WA",
-      "snippet": "Partner with engineering and business stakeholders to prioritize initiatives, align on trade-offs between time, effort, and features, and ensure architectural…",
+      "snippet": "You will draft and refine program documents, prepare updates for senior leadership, and collaborate across teams to keep complex initiatives on track.",
       "remote": false
     },
     {
@@ -120,21 +102,39 @@
       "remote": false
     },
     {
-      "id": "caedd30fd2807c2f",
-      "title": "Program Director",
-      "company": "UG2 LLC",
-      "url": "https://www.indeed.com/viewjob?jk=caedd30fd2807c2f",
-      "location": "Seattle, WA 98113",
-      "snippet": "Suggest, select, negotiate, and manage contracts with vendors and service providers to ensure quality work and timely delivery.",
-      "remote": false
-    },
-    {
       "id": "39fe40bb308406ea",
       "title": "program manager, Global Concepts Environments & Special Projects",
       "company": "Starbucks",
       "url": "https://www.indeed.com/viewjob?jk=39fe40bb308406ea",
       "location": "Seattle, WA 98134",
       "snippet": "Starbucks also offers eligible partners participation in a 401(k) retirement plan with employer match, a discounted company stock program (S.I.P.), Starbucks…",
+      "remote": false
+    },
+    {
+      "id": "ae04f2c56d3a7c3b",
+      "title": "Sr. Engineering Program Manager, Apple Information Security",
+      "company": "Apple",
+      "url": "https://www.indeed.com/viewjob?jk=ae04f2c56d3a7c3b",
+      "location": "Seattle, WA 98105",
+      "snippet": "Strong communication, writing, and presentation skills across audiences ranging from individual engineers to senior executives.",
+      "remote": false
+    },
+    {
+      "id": "14064f7e7a2c6cb9",
+      "title": "IT Portfolio Manager",
+      "company": "Sound Transit",
+      "url": "https://www.indeed.com/viewjob?jk=14064f7e7a2c6cb9",
+      "location": "Seattle, WA 98104",
+      "snippet": "Experience with portfolio/program tools (e.g., ServiceNow SPM). Strong expertise in program and project management practices (PMBOK-aligned).",
+      "remote": false
+    },
+    {
+      "id": "50120706cdeb9aab",
+      "title": "Project Manager I - Gas/Electric",
+      "company": "Puget Sound Energy",
+      "url": "https://www.indeed.com/viewjob?jk=50120706cdeb9aab",
+      "location": "Kent, WA 98032",
+      "snippet": "Reports on project and program progress as directed. Facilitates communication between service providers and internal customers, which may include technical…",
       "remote": false
     },
     {
@@ -156,15 +156,6 @@
       "remote": false
     },
     {
-      "id": "d423e922ebfcaa6b",
-      "title": "Program Manager",
-      "company": "Crystal Mountain",
-      "url": "https://www.indeed.com/viewjob?jk=d423e922ebfcaa6b",
-      "location": "Enumclaw, WA 98022",
-      "snippet": "Executive Branch Cadence & Project Management: Drive the initiatives, strategic objectives and key results and agendas and progress of the weekly program…",
-      "remote": false
-    },
-    {
       "id": "8354f7b400b879c1",
       "title": "Project Manager - UCRT",
       "company": "DESC",
@@ -179,7 +170,7 @@
       "company": "DFX Technical Services",
       "url": "https://www.indeed.com/viewjob?jk=8be614710c0565bd",
       "location": "United States",
-      "snippet": "Pursue new business opportunities and maintain existing client relationships. This role is critical to ensuring operational excellence, safety compliance, and…",
+      "snippet": "This role is critical to ensuring operational excellence, safety compliance, and profitability while driving customer satisfaction and business growth.",
       "remote": false
     },
     {
@@ -198,6 +189,24 @@
       "url": "https://www.indeed.com/viewjob?jk=b20e339f24335219",
       "location": "Seattle, WA",
       "snippet": "Monitor event and program timelines, follow up on assigned tasks, identify logistical issues, and recommend alternatives to support program goals.",
+      "remote": false
+    },
+    {
+      "id": "d423e922ebfcaa6b",
+      "title": "Program Manager",
+      "company": "Crystal Mountain",
+      "url": "https://www.indeed.com/viewjob?jk=d423e922ebfcaa6b",
+      "location": "Enumclaw, WA 98022",
+      "snippet": "Executive Branch Cadence & Project Management: Drive the initiatives, strategic objectives and key results and agendas and progress of the weekly program…",
+      "remote": false
+    },
+    {
+      "id": "bf034598b7be2c7d",
+      "title": "CCC Project Manager I",
+      "company": "Seattle Children's Hospital",
+      "url": "https://www.indeed.com/viewjob?jk=bf034598b7be2c7d",
+      "location": "Seattle, WA 98109",
+      "snippet": "The Project Manager I works with the leadership of the Childhood Communication Center (CCC) to plan and execute assigned projects and ongoing work that fulfill…",
       "remote": false
     },
     {
@@ -233,7 +242,7 @@
       "company": "4Legz LLC",
       "url": "https://www.indeed.com/viewjob?jk=b4a6cc3d858c8c99",
       "location": "Washington State",
-      "snippet": "Established business relationships and professional networks preferred. Generate repeat business and identify opportunities to increase sales.",
+      "snippet": "Job Type:* Contract – Independent Sales Representative. Coffee chains and drive-through coffee stands. Identify, pursue and secure new wholesale accounts.",
       "remote": false
     },
     {
@@ -243,15 +252,6 @@
       "url": "https://www.indeed.com/viewjob?jk=50f25b18ca6ee489",
       "location": "Redmond, WA 98052",
       "snippet": "It blends the highest level of exceptional skill and knowledge of best practices for both construction and organic maintenance of landscapes.",
-      "remote": false
-    },
-    {
-      "id": "d9a80cedb7d778f4",
-      "title": "Customer Account Representative (Portuguese)",
-      "company": "IDD Aerospace - Safran Group",
-      "url": "https://www.indeed.com/viewjob?jk=d9a80cedb7d778f4",
-      "location": "Redmond, WA 98052",
-      "snippet": "Work with Production Planners to confirm delivery to customer need date. Reports to: Manager of Customer Service. Proposal, contract experience a plus.",
       "remote": false
     },
     {
@@ -282,12 +282,30 @@
       "remote": false
     },
     {
+      "id": "8d909c28d9b05440",
+      "title": "Senior Manager, Customer Support",
+      "company": "Crusoe",
+      "url": "https://www.indeed.com/viewjob?jk=8d909c28d9b05440",
+      "location": "Seattle, WA",
+      "snippet": "You are invited to join and lead the Crusoe Customer Support Team full of highly talented, driven team members who care deeply about the success of our…",
+      "remote": false
+    },
+    {
       "id": "06b673c48d1fd46e",
       "title": "Operations Manager",
       "company": "VELIT Cooling & Heating",
       "url": "https://www.indeed.com/viewjob?jk=06b673c48d1fd46e",
       "location": "Renton, WA 98057",
       "snippet": "What We're Looking For - 3+ years of hands-on experience in warehouse operations , hardware/electronics operations , or supply chain management.",
+      "remote": false
+    },
+    {
+      "id": "48f280bd55910fbe",
+      "title": "Senior Director, Business Development",
+      "company": "Housing Connector",
+      "url": "https://www.indeed.com/viewjob?jk=48f280bd55910fbe",
+      "location": "Seattle, WA 98101",
+      "snippet": "Housing Connector is a tech-powered nonprofit that increases access to housing for individuals most in need. Every year Housing Connector generates millions of…",
       "remote": false
     },
     {
@@ -305,7 +323,7 @@
       "company": "Activ8 Recruitment & Solutions",
       "url": "https://www.indeed.com/viewjob?jk=e424bf842cc2576d",
       "location": "Tacoma, WA",
-      "snippet": "An international material distributor company in Tacoma, WA area is looking for candidates for their administrative assistant/receptionist position who has…",
+      "snippet": "You will spend your first several months to focus mainly on business administrative work and front desk task. Once you get used to your regular responsibilities…",
       "remote": false
     },
     {
@@ -318,15 +336,6 @@
       "remote": false
     },
     {
-      "id": "8cd793805875b36c",
-      "title": "Vice President - ESI",
-      "company": "ESI Solutions",
-      "url": "https://www.indeed.com/viewjob?jk=8cd793805875b36c",
-      "location": "Seattle, WA 98104",
-      "snippet": "Experience leading strategic customer relationships and profitable business growth. Experience supporting acquisitions, integrations, and strategic business…",
-      "remote": false
-    },
-    {
       "id": "c6e16048a6c88870",
       "title": "Vice President of Operations",
       "company": "PrideStaff SW Seattle",
@@ -336,21 +345,12 @@
       "remote": false
     },
     {
-      "id": "3260ffb349b52420",
-      "title": "Medical Office Administrator",
-      "company": "Advanced TMJ Maxillofacial Pain & Sleep Center",
-      "url": "https://www.indeed.com/viewjob?jk=3260ffb349b52420",
-      "location": "Seattle, WA 98101",
-      "snippet": "You'll be primarily involved in bringing in more business. We have a dedicated scheduler but coordinating treatments, billing and outreach (business expansion)…",
-      "remote": false
-    },
-    {
       "id": "5cf7881b3f458739",
       "title": "Regional Manager of Operations",
       "company": "Wilderness Dental Care",
       "url": "https://www.indeed.com/viewjob?jk=5cf7881b3f458739",
       "location": "Maple Valley, WA 98038",
-      "snippet": "Serve as a business partner to the supported Doctors, ensuring the offices deliver unparalleled support and service to both Doctor and patients.",
+      "snippet": "As a Regional Manager of Operations , you'll be a valued business partner. Continuing education to provide you the opportunity to develop your full potential and…",
       "remote": false
     },
     {
@@ -359,7 +359,7 @@
       "company": "CVS Health",
       "url": "https://www.indeed.com/viewjob?jk=2eed89b48ec0c043",
       "location": "Seattle, WA 98164",
-      "snippet": "Experience as a retail manager or supervisor. The Operations Manager is a member of the Store Management team, and as such, fulfills the company purpose of…",
+      "snippet": "Experience as a retail manager or supervisor. We're reimagining health care, making it more affordable, accessible, and connected.",
       "remote": false
     },
     {
@@ -368,7 +368,7 @@
       "company": "Deloitte",
       "url": "https://www.indeed.com/viewjob?jk=ba0ac077157b7458",
       "location": "Seattle, WA",
-      "snippet": "10+ years of experience leading technology transformation, business process outsourcing (BPO), or business process as a service (BPaaS) programs.",
+      "snippet": "Lead technology-enabled transformation programs focused on business process outsourcing, business process as a service, and managed services solutions.",
       "remote": false
     },
     {
@@ -377,7 +377,7 @@
       "company": "Meta",
       "url": "https://www.indeed.com/viewjob?jk=18f0b815c910a1a5",
       "location": "Bellevue, WA 98005",
-      "snippet": "Experience building or scaling capacity planning tooling, automation, or data pipelines to support large hardware portfolios.",
+      "snippet": "Meta is seeking an experienced technical and product leader to oversee procurement operations and source-to-pay capabilities for Meta's global infrastructure.",
       "remote": false
     },
     {
@@ -386,7 +386,7 @@
       "company": "McKinstry",
       "url": "https://www.indeed.com/viewjob?jk=7b39dfb4d58d6ac1",
       "location": "Seattle, WA 98101",
-      "snippet": "The Business Unit Manager is responsible for all business unit operations and financial outcomes. Define business unit sales policies.",
+      "snippet": "The Business Unit Manager is responsible for all business unit operations and financial outcomes. Define business unit sales policies. Does that sound like you?",
       "remote": false
     },
     {
@@ -395,7 +395,7 @@
       "company": "MCMENAMINS ANDERSON SCHOOL",
       "url": "https://www.indeed.com/viewjob?jk=9cf62a8a175f7a40",
       "location": "Bothell, WA 98011",
-      "snippet": "The primary responsibility of AAM is assist in all pub operations under the guidance and direction of the Pub Manager.",
+      "snippet": "The primary responsibility of AAM is assist in all pub operations under the guidance and direction of the Pub Manager. Belief in a work life balance.",
       "remote": false
     },
     {
@@ -405,15 +405,6 @@
       "url": "https://www.indeed.com/viewjob?jk=39836b08ae3c5d4e",
       "location": "Bellevue, WA",
       "snippet": "Experience managing proposals or RFP responses for utility or public-sector customers. Identify, track, and coordinate engagement with potential vendor partners…",
-      "remote": false
-    },
-    {
-      "id": "a7802a4935912f00",
-      "title": "Purchasing Coordinator",
-      "company": "Kent Outdoors",
-      "url": "https://www.indeed.com/viewjob?jk=a7802a4935912f00",
-      "location": "Bellevue, WA",
-      "snippet": "BA or BS in Supply Chain, Business, Operations, or a related field preferred, or equivalent education and experience. Item data, costing and pricing.",
       "remote": false
     },
     {
@@ -507,12 +498,12 @@
       "remote": false
     },
     {
-      "id": "5b08e0de3b1360da",
-      "title": "Sr. Business Development and Partnerships Lead, Amazon Shipping, Amazon Shipping",
-      "company": "Amazon.com LLC",
-      "url": "https://www.indeed.com/viewjob?jk=5b08e0de3b1360da",
+      "id": "a7802a4935912f00",
+      "title": "Purchasing Coordinator",
+      "company": "Kent Outdoors",
+      "url": "https://www.indeed.com/viewjob?jk=a7802a4935912f00",
       "location": "Bellevue, WA",
-      "snippet": "5+ years of professional or military experience. Execution of new partnerships from contracting through launch. Experience in transportation and supply chain.",
+      "snippet": "BA or BS in Supply Chain, Business, Operations, or a related field preferred, or equivalent education and experience. Item data, costing and pricing.",
       "remote": false
     },
     {
@@ -522,24 +513,6 @@
       "url": "https://www.indeed.com/viewjob?jk=657b15c96ec9aa9d",
       "location": "Seattle, WA",
       "snippet": "Establishing PM independence and beginning to lead workplan development with minimal oversight. We're looking for an Associate Project Manager ready to take on…",
-      "remote": false
-    },
-    {
-      "id": "1975e5af8b6ed113",
-      "title": "Board Certified Behavior Analyst (BCBA) School-Based ! LBA/LABA/BCBA/BCaBA",
-      "company": "Emerald Learning Center",
-      "url": "https://www.indeed.com/viewjob?jk=1975e5af8b6ed113",
-      "location": "Tacoma, WA",
-      "snippet": "Write behavior support plans (BSPs) and behavior management goals for students in our school program; Our team utilizes progressive, trauma-informed ABA; we…",
-      "remote": false
-    },
-    {
-      "id": "aea818920f4f6f71",
-      "title": "Board Certified Behavior Analyst (BCBA) School-Based $5,000 Sign-On Bonus!!!",
-      "company": "Emerald Learning Center",
-      "url": "https://www.indeed.com/viewjob?jk=aea818920f4f6f71",
-      "location": "Seattle, WA 98101",
-      "snippet": "Write behavior support plans (BSPs) and behavior management goals for students in our school program. Our team utilizes progressive, trauma-informed ABA (PFA…",
       "remote": false
     },
     {
