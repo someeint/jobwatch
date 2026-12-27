@@ -803,43 +803,39 @@
  ],
  "health": {
   "Adobe": {
-   "fails": 9,
+   "fails": 10,
    "last_error": "rate-limited/blocked (HTTP 429) by adobe.wd5.myworkdayjobs.com"
   },
   "Boeing": {
-   "fails": 19,
+   "fails": 20,
    "last_error": "rate-limited/blocked (HTTP 429) by boeing.wd1.myworkdayjobs.com"
   },
   "CrowdStrike": {
-   "fails": 18,
+   "fails": 19,
    "last_error": "rate-limited/blocked (HTTP 429) by crowdstrike.wd5.myworkdayjobs.com"
   },
   "Indeed": {
-   "fails": 4,
-   "last_error": "relay data is 22.7h old (>6h) - Olia's computer/Claude app needs to be online for this to refresh"
+   "fails": 5,
+   "last_error": "relay data is 23.7h old (>6h) - Olia's computer/Claude app needs to be online for this to refresh"
   },
   "LinkedIn": {
-   "fails": 37,
-   "last_error": "rate-limited/blocked (HTTP 429) by www.linkedin.com - only 20 jobs collected before the block"
+   "fails": 38,
+   "last_error": "rate-limited/blocked (HTTP 429) by www.linkedin.com - only 91 jobs collected before the block"
   },
   "Microsoft": {
-   "fails": 8,
+   "fails": 9,
    "last_error": "rate-limited/blocked (HTTP 429) by apply.careers.microsoft.com"
   },
   "Netflix": {
    "fails": 1,
    "last_error": "HTTP 403 from https://explore.jobs.netflix.net/api/pcsx/search"
   },
-  "Nordstrom": {
-   "fails": 1,
-   "last_error": "rate-limited/blocked (HTTP 429) by nordstrom.wd501.myworkdayjobs.com"
-  },
   "T-Mobile": {
-   "fails": 9,
+   "fails": 10,
    "last_error": "rate-limited/blocked (HTTP 429) by tmobile.wd1.myworkdayjobs.com"
   },
   "Zillow": {
-   "fails": 23,
+   "fails": 24,
    "last_error": "rate-limited/blocked (HTTP 429) by zillow.wd5.myworkdayjobs.com"
   }
  },
@@ -1989,8 +1985,6 @@
   "Amazon:10585885": "2026-11-11T00:08:50.153493+00:00",
   "Amazon:10589085": "2026-11-23T16:40:29.113176+00:00",
   "Amazon:10589887": "2026-11-05T22:08:26.613248+00:00",
-  "Amazon:10591871": "2026-10-28T23:42:01.229138+00:00",
-  "Amazon:10591889": "2026-10-28T23:42:01.229138+00:00",
   "Amazon:10591989": "2026-10-29T03:36:58.220144+00:00",
   "Amazon:10592015": "2026-10-29T07:13:02.030150+00:00",
   "Amazon:10592223": "2026-10-29T17:11:38.734301+00:00",
@@ -2620,7 +2614,6 @@
   "Company boards (Greenhouse):brex-8997961002": "2026-12-22T22:12:45.373450+00:00",
   "Company boards (Greenhouse):brex-8999214002": "2026-12-23T20:12:26.430203+00:00",
   "Company boards (Greenhouse):brex-8999222002": "2026-12-23T20:12:26.430203+00:00",
-  "Company boards (Greenhouse):carta-8032568003": "2026-10-28T23:42:01.229138+00:00",
   "Company boards (Greenhouse):carta-8203811003": "2026-11-13T23:09:27.753888+00:00",
   "Company boards (Greenhouse):carta-8239269003": "2026-12-19T00:12:36.882822+00:00",
   "Company boards (Greenhouse):chime-8904561002": "2026-11-18T19:09:13.450380+00:00",
@@ -2745,7 +2738,6 @@
   "Company boards (Greenhouse):elastic-8507443": "2026-12-21T22:12:29.265767+00:00",
   "Company boards (Greenhouse):elastic-8507445": "2026-12-21T22:12:29.265767+00:00",
   "Company boards (Greenhouse):elastic-8507448": "2026-12-21T22:12:29.265767+00:00",
-  "Company boards (Greenhouse):figma-6235320004": "2026-10-28T23:42:01.229138+00:00",
   "Company boards (Greenhouse):figma-6261622004": "2026-11-17T19:09:06.477742+00:00",
   "Company boards (Greenhouse):figma-6276865004": "2026-12-03T21:12:50.673699+00:00",
   "Company boards (Greenhouse):figma-6286031004": "2026-12-15T14:12:24.533461+00:00",
@@ -3065,7 +3057,6 @@
   "Indeed:6e5529d10cc62475": "2026-12-23T09:38:04.887642+00:00",
   "Indeed:71dc1f6aff269513": "2026-12-15T16:12:16.951666+00:00",
   "Indeed:722a426d58501e0f": "2026-11-25T07:09:29.530907+00:00",
-  "Indeed:73d44596a2695dac": "2026-10-28T23:42:01.229138+00:00",
   "Indeed:75da492e0f246f8a": "2026-12-18T07:12:35.315023+00:00",
   "Indeed:7cfeb06d3999f8c2": "2026-11-19T21:51:24.998089+00:00",
   "Indeed:7d00f50f33a0a855": "2026-12-18T07:12:35.315023+00:00",
@@ -3249,7 +3240,6 @@
   "LinkedIn:4482564453": "2026-10-29T19:10:19.617572+00:00",
   "LinkedIn:4482565438": "2026-10-29T17:11:38.734301+00:00",
   "LinkedIn:4482565474": "2026-10-29T04:09:10.588171+00:00",
-  "LinkedIn:4482567417": "2026-10-28T23:42:01.229138+00:00",
   "LinkedIn:4482568396": "2026-10-29T17:11:38.734301+00:00",
   "LinkedIn:4482570236": "2026-11-21T15:31:03.637357+00:00",
   "LinkedIn:4482597005": "2026-10-29T23:36:19.824570+00:00",
@@ -3294,8 +3284,6 @@
   "LinkedIn:4484642728": "2026-11-03T09:52:43.640832+00:00",
   "LinkedIn:4484684600": "2026-11-03T17:09:23.089175+00:00",
   "LinkedIn:4484689886": "2026-11-03T17:23:22.553534+00:00",
-  "LinkedIn:4484740872": "2026-10-28T23:42:01.229138+00:00",
-  "LinkedIn:4484755422": "2026-10-28T23:42:01.229138+00:00",
   "LinkedIn:4484768012": "2026-10-30T18:08:58.806463+00:00",
   "LinkedIn:4484832218": "2026-11-09T21:09:04.398359+00:00",
   "LinkedIn:4484877992": "2026-10-30T20:52:47.802732+00:00",
