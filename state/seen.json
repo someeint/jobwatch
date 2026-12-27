@@ -803,35 +803,55 @@
  ],
  "health": {
   "Adobe": {
-   "fails": 5,
+   "fails": 6,
    "last_error": "rate-limited/blocked (HTTP 429) by adobe.wd5.myworkdayjobs.com"
   },
   "Boeing": {
-   "fails": 15,
+   "fails": 16,
    "last_error": "rate-limited/blocked (HTTP 429) by boeing.wd1.myworkdayjobs.com"
   },
+  "City of Seattle (gov)": {
+   "fails": 1,
+   "last_error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=seattle&sort=PostingDate&isDescendingSort=true&page=1 (Caused by"
+  },
+  "City of Tacoma (gov)": {
+   "fails": 1,
+   "last_error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=tacoma&sort=PostingDate&isDescendingSort=true&page=1 (Caused by "
+  },
   "CrowdStrike": {
-   "fails": 14,
+   "fails": 15,
    "last_error": "rate-limited/blocked (HTTP 429) by crowdstrike.wd5.myworkdayjobs.com"
   },
+  "Indeed": {
+   "fails": 1,
+   "last_error": "relay data is 7.4h old (>6h) - Olia's computer/Claude app needs to be online for this to refresh"
+  },
+  "King County (gov)": {
+   "fails": 1,
+   "last_error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=kingcounty&sort=PostingDate&isDescendingSort=true&page=1 (Caused"
+  },
   "LinkedIn": {
-   "fails": 33,
-   "last_error": "rate-limited/blocked (HTTP 429) by www.linkedin.com - only 20 jobs collected before the block"
+   "fails": 34,
+   "last_error": "rate-limited/blocked (HTTP 429) by www.linkedin.com"
   },
   "Microsoft": {
-   "fails": 4,
+   "fails": 5,
    "last_error": "rate-limited/blocked (HTTP 429) by apply.careers.microsoft.com"
   },
   "Netflix": {
    "fails": 1,
    "last_error": "HTTP 403 from https://explore.jobs.netflix.net/api/pcsx/search"
   },
+  "Snohomish County (gov)": {
+   "fails": 1,
+   "last_error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=snohomish&sort=PostingDate&isDescendingSort=true&page=1 (Caused "
+  },
   "T-Mobile": {
-   "fails": 5,
+   "fails": 6,
    "last_error": "rate-limited/blocked (HTTP 429) by tmobile.wd1.myworkdayjobs.com"
   },
   "Zillow": {
-   "fails": 19,
+   "fails": 20,
    "last_error": "rate-limited/blocked (HTTP 429) by zillow.wd5.myworkdayjobs.com"
   }
  },
@@ -2431,7 +2451,6 @@
   "Company boards (Ashby):openai-bb214940-46ad-4441-9d8d-d8df894a6c49": "2026-12-03T19:22:27.375561+00:00",
   "Company boards (Ashby):openai-c0586c46-6b10-482f-af1c-a5b7eb196b3b": "2026-11-10T12:57:13.375824+00:00",
   "Company boards (Ashby):openai-c233b365-dcda-4104-b6c1-793cf20c2b1b": "2026-11-24T05:58:35.228423+00:00",
-  "Company boards (Ashby):openai-c3f0fb07-2153-4ba9-b812-cd7ceb363ae8": "2026-10-28T05:31:46.928501+00:00",
   "Company boards (Ashby):openai-c46d8648-b921-4b71-bb9a-f7d5c8e989f4": "2026-11-19T04:23:53.000564+00:00",
   "Company boards (Ashby):openai-c717b98e-5394-4ad1-ae3f-e036717ad9b5": "2026-11-19T04:23:53.000564+00:00",
   "Company boards (Ashby):openai-c7f26e3d-7345-44a6-8e5a-3599679bfe9e": "2026-12-18T23:10:32.043677+00:00",
@@ -3267,8 +3286,6 @@
   "LinkedIn:4483652915": "2026-10-29T17:11:38.734301+00:00",
   "LinkedIn:4483699561": "2026-10-29T18:11:24.342560+00:00",
   "LinkedIn:4483812321": "2026-10-31T05:36:41.890705+00:00",
-  "LinkedIn:4483818968": "2026-10-28T05:31:46.928501+00:00",
-  "LinkedIn:4483820835": "2026-10-28T05:31:46.928501+00:00",
   "LinkedIn:4483886442": "2026-10-28T16:12:40.271280+00:00",
   "LinkedIn:4483908768": "2026-10-31T00:10:06.220893+00:00",
   "LinkedIn:4483938716": "2026-11-01T21:09:19.583984+00:00",
@@ -3277,7 +3294,6 @@
   "LinkedIn:4484145819": "2026-10-30T01:08:55.342536+00:00",
   "LinkedIn:4484159539": "2026-10-30T01:08:55.342536+00:00",
   "LinkedIn:4484167788": "2026-10-30T01:08:55.342536+00:00",
-  "LinkedIn:4484299969": "2026-10-28T05:31:46.928501+00:00",
   "LinkedIn:4484304156": "2026-11-01T21:09:19.583984+00:00",
   "LinkedIn:4484312553": "2026-11-02T17:37:48.740417+00:00",
   "LinkedIn:4484340992": "2026-11-02T17:37:48.740417+00:00",
@@ -3288,7 +3304,6 @@
   "LinkedIn:4484389269": "2026-11-02T19:12:12.848760+00:00",
   "LinkedIn:4484393204": "2026-11-02T19:12:12.848760+00:00",
   "LinkedIn:4484399438": "2026-11-02T22:09:20.607006+00:00",
-  "LinkedIn:4484425133": "2026-10-28T05:31:46.928501+00:00",
   "LinkedIn:4484468712": "2026-10-28T16:12:40.271280+00:00",
   "LinkedIn:4484472427": "2026-10-28T16:12:40.271280+00:00",
   "LinkedIn:4484474581": "2026-10-28T20:34:38.477357+00:00",
