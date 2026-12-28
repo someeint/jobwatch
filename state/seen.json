@@ -802,36 +802,32 @@
   }
  ],
  "health": {
+  "Adobe": {
+   "fails": 1,
+   "last_error": "rate-limited/blocked (HTTP 429) by adobe.wd5.myworkdayjobs.com"
+  },
   "Boeing": {
-   "fails": 2,
+   "fails": 3,
    "last_error": "rate-limited/blocked (HTTP 429) by boeing.wd1.myworkdayjobs.com"
   },
   "CrowdStrike": {
-   "fails": 29,
+   "fails": 30,
    "last_error": "rate-limited/blocked (HTTP 429) by crowdstrike.wd5.myworkdayjobs.com"
   },
   "LinkedIn": {
-   "fails": 48,
+   "fails": 49,
    "last_error": "rate-limited/blocked (HTTP 429) by www.linkedin.com - only 20 jobs collected before the block"
-  },
-  "Microsoft": {
-   "fails": 6,
-   "last_error": "rate-limited/blocked (HTTP 429) by apply.careers.microsoft.com"
   },
   "Netflix": {
    "fails": 1,
    "last_error": "HTTP 403 from https://explore.jobs.netflix.net/api/pcsx/search"
   },
-  "Nordstrom": {
-   "fails": 1,
-   "last_error": "rate-limited/blocked (HTTP 429) by nordstrom.wd501.myworkdayjobs.com"
-  },
   "T-Mobile": {
-   "fails": 20,
+   "fails": 21,
    "last_error": "rate-limited/blocked (HTTP 429) by tmobile.wd1.myworkdayjobs.com"
   },
   "Zillow": {
-   "fails": 1,
+   "fails": 2,
    "last_error": "rate-limited/blocked (HTTP 429) by zillow.wd5.myworkdayjobs.com"
   }
  },
@@ -2387,7 +2383,6 @@
   "Company boards (Ashby):openai-695f73a5-00f5-416a-8939-78571263819b": "2026-11-14T05:16:14.084710+00:00",
   "Company boards (Ashby):openai-69da58b8-4d52-4e67-b1a7-d12326910c68": "2026-11-24T17:06:00.336106+00:00",
   "Company boards (Ashby):openai-6e9ac42a-c42a-46e0-98fe-ba00c9cb5455": "2026-12-01T00:08:38.535134+00:00",
-  "Company boards (Ashby):openai-6ebd3534-d65b-4d90-ba96-6a54de31409d": "2026-10-29T21:12:49.428006+00:00",
   "Company boards (Ashby):openai-70eba6e4-73e0-4cf9-a0d5-e49caeca9d7b": "2026-11-19T04:23:53.000564+00:00",
   "Company boards (Ashby):openai-7200090e-a3fe-49f4-8e02-f2df58d46d1a": "2026-12-10T22:12:32.269608+00:00",
   "Company boards (Ashby):openai-73a111f9-e83d-4cce-9148-2a32ccf1d251": "2026-11-04T17:36:19.849810+00:00",
@@ -2486,7 +2481,6 @@
   "Company boards (Greenhouse):affirm-8199159003": "2026-11-13T19:09:59.510231+00:00",
   "Company boards (Greenhouse):affirm-8209367003": "2026-12-08T15:08:28.907072+00:00",
   "Company boards (Greenhouse):affirm-8222343003": "2026-12-04T20:09:37.692357+00:00",
-  "Company boards (Greenhouse):airbnb-8330167": "2026-10-29T21:12:49.428006+00:00",
   "Company boards (Greenhouse):airbnb-8345089": "2026-11-02T10:04:11.045846+00:00",
   "Company boards (Greenhouse):airbnb-8355483": "2026-11-11T19:09:56.521236+00:00",
   "Company boards (Greenhouse):airbnb-8356141": "2026-11-11T19:09:56.521236+00:00",
