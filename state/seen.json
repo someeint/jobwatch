@@ -803,27 +803,23 @@
  ],
  "health": {
   "Adobe": {
-   "fails": 1,
+   "fails": 2,
    "last_error": "rate-limited/blocked (HTTP 429) by adobe.wd5.myworkdayjobs.com"
   },
-  "Boeing": {
-   "fails": 27,
-   "last_error": "rate-limited/blocked (HTTP 429) by boeing.wd1.myworkdayjobs.com"
-  },
   "CrowdStrike": {
-   "fails": 26,
+   "fails": 27,
    "last_error": "rate-limited/blocked (HTTP 429) by crowdstrike.wd5.myworkdayjobs.com"
   },
   "Indeed": {
-   "fails": 3,
-   "last_error": "relay data is 16.0h old (>6h) - Olia's computer/Claude app needs to be online for this to refresh"
+   "fails": 4,
+   "last_error": "relay data is 17.0h old (>6h) - Olia's computer/Claude app needs to be online for this to refresh"
   },
   "LinkedIn": {
-   "fails": 45,
-   "last_error": "rate-limited/blocked (HTTP 429) by www.linkedin.com - only 52 jobs collected before the block"
+   "fails": 46,
+   "last_error": "rate-limited/blocked (HTTP 429) by www.linkedin.com"
   },
   "Microsoft": {
-   "fails": 3,
+   "fails": 4,
    "last_error": "rate-limited/blocked (HTTP 429) by apply.careers.microsoft.com"
   },
   "Netflix": {
@@ -831,15 +827,19 @@
    "last_error": "HTTP 403 from https://explore.jobs.netflix.net/api/pcsx/search"
   },
   "Nordstrom": {
-   "fails": 1,
+   "fails": 2,
    "last_error": "rate-limited/blocked (HTTP 429) by nordstrom.wd501.myworkdayjobs.com"
   },
+  "Starbucks": {
+   "fails": 1,
+   "last_error": "rate-limited/blocked (HTTP 429) by apply.starbucks.com"
+  },
   "T-Mobile": {
-   "fails": 17,
+   "fails": 18,
    "last_error": "rate-limited/blocked (HTTP 429) by tmobile.wd1.myworkdayjobs.com"
   },
   "Zillow": {
-   "fails": 31,
+   "fails": 32,
    "last_error": "rate-limited/blocked (HTTP 429) by zillow.wd5.myworkdayjobs.com"
   }
  },
@@ -2486,7 +2486,6 @@
   "Company boards (Ashby):snowflake-f5ab2c09-86d5-41b7-8fbf-f012b0b08e4b": "2026-11-10T16:10:53.821124+00:00",
   "Company boards (Ashby):vanta-10098ac6-b0c1-4ba6-9903-6c5ebe85fe1e": "2026-11-17T14:11:47.137672+00:00",
   "Company boards (Ashby):vanta-29e92503-fecf-4ac4-9de7-683390fb74c6": "2026-11-09T22:09:55.868024+00:00",
-  "Company boards (Ashby):vanta-b64b6e72-7c71-446f-b6ce-662330b910e8": "2026-10-29T19:10:19.617572+00:00",
   "Company boards (Ashby):vanta-c6090572-cbca-4b11-810e-127bf0183abf": "2026-11-19T04:23:53.000564+00:00",
   "Company boards (Ashby):watershed-11a50142-6269-4075-a4eb-035cc18eb333": "2026-12-03T20:08:50.115721+00:00",
   "Company boards (Ashby):watershed-41cabfed-b596-4369-8d12-e069d19d74dd": "2026-12-04T23:08:47.428044+00:00",
@@ -3231,7 +3230,6 @@
   "LinkedIn:4482018878": "2026-11-24T12:10:11.889351+00:00",
   "LinkedIn:4482469612": "2026-11-12T17:10:01.966419+00:00",
   "LinkedIn:4482554772": "2026-10-31T05:36:41.890705+00:00",
-  "LinkedIn:4482564453": "2026-10-29T19:10:19.617572+00:00",
   "LinkedIn:4482570236": "2026-11-21T15:31:03.637357+00:00",
   "LinkedIn:4482597005": "2026-10-29T23:36:19.824570+00:00",
   "LinkedIn:4482780359": "2026-11-02T19:12:12.848760+00:00",
