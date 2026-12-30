@@ -803,39 +803,35 @@
  ],
  "health": {
   "Adobe": {
-   "fails": 13,
+   "fails": 14,
    "last_error": "rate-limited/blocked (HTTP 429) by adobe.wd5.myworkdayjobs.com"
   },
   "Boeing": {
-   "fails": 15,
+   "fails": 16,
    "last_error": "rate-limited/blocked (HTTP 429) by boeing.wd1.myworkdayjobs.com"
   },
   "CrowdStrike": {
-   "fails": 2,
+   "fails": 3,
    "last_error": "rate-limited/blocked (HTTP 429) by crowdstrike.wd5.myworkdayjobs.com"
   },
   "Indeed": {
-   "fails": 8,
-   "last_error": "relay data is 387.8h old (>6h) - Olia's computer/Claude app needs to be online for this to refresh"
+   "fails": 9,
+   "last_error": "relay data is 387.9h old (>6h) - Olia's computer/Claude app needs to be online for this to refresh"
   },
   "LinkedIn": {
-   "fails": 9,
-   "last_error": "rate-limited/blocked (HTTP 429) by www.linkedin.com"
+   "fails": 10,
+   "last_error": "rate-limited/blocked (HTTP 429) by www.linkedin.com - only 20 jobs collected before the block"
+  },
+  "Microsoft": {
+   "fails": 1,
+   "last_error": "rate-limited/blocked (HTTP 429) by apply.careers.microsoft.com"
   },
   "Netflix": {
    "fails": 1,
    "last_error": "HTTP 403 from https://explore.jobs.netflix.net/api/pcsx/search"
   },
-  "Nordstrom": {
-   "fails": 2,
-   "last_error": "rate-limited/blocked (HTTP 429) by nordstrom.wd501.myworkdayjobs.com"
-  },
-  "T-Mobile": {
-   "fails": 33,
-   "last_error": "rate-limited/blocked (HTTP 429) by tmobile.wd1.myworkdayjobs.com"
-  },
   "Zillow": {
-   "fails": 14,
+   "fails": 15,
    "last_error": "rate-limited/blocked (HTTP 429) by zillow.wd5.myworkdayjobs.com"
   }
  },
@@ -3212,7 +3208,6 @@
   "LinkedIn:4483151983": "2026-12-29T01:12:27.726147+00:00",
   "LinkedIn:4483499545": "2026-10-31T23:07:56.659847+00:00",
   "LinkedIn:4483812321": "2026-10-31T05:36:41.890705+00:00",
-  "LinkedIn:4483908768": "2026-10-31T00:10:06.220893+00:00",
   "LinkedIn:4483938716": "2026-11-01T21:09:19.583984+00:00",
   "LinkedIn:4483973921": "2026-11-02T17:37:48.740417+00:00",
   "LinkedIn:4484304156": "2026-11-01T21:09:19.583984+00:00",
@@ -3247,7 +3242,6 @@
   "LinkedIn:4485092022": "2026-11-05T18:11:56.709055+00:00",
   "LinkedIn:4485104657": "2026-11-01T21:09:19.583984+00:00",
   "LinkedIn:4485113230": "2026-11-01T18:09:02.729477+00:00",
-  "LinkedIn:4485113238": "2026-10-31T00:10:06.220893+00:00",
   "LinkedIn:4485136326": "2026-10-31T05:36:41.890705+00:00",
   "LinkedIn:4485156189": "2026-10-31T16:05:42.982877+00:00",
   "LinkedIn:4485159753": "2026-10-31T19:55:31.973040+00:00",
@@ -3261,7 +3255,6 @@
   "LinkedIn:4485396217": "2026-11-01T02:08:23.550439+00:00",
   "LinkedIn:4485419768": "2026-11-01T21:09:19.583984+00:00",
   "LinkedIn:4485579909": "2026-11-05T18:11:56.709055+00:00",
-  "LinkedIn:4485628674": "2026-10-31T00:10:06.220893+00:00",
   "LinkedIn:4485628764": "2026-11-01T21:09:19.583984+00:00",
   "LinkedIn:4485639865": "2026-11-01T21:09:19.583984+00:00",
   "LinkedIn:4485642210": "2026-10-31T19:55:31.973040+00:00",
@@ -4347,7 +4340,6 @@
   "Salesforce:JR373886": "2026-12-29T18:04:47.685337+00:00",
   "Snohomish County (gov):5570218": "2026-12-10T20:10:11.085829+00:00",
   "Starbucks:481080882301": "2026-12-23T23:12:48.083858+00:00",
-  "Starbucks:481081543214": "2026-10-31T00:10:06.220893+00:00",
   "Starbucks:481081543223": "2026-11-02T19:12:12.848760+00:00",
   "Starbucks:481081543229": "2026-11-04T21:08:27.418133+00:00",
   "Starbucks:481081829065": "2026-11-12T13:12:15.591594+00:00",
@@ -4365,6 +4357,7 @@
   "T-Mobile:REQ362630": "2026-11-24T07:08:59.953724+00:00",
   "T-Mobile:REQ366092": "2026-11-25T17:10:02.372702+00:00",
   "T-Mobile:REQ370818": "2026-11-02T20:10:18.887664+00:00",
+  "T-Mobile:REQ372777": "2026-12-30T00:12:32.906222+00:00",
   "T-Mobile:REQ374677": "2026-11-05T18:09:51.160698+00:00",
   "T-Mobile:REQ375940": "2026-12-06T12:09:10.251446+00:00",
   "T-Mobile:REQ378747": "2026-11-13T23:09:27.753888+00:00",
