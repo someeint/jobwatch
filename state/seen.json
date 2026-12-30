@@ -803,31 +803,31 @@
  ],
  "health": {
   "Adobe": {
-   "fails": 22,
+   "fails": 23,
    "last_error": "rate-limited/blocked (HTTP 429) by adobe.wd5.myworkdayjobs.com"
   },
   "Boeing": {
-   "fails": 24,
+   "fails": 25,
    "last_error": "rate-limited/blocked (HTTP 429) by boeing.wd1.myworkdayjobs.com"
   },
   "CrowdStrike": {
-   "fails": 11,
+   "fails": 12,
    "last_error": "rate-limited/blocked (HTTP 429) by crowdstrike.wd5.myworkdayjobs.com"
   },
   "LinkedIn": {
-   "fails": 18,
-   "last_error": "rate-limited/blocked (HTTP 429) by www.linkedin.com - only 10 jobs collected before the block"
+   "fails": 19,
+   "last_error": "rate-limited/blocked (HTTP 429) by www.linkedin.com"
   },
   "Netflix": {
    "fails": 1,
    "last_error": "HTTP 403 from https://explore.jobs.netflix.net/api/pcsx/search"
   },
   "T-Mobile": {
-   "fails": 8,
+   "fails": 9,
    "last_error": "rate-limited/blocked (HTTP 429) by tmobile.wd1.myworkdayjobs.com"
   },
   "Zillow": {
-   "fails": 7,
+   "fails": 8,
    "last_error": "rate-limited/blocked (HTTP 429) by zillow.wd5.myworkdayjobs.com"
   }
  },
@@ -1989,7 +1989,6 @@
   "Amazon:10593808": "2026-11-03T00:08:59.152075+00:00",
   "Amazon:10593857": "2026-11-02T17:37:48.740417+00:00",
   "Amazon:10593960": "2026-11-06T16:12:37.062790+00:00",
-  "Amazon:10593972": "2026-10-31T19:09:14.572423+00:00",
   "Amazon:10594542": "2026-11-02T17:37:48.740417+00:00",
   "Amazon:10594603": "2026-11-02T18:10:35.907215+00:00",
   "Amazon:10594861": "2026-11-02T22:09:20.607006+00:00",
@@ -2187,6 +2186,7 @@
   "Amazon:10637669": "2026-12-28T23:00:13.923200+00:00",
   "Amazon:10637761": "2026-12-28T10:08:55.927242+00:00",
   "Amazon:10638337": "2026-12-29T11:18:27.889554+00:00",
+  "Amazon:10639514": "2026-12-30T19:12:24.330621+00:00",
   "Boeing:JR2026512782": "2026-11-21T00:19:27.173020+00:00",
   "Boeing:JR2026519212": "2026-11-05T21:09:28.804126+00:00",
   "Boeing:JR2026519568": "2026-11-25T10:12:21.358265+00:00",
