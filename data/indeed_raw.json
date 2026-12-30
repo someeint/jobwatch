@@ -1,7 +1,16 @@
 {
-  "generated_at": "2026-12-30T16:39:13+00:00",
+  "generated_at": "2026-12-30T20:19:34+00:00",
   "note": "Populated by a Cowork task running a browser on Olia's computer (Indeed blocks GitHub's IPs). Do not hand-edit.",
   "jobs": [
+    {
+      "id": "79a5680d888fd7da",
+      "title": "Technical Program Manager III, Technical Due Diligence, Amazon Leo Ground Infrastructure Services",
+      "company": "Amazon Kuiper Manufacturing Enterprises LLC",
+      "url": "https://www.indeed.com/viewjob?jk=79a5680d888fd7da",
+      "location": "Bellevue, WA",
+      "snippet": "5+ years of technical product or program management experience. Experience working with systems of record and dashboards to track program data and decisions.",
+      "remote": false
+    },
     {
       "id": "2407d842bd68a6f8",
       "title": "Sr. Technical Program Manager, Account Integrity",
@@ -9,24 +18,6 @@
       "url": "https://www.indeed.com/viewjob?jk=2407d842bd68a6f8",
       "location": "Seattle, WA",
       "snippet": "5+ years of technical product or program management experience. 5+ years of technical program management working directly with software engineering teams\u2026",
-      "remote": false
-    },
-    {
-      "id": "6e21d404c5dca1df",
-      "title": "Program Coordinator - Supported Living Program Entry Level Manager",
-      "company": "Ambitions of Washington",
-      "url": "https://www.indeed.com/viewjob?jk=6e21d404c5dca1df",
-      "location": "Lakewood, WA",
-      "snippet": "The Program Coordinator is directly responsible for the implementation of instruction and support services in compliance with Washington State laws and\u2026",
-      "remote": false
-    },
-    {
-      "id": "b01e535f164e61bb",
-      "title": "Technical Project Manager",
-      "company": "SanMar- External",
-      "url": "https://www.indeed.com/viewjob?jk=b01e535f164e61bb",
-      "location": "Issaquah, WA",
-      "snippet": "This position works closely with business leads, program managers, solution architects, software developers, and quality assurance analysts to ensure timely\u2026",
       "remote": false
     },
     {
@@ -44,16 +35,34 @@
       "company": "Coupang",
       "url": "https://www.indeed.com/viewjob?jk=ad16bc213f11ae6b",
       "location": "Seattle, WA 98101",
-      "snippet": "Employee Assistance Program (EAP) program. Drive executive-level communications, presenting program status, risks, tradeoffs, and recommendations to senior\u2026",
+      "snippet": "Employee Assistance Program (EAP) program. Mentor TPMs and contribute to the growth of program management excellence within CIC. 401K Plan with Company Match.",
       "remote": false
     },
     {
-      "id": "2a360959f7f568b6",
-      "title": "Project Manager",
-      "company": "Four Seasons Roofing",
-      "url": "https://www.indeed.com/viewjob?jk=2a360959f7f568b6",
-      "location": "Snohomish, WA 98296",
-      "snippet": "The ideal candidate for this position must thrive in improving performance, productivity, efficiency and profitability utilizing effective methods and\u2026",
+      "id": "b01e535f164e61bb",
+      "title": "Technical Project Manager",
+      "company": "SanMar- External",
+      "url": "https://www.indeed.com/viewjob?jk=b01e535f164e61bb",
+      "location": "Issaquah, WA",
+      "snippet": "This position works closely with business leads, program managers, solution architects, software developers, and quality assurance analysts to ensure timely\u2026",
+      "remote": false
+    },
+    {
+      "id": "e407eb9c6da9efea",
+      "title": "Construction Project Manager/Estimator",
+      "company": "McLeod Construction LLC",
+      "url": "https://www.indeed.com/viewjob?jk=e407eb9c6da9efea",
+      "location": "Lynnwood, WA 98036",
+      "snippet": "McLeod Construction, a Seattle-based General Contractor, is seeking an experienced construction estimator/project manager with Building Envelope Repair\u2026",
+      "remote": false
+    },
+    {
+      "id": "b593521e43e28fcf",
+      "title": "Construction Project Manager \u2013 Asphalt, Concrete & Civil Construction",
+      "company": "T Stone Construction LLC",
+      "url": "https://www.indeed.com/viewjob?jk=b593521e43e28fcf",
+      "location": "Puyallup, WA 98373",
+      "snippet": "Attention to detail and accuracy when scheduling and coordinating operations. The ideal candidate must be capable of managing daily operations effectively\u2026",
       "remote": false
     },
     {
@@ -84,6 +93,33 @@
       "remote": false
     },
     {
+      "id": "44a77f2755c00285",
+      "title": "Senior Project Coordinator - SOGR",
+      "company": "Sound Transit",
+      "url": "https://www.indeed.com/viewjob?jk=44a77f2755c00285",
+      "location": "Seattle, WA 98104",
+      "snippet": "Six years of progressively responsible experience in public transportation, customer experience, customer service operations, program management, or a related\u2026",
+      "remote": false
+    },
+    {
+      "id": "ac38b87ad9f9e647",
+      "title": "Senior Manager, Email Programs and Audience Development",
+      "company": "Amazon.com Services LLC",
+      "url": "https://www.indeed.com/viewjob?jk=ac38b87ad9f9e647",
+      "location": "Seattle, WA",
+      "snippet": "Experience advising partner teams and senior stakeholders on email best practices, targeting, or breaking news communications. A day in the life.",
+      "remote": false
+    },
+    {
+      "id": "6cb2143422f971b4",
+      "title": "Sr. Technical Program Manager, M&A Security",
+      "company": "Amazon.com Services LLC",
+      "url": "https://www.indeed.com/viewjob?jk=6cb2143422f971b4",
+      "location": "Seattle, WA",
+      "snippet": "5+ years of technical product or program management experience. 5+ years of technical program management working directly with software engineering teams\u2026",
+      "remote": false
+    },
+    {
       "id": "f94e4cb6c3c8e72b",
       "title": "Sr Technical Program Manager - Hardware, AWS Generative AI & ML Servers",
       "company": "Amazon.com Services LLC",
@@ -93,48 +129,12 @@
       "remote": false
     },
     {
-      "id": "e407eb9c6da9efea",
-      "title": "Construction Project Manager/Estimator",
-      "company": "McLeod Construction LLC",
-      "url": "https://www.indeed.com/viewjob?jk=e407eb9c6da9efea",
-      "location": "Lynnwood, WA 98036",
-      "snippet": "McLeod Construction participates in the federal E-Verify program. McLeod Construction, a Seattle-based General Contractor, is seeking an experienced\u2026",
-      "remote": false
-    },
-    {
-      "id": "d73d892acbc74982",
-      "title": "Project Manager",
-      "company": "Alcoa Agency",
-      "url": "https://www.indeed.com/viewjob?jk=d73d892acbc74982",
-      "location": "Washington State",
-      "snippet": "Complex Public Improvement Projects | Customer & System Work. Full-time, permanent | Monday\u2013Friday 7:00A-4:00P. Salary Range (PM I -III).",
-      "remote": false
-    },
-    {
-      "id": "b593521e43e28fcf",
-      "title": "Construction Project Manager \u2013 Asphalt, Concrete & Civil Construction",
-      "company": "T Stone Construction LLC",
-      "url": "https://www.indeed.com/viewjob?jk=b593521e43e28fcf",
-      "location": "Puyallup, WA 98373",
-      "snippet": "Pay:* $30.00 per hour. Manage construction projects from planning through completion. Prepare and coordinate daily work schedules.",
-      "remote": false
-    },
-    {
       "id": "ceb4004efd949876",
       "title": "Principal Technical Program Manager",
       "company": "Nscale",
       "url": "https://www.indeed.com/viewjob?jk=ceb4004efd949876",
       "location": "Seattle, WA",
       "snippet": "This role combines technical program delivery with customer accountability. Track record as the primary technical contact for commercially significant customers\u2026",
-      "remote": false
-    },
-    {
-      "id": "44a77f2755c00285",
-      "title": "Senior Project Coordinator - SOGR",
-      "company": "Sound Transit",
-      "url": "https://www.indeed.com/viewjob?jk=44a77f2755c00285",
-      "location": "Seattle, WA 98104",
-      "snippet": "Six years of progressively responsible experience in public transportation, customer experience, customer service operations, program management, or a related\u2026",
       "remote": false
     },
     {
@@ -156,21 +156,30 @@
       "remote": false
     },
     {
-      "id": "2cab46da23917298",
-      "title": "Program Manager - Sustainable Fuels",
-      "company": "Expeditors",
-      "url": "https://www.indeed.com/viewjob?jk=2cab46da23917298",
-      "location": "Bellevue, WA 98006",
-      "snippet": "Report program results to senior leaders and represent the company in industry groups and coalitions. Experience standing up a new function, program , or\u2026",
-      "remote": false
-    },
-    {
       "id": "5425b8fae8a1c547",
       "title": "Supportive Living Program After Hours Manager",
       "company": "Life Force Services, Inc.",
       "url": "https://www.indeed.com/viewjob?jk=5425b8fae8a1c547",
       "location": "Olympia, WA 98516",
       "snippet": "Maintain oversight of after-hours program operations. Communicate unresolved concerns and follow-up needs to the appropriate program managers.",
+      "remote": false
+    },
+    {
+      "id": "2cab46da23917298",
+      "title": "Program Manager - Sustainable Fuels",
+      "company": "Expeditors",
+      "url": "https://www.indeed.com/viewjob?jk=2cab46da23917298",
+      "location": "Bellevue, WA 98006",
+      "snippet": "Experience with SAF, marine biofuels or renewable diesel procurement, offtake or book-and-claim programs. Bachelor's degree in sustainability, environmental\u2026",
+      "remote": false
+    },
+    {
+      "id": "04992c9f2c0591bd",
+      "title": "Strategic Planner \u2013 Regional & Linehaul Operations",
+      "company": "New World Van Lines",
+      "url": "https://www.indeed.com/viewjob?jk=04992c9f2c0591bd",
+      "location": "Sumner, WA 98390",
+      "snippet": "Consistent on-time pickup and delivery across regional and multi-regional lanes. The role maximizes profitability by building full, high-weight trailer loads,\u2026",
       "remote": false
     },
     {
@@ -183,21 +192,12 @@
       "remote": false
     },
     {
-      "id": "04992c9f2c0591bd",
-      "title": "Strategic Planner \u2013 Regional & Linehaul Operations",
-      "company": "New World Van Lines",
-      "url": "https://www.indeed.com/viewjob?jk=04992c9f2c0591bd",
-      "location": "Sumner, WA 98390",
-      "snippet": "The Strategic Planner is responsible for the end-to-end movement planning of household goods (HHG) shipments within an assigned geographic region and/or the\u2026",
-      "remote": false
-    },
-    {
-      "id": "4cb9fa5ec1efde29",
-      "title": "Program Coordinator - Department of Psychiatry and Behavioral Sciences",
-      "company": "University of Washington",
-      "url": "https://www.indeed.com/viewjob?jk=4cb9fa5ec1efde29",
-      "location": "Seattle, WA",
-      "snippet": "The department supports over 330 full-time faculty members, 460 courtesy faculty members, and 350 staff, with overall annual operations funding from all sources\u2026",
+      "id": "4e1b9070ae85c6d6",
+      "title": "Low Voltage Division Manager",
+      "company": "BlueCore Power, LLC",
+      "url": "https://www.indeed.com/viewjob?jk=4e1b9070ae85c6d6",
+      "location": "Tacoma, WA 98409",
+      "snippet": "Maintain customer relationships throughout the project lifecycle and address escalated concerns to support repeat business.",
       "remote": false
     },
     {
@@ -210,21 +210,21 @@
       "remote": false
     },
     {
-      "id": "4e1b9070ae85c6d6",
-      "title": "Low Voltage Division Manager",
-      "company": "BlueCore Power, LLC",
-      "url": "https://www.indeed.com/viewjob?jk=4e1b9070ae85c6d6",
-      "location": "Tacoma, WA 98409",
-      "snippet": "Safety: safety program guidance, training, field assessments, incident response, and corrective action support. Pay: $135,000.00 - $170,000.00 per year.",
+      "id": "1fedf9134f539f2a",
+      "title": "SAP Technical Program Manager, Amazon Leo",
+      "company": "Amazon Kuiper Manufacturing Enterprises LLC",
+      "url": "https://www.indeed.com/viewjob?jk=1fedf9134f539f2a",
+      "location": "Bellevue, WA",
+      "snippet": "3+ years of technical product or program management experience. Due to applicable export control laws and regulations, candidates must be a U.S. citizen or\u2026",
       "remote": false
     },
     {
-      "id": "637dcdfd60f91abb",
-      "title": "Director of Production \u2013 Residential Construction & Home Improvement ($80K Base + Bonuses)",
-      "company": "Refined Painting",
-      "url": "https://www.indeed.com/viewjob?jk=637dcdfd60f91abb",
-      "location": "Seattle, WA 98103",
-      "snippet": "The Director of Production will report directly to the CEO and be responsible for the overall performance of our production department, including Project\u2026",
+      "id": "4cb9fa5ec1efde29",
+      "title": "Program Coordinator - Department of Psychiatry and Behavioral Sciences",
+      "company": "University of Washington",
+      "url": "https://www.indeed.com/viewjob?jk=4cb9fa5ec1efde29",
+      "location": "Seattle, WA",
+      "snippet": "The department supports over 330 full-time faculty members, 460 courtesy faculty members, and 350 staff, with overall annual operations funding from all sources\u2026",
       "remote": false
     },
     {
@@ -233,43 +233,16 @@
       "company": "Global Resources, LLC",
       "url": "https://www.indeed.com/viewjob?jk=695c339e53688cde",
       "location": "Seattle, WA",
-      "snippet": "This position requires extensive travel from Sunday evening through Friday afternoon, on a regular basis, but home every weekend.",
+      "snippet": "Analyze corporate structure, business planning. This position requires extensive travel from Sunday evening through Friday afternoon, on a regular basis, but\u2026",
       "remote": false
     },
     {
-      "id": "af8180b9086c9710",
-      "title": "Director of Service",
-      "company": "Beckwith & Kuffel",
-      "url": "https://www.indeed.com/viewjob?jk=af8180b9086c9710",
-      "location": "Seattle, WA 98108",
-      "snippet": "This position is responsible for leading the department as a business unit, driving revenue and profitability, developing high-performing teams, and ensuring\u2026",
-      "remote": false
-    },
-    {
-      "id": "64ecba9fa4d19c0f",
-      "title": "Community Manager Manufactured Housing Community PLUS HOUSING",
-      "company": "Investment Property Group",
-      "url": "https://www.indeed.com/viewjob?jk=64ecba9fa4d19c0f",
-      "location": "Milton, WA",
-      "snippet": "Schedule: Monday \u2013 Friday; 8am - 5pm and the ability to work occasional weekend hours as needed. This role includes managing team members, daily activities, and\u2026",
-      "remote": false
-    },
-    {
-      "id": "d784caf8d99f9f7e",
-      "title": "Assistant Program Manager",
-      "company": "The Lemoine Company",
-      "url": "https://www.indeed.com/viewjob?jk=d784caf8d99f9f7e",
-      "location": "Seattle, WA 98101",
-      "snippet": "We provide comprehensive project management services from concept through occupancy, ensuring quality, cost efficiency, and schedule adherence.",
-      "remote": false
-    },
-    {
-      "id": "1fedf9134f539f2a",
-      "title": "SAP Technical Program Manager, Amazon Leo",
-      "company": "Amazon Kuiper Manufacturing Enterprises LLC",
-      "url": "https://www.indeed.com/viewjob?jk=1fedf9134f539f2a",
-      "location": "Bellevue, WA",
-      "snippet": "3+ years of technical product or program management experience. Due to applicable export control laws and regulations, candidates must be a U.S. citizen or\u2026",
+      "id": "fc6e2f2eea41e01e",
+      "title": "lead advisor, global food safety and quality, Risk Programs (Seattle or Nashville)",
+      "company": "Starbucks",
+      "url": "https://www.indeed.com/viewjob?jk=fc6e2f2eea41e01e",
+      "location": "Seattle, WA 98134",
+      "snippet": "Starbucks also offers eligible partners participation in a 401(k) retirement plan with employer match, a discounted company stock program (S.I.P.), Starbucks\u2026",
       "remote": false
     },
     {
@@ -282,15 +255,6 @@
       "remote": false
     },
     {
-      "id": "3f24d41b19e0aa93",
-      "title": "Warehouse Manager",
-      "company": "Confidential",
-      "url": "https://www.indeed.com/viewjob?jk=3f24d41b19e0aa93",
-      "location": "Everett, WA 98204",
-      "snippet": "Supervise and coordinate the most efficient unloading of inbound shipments, orderly stacking of product, and the picking and staging of outbound shipments in\u2026",
-      "remote": false
-    },
-    {
       "id": "3eef23df0bbef9af",
       "title": "Security Delivery Experts Manager",
       "company": "Microsoft",
@@ -300,21 +264,57 @@
       "remote": false
     },
     {
-      "id": "b05fa1c0a606d737",
-      "title": "Warehouse Associate",
-      "company": "Bargreen Ellingson",
-      "url": "https://www.indeed.com/viewjob?jk=b05fa1c0a606d737",
-      "location": "Fife, WA 98424",
-      "snippet": "Inform manager of any potentially hazardous conditions. This role performs general warehouse duties and provides customer assistance as needed.",
+      "id": "3f24d41b19e0aa93",
+      "title": "Warehouse Manager",
+      "company": "Confidential",
+      "url": "https://www.indeed.com/viewjob?jk=3f24d41b19e0aa93",
+      "location": "Everett, WA 98204",
+      "snippet": "Supervise and coordinate the most efficient unloading of inbound shipments, orderly stacking of product, and the picking and staging of outbound shipments in\u2026",
       "remote": false
     },
     {
-      "id": "8749f92437d9ed8c",
-      "title": "Purchasing Coordinator",
-      "company": "Bargreen Ellingson",
-      "url": "https://www.indeed.com/viewjob?jk=8749f92437d9ed8c",
-      "location": "Tacoma, WA 98409",
-      "snippet": "Inform manager of any potentially hazardous conditions. The Purchasing Coordinator will help identify needs, present and answer questions about our products and\u2026",
+      "id": "dfe84fc3ca91a9ba",
+      "title": "INVENTORY MANAGER / VETERINARY TECHNICIAN (Hybrid Position)",
+      "company": "Elliott Bay Animal Hospital",
+      "url": "https://www.indeed.com/viewjob?jk=dfe84fc3ca91a9ba",
+      "location": "Seattle, WA 98119",
+      "snippet": "Ability to lift up to 40 pounds unassisted and stand or walk for extended periods. Identify workflow or process issues relative to inventory management and\u2026",
+      "remote": false
+    },
+    {
+      "id": "e8d6f6370b9f0f02",
+      "title": "Merchandise Planner-Accessories and Footwear",
+      "company": "Tommy Bahama",
+      "url": "https://www.indeed.com/viewjob?jk=e8d6f6370b9f0f02",
+      "location": "Seattle, WA 98105",
+      "snippet": "The Merchandise Planner serves as a business manager for the Footwear & Accessories product categories, working collaboratively with Design, Merchandising, and\u2026",
+      "remote": false
+    },
+    {
+      "id": "6fc60565e6575181",
+      "title": "Receptionist/Administrative Assistant",
+      "company": "All Pro Building Maintenance",
+      "url": "https://www.indeed.com/viewjob?jk=6fc60565e6575181",
+      "location": "Kent, WA 98035",
+      "snippet": "The company provides janitorial, landscaping, construction maintenance, and industrial maintenance services. As a Receptionist/Administrative Assistant, you'll\u2026",
+      "remote": false
+    },
+    {
+      "id": "4833761272d5462b",
+      "title": "Deli Manager-Mountlake Terrace",
+      "company": "Albertsons",
+      "url": "https://www.indeed.com/viewjob?jk=4833761272d5462b",
+      "location": "Mountlake Terrace, WA",
+      "snippet": "Position Purpose: Directs the operation of the service deli, including supervising and training personnel. Supervises the day to day functions of the service\u2026",
+      "remote": false
+    },
+    {
+      "id": "0f3b612ccc4a85c0",
+      "title": "Auto Body General Manager",
+      "company": "Gerber Collision & Glass",
+      "url": "https://www.indeed.com/viewjob?jk=0f3b612ccc4a85c0",
+      "location": "Seattle, WA 98106",
+      "snippet": "This position may also be eligible for Bonus opportunities tied to individual or business initiatives. The General Manager plans and implements the daily\u2026",
       "remote": false
     },
     {
@@ -336,30 +336,30 @@
       "remote": false
     },
     {
-      "id": "cac0a12222a58359",
-      "title": "Motor Vehicle Accident Intake Director",
-      "company": "Brumley Law Firm Car Accident Lawyers",
-      "url": "https://www.indeed.com/viewjob?jk=cac0a12222a58359",
-      "location": "Seattle, WA 98109",
-      "snippet": "As Intake Director for Motor Vehicle Accidents (MVA), you\u2019ll lead the intake process for prospective clients, helping them take a clear first step after a\u2026",
-      "remote": false
-    },
-    {
-      "id": "b0c8b2420f2ec302",
-      "title": "Program Assistant - Ambitions of Washington",
-      "company": "Ambitions of Washington",
-      "url": "https://www.indeed.com/viewjob?jk=b0c8b2420f2ec302",
-      "location": "Lakewood, WA 98499",
-      "snippet": "Conduct, support and supervise client support and operations in accordance with the established policies and procedures of the Ambitions in compliance with\u2026",
-      "remote": false
-    },
-    {
       "id": "c2d5285ec68e09a4",
       "title": "Cafe Manager",
       "company": "Bay Clubs LLC",
       "url": "https://www.indeed.com/viewjob?jk=c2d5285ec68e09a4",
       "location": "Seattle, WA 98115",
       "snippet": "Actively further corporate objectives and continuously support improvement and positive change, which may include participating on corporate designated\u2026",
+      "remote": false
+    },
+    {
+      "id": "46f784d54488509f",
+      "title": "Construction Operations Manager",
+      "company": "Pacific Facility Solutions",
+      "url": "https://www.indeed.com/viewjob?jk=46f784d54488509f",
+      "location": "Kent, WA 98030",
+      "snippet": "We're looking for someone with strong organizational abilities, sound judgment, and a commitment to safe, efficient operations.",
+      "remote": false
+    },
+    {
+      "id": "94c769ed11a3764a",
+      "title": "Training Coordinator",
+      "company": "Voices of Tomorrow",
+      "url": "https://www.indeed.com/viewjob?jk=94c769ed11a3764a",
+      "location": "Renton, WA 98057",
+      "snippet": "The training coordinator will be reporting to the program manager. This is a full-time position within the Development, Advocacy & Training department, where\u2026",
       "remote": false
     },
     {
@@ -381,12 +381,30 @@
       "remote": false
     },
     {
-      "id": "a22ab822ccf60516",
-      "title": "Hotel Sales Manager",
-      "company": "Hampton Inn & Suites Seattle Redmond",
-      "url": "https://www.indeed.com/viewjob?jk=a22ab822ccf60516",
-      "location": "Redmond, WA 98052",
-      "snippet": "While group business opportunities will be supported when appropriate, the primary focus of this position is developing and maintaining a strong portfolio of\u2026",
+      "id": "375be6dfe113d6e4",
+      "title": "Restaurant Manager",
+      "company": "Hotel Murano",
+      "url": "https://www.indeed.com/viewjob?jk=375be6dfe113d6e4",
+      "location": "Tacoma, WA 98402",
+      "snippet": "Knowledge of Beverage operations and proper wine service. Work with Culinary and Catering departments to establish and update all standards relating to banquet\u2026",
+      "remote": false
+    },
+    {
+      "id": "a571d89730ad1edf",
+      "title": "Business Development, re:Cycle Reverse Logistics",
+      "company": "re:Cycle Reverse Logistics LLC",
+      "url": "https://www.indeed.com/viewjob?jk=a571d89730ad1edf",
+      "location": "Bellevue, WA",
+      "snippet": "5+ years of professional or military experience. Experience selling enterprise software or cloud-based applications.",
+      "remote": false
+    },
+    {
+      "id": "73eb9fc47d76cbe3",
+      "title": "Sr. Partnerships Managers (Starlink Mobile)",
+      "company": "SpaceX",
+      "url": "https://www.indeed.com/viewjob?jk=73eb9fc47d76cbe3",
+      "location": "Redmond, WA",
+      "snippet": "3+ years of experience in technical partnerships , technical sales, or technical engineering roles. Support, develop, and drive technical and business\u2026",
       "remote": false
     },
     {
@@ -399,66 +417,12 @@
       "remote": false
     },
     {
-      "id": "94c769ed11a3764a",
-      "title": "Training Coordinator",
-      "company": "Voices of Tomorrow",
-      "url": "https://www.indeed.com/viewjob?jk=94c769ed11a3764a",
-      "location": "Renton, WA 98057",
-      "snippet": "The training coordinator will be reporting to the program manager. This is a full-time position within the Development, Advocacy & Training department, where\u2026",
-      "remote": false
-    },
-    {
-      "id": "c3438a4864ab285c",
-      "title": "Supportive Living Human Resources/ Training Manager",
-      "company": "Life Force Services, Inc.",
-      "url": "https://www.indeed.com/viewjob?jk=c3438a4864ab285c",
-      "location": "Lakewood, WA 98499",
-      "snippet": "Position Type:* Full-Time, Hourly. We are seeking a motivated, organized, and detail-oriented Human Resources & Training Manager to oversee and support employee\u2026",
-      "remote": false
-    },
-    {
-      "id": "6a2208cd73bd2913",
-      "title": "Corporate Ethics and Compliance Officer",
-      "company": "Manson Construction Co.",
-      "url": "https://www.indeed.com/viewjob?jk=6a2208cd73bd2913",
-      "location": "Seattle, WA 98134",
-      "snippet": "This role partners closely with business leadership in all departments and employees to ensure compliance is embedded throughout all operations by demonstrating\u2026",
-      "remote": false
-    },
-    {
-      "id": "46f784d54488509f",
-      "title": "Construction Operations Manager",
-      "company": "Pacific Facility Solutions",
-      "url": "https://www.indeed.com/viewjob?jk=46f784d54488509f",
-      "location": "Kent, WA 98030",
-      "snippet": "We're looking for someone with strong organizational abilities, sound judgment, and a commitment to safe, efficient operations.",
-      "remote": false
-    },
-    {
-      "id": "39082adfaebef908",
-      "title": "Restaurant Manager Hourly WA",
-      "company": "Pacific Bells | Taco Bell Franchisee",
-      "url": "https://www.indeed.com/viewjob?jk=39082adfaebef908",
-      "location": "Edmonds, WA 98020",
-      "snippet": "Prepares and conducts crew member, shift manager , and assistant general manager performance appraisals. Ensures excellent levels of guest service on all shifts\u2026",
-      "remote": false
-    },
-    {
-      "id": "38b4c24cf7e3affc",
-      "title": "Restaurant Manager",
-      "company": "Pacific Bells | Taco Bell Franchisee",
-      "url": "https://www.indeed.com/viewjob?jk=38b4c24cf7e3affc",
-      "location": "Bothell, WA 98021",
-      "snippet": "Prepares and conducts crew member, shift manager , and assistant general manager performance appraisals. Ensures excellent levels of guest service on all shifts\u2026",
-      "remote": false
-    },
-    {
-      "id": "375be6dfe113d6e4",
-      "title": "Restaurant Manager",
-      "company": "Hotel Murano",
-      "url": "https://www.indeed.com/viewjob?jk=375be6dfe113d6e4",
-      "location": "Tacoma, WA 98402",
-      "snippet": "Knowledge of Beverage operations and proper wine service. Work with Culinary and Catering departments to establish and update all standards relating to banquet\u2026",
+      "id": "d0f9b2f66baa3be5",
+      "title": "Buyer 1",
+      "company": "Woodgrain",
+      "url": "https://www.indeed.com/viewjob?jk=d0f9b2f66baa3be5",
+      "location": "Auburn, WA 98001",
+      "snippet": "Bachelor's degree (B. A.) from four-year college or university; or one to two years related experience and/or training; or equivalent combination of education\u2026",
       "remote": false
     },
     {
@@ -476,7 +440,25 @@
       "company": "Dogwood Industries LLC",
       "url": "https://www.indeed.com/viewjob?jk=933d1cd9e5ca8a32",
       "location": "Everett, WA 98201",
-      "snippet": "Bachelor's degree in construction or manufacturing field, or at least one year of experience in buyer or procurement role. Dogwood Industries \u2013 Who We Are.",
+      "snippet": "Bachelor's degree in construction or manufacturing field, or at least one year of experience in buyer or procurement role.",
+      "remote": false
+    },
+    {
+      "id": "3b26a9071f4cc70e",
+      "title": "Procurement Specialist | Everett, WA",
+      "company": "Dogwood Industries LLC",
+      "url": "https://www.indeed.com/viewjob?jk=3b26a9071f4cc70e",
+      "location": "Everett, WA 98201",
+      "snippet": "Bachelor's degree in construction or manufacturing field, or at least one year of experience in buyer or procurement role.",
+      "remote": false
+    },
+    {
+      "id": "332245d144909c6d",
+      "title": "Tax Manager, Core Tax Services - Partnership Focus",
+      "company": "BDO",
+      "url": "https://www.indeed.com/viewjob?jk=332245d144909c6d",
+      "location": "Seattle, WA",
+      "snippet": "Introduces and develops new or improved ideas to improve the position of clients, the Firm, or Firm personnel, e.g., by reducing taxes or expenses or providing\u2026",
       "remote": false
     },
     {
@@ -485,7 +467,25 @@
       "company": "Tlingit Haida Tribal Business Corporation",
       "url": "https://www.indeed.com/viewjob?jk=8850498a7d79ba25",
       "location": "Tacoma, WA",
-      "snippet": "Work Location: Remote or hybrid remote if in Falls Church or Colorado Springs. Associate or bachelor's degree in business, supply chain management, or a related\u2026",
+      "snippet": "Associate or bachelor's degree in business, supply chain management, or a related field. High school diploma or equivalent.",
+      "remote": false
+    },
+    {
+      "id": "be0e9bc25073c02b",
+      "title": "Technical Sourcing Manager, Custom Silicon",
+      "company": "Amazon Data Services, Inc.",
+      "url": "https://www.indeed.com/viewjob?jk=be0e9bc25073c02b",
+      "location": "Seattle, WA",
+      "snippet": "Master's degree in business, data science, public administration, finance, engineering, human resources, or related field, or PMP certificate.",
+      "remote": false
+    },
+    {
+      "id": "340ede4021d440fa",
+      "title": "Manufacturing Engineer - Supplier Development, Materials & Processes (Starlink)",
+      "company": "SpaceX",
+      "url": "https://www.indeed.com/viewjob?jk=340ede4021d440fa",
+      "location": "Redmond, WA",
+      "snippet": "Bachelor's degree in an engineering discipline or STEM discipline. Prior solar / photovoltaic materials or solar cell experience is a strong plus.",
       "remote": false
     },
     {
@@ -494,7 +494,7 @@
       "company": "SpaceX",
       "url": "https://www.indeed.com/viewjob?jk=c9eae3f49466c17e",
       "location": "Woodinville, WA",
-      "snippet": "Bachelor's degree in an engineering or STEM discipline. \u00a7 1157, or (iv) Asylee under 8 U.S.C. Master's degree in engineering, business, or supply chain.",
+      "snippet": "Bachelor's degree in an engineering or STEM discipline. Master's degree in engineering, business, or supply chain.",
       "remote": false
     },
     {
@@ -504,15 +504,6 @@
       "url": "https://www.indeed.com/viewjob?jk=b3a709a92a964114",
       "location": "Bellevue, WA 98006",
       "snippet": "At T-Mobile, employees in regular, non-temporary roles are eligible for an annual bonus or periodic sales incentive or bonus, based on their role.",
-      "remote": false
-    },
-    {
-      "id": "3b26a9071f4cc70e",
-      "title": "Procurement Specialist | Everett, WA",
-      "company": "Dogwood Industries LLC",
-      "url": "https://www.indeed.com/viewjob?jk=3b26a9071f4cc70e",
-      "location": "Everett, WA 98201",
-      "snippet": "Bachelor's degree in construction or manufacturing field, or at least one year of experience in buyer or procurement role. Dogwood Industries \u2013 Who We Are.",
       "remote": false
     },
     {
@@ -534,51 +525,6 @@
       "remote": false
     },
     {
-      "id": "332245d144909c6d",
-      "title": "Tax Manager, Core Tax Services - Partnership Focus",
-      "company": "BDO",
-      "url": "https://www.indeed.com/viewjob?jk=332245d144909c6d",
-      "location": "Seattle, WA",
-      "snippet": "Introduces and develops new or improved ideas to improve the position of clients, the Firm, or Firm personnel, e.g., by reducing taxes or expenses or providing\u2026",
-      "remote": false
-    },
-    {
-      "id": "a571d89730ad1edf",
-      "title": "Business Development, re:Cycle Reverse Logistics",
-      "company": "re:Cycle Reverse Logistics LLC",
-      "url": "https://www.indeed.com/viewjob?jk=a571d89730ad1edf",
-      "location": "Bellevue, WA",
-      "snippet": "5+ years of professional or military experience. Experience selling enterprise software or cloud-based applications.",
-      "remote": false
-    },
-    {
-      "id": "be0e9bc25073c02b",
-      "title": "Technical Sourcing Manager, Custom Silicon",
-      "company": "Amazon Data Services, Inc.",
-      "url": "https://www.indeed.com/viewjob?jk=be0e9bc25073c02b",
-      "location": "Seattle, WA",
-      "snippet": "If you have a disability and need a workplace accommodation or adjustment during the application and hiring process, including support for the interview or\u2026",
-      "remote": false
-    },
-    {
-      "id": "73eb9fc47d76cbe3",
-      "title": "Sr. Partnerships Managers (Starlink Mobile)",
-      "company": "SpaceX",
-      "url": "https://www.indeed.com/viewjob?jk=73eb9fc47d76cbe3",
-      "location": "Redmond, WA",
-      "snippet": "3+ years of experience in technical partnerships , technical sales, or technical engineering roles. \u00a7 1157, or (iv) Asylee under 8 U.S.C.",
-      "remote": false
-    },
-    {
-      "id": "340ede4021d440fa",
-      "title": "Manufacturing Engineer - Supplier Development, Materials & Processes (Starlink)",
-      "company": "SpaceX",
-      "url": "https://www.indeed.com/viewjob?jk=340ede4021d440fa",
-      "location": "Redmond, WA",
-      "snippet": "\u00a7 1157, or (iv) Asylee under 8 U.S.C. Bachelor's degree in an engineering discipline or STEM discipline. Prior solar / photovoltaic materials or solar cell\u2026",
-      "remote": false
-    },
-    {
       "id": "60d6caf7a9c910cb",
       "title": "IS Program Manager - Remote",
       "company": "Providence",
@@ -594,6 +540,15 @@
       "url": "https://www.indeed.com/viewjob?jk=e079da0c2cf63a05",
       "location": "Olympia, WA",
       "snippet": "This is a full-time, permanent, remote position. You'll lead a high-impact statewide program whose outcomes are reported directly to the federal court.",
+      "remote": false
+    },
+    {
+      "id": "aea818920f4f6f71",
+      "title": "Board Certified Behavior Analyst (BCBA) School-Based $5,000 Sign-On Bonus!!!",
+      "company": "Emerald Learning Center",
+      "url": "https://www.indeed.com/viewjob?jk=aea818920f4f6f71",
+      "location": "Seattle, WA 98101",
+      "snippet": "Write behavior support plans (BSPs) and behavior management goals for students in our school program. Our team utilizes progressive, trauma-informed ABA (PFA\u2026",
       "remote": false
     },
     {
@@ -615,12 +570,12 @@
       "remote": false
     },
     {
-      "id": "9c48a865d450847d",
-      "title": "Bilingual TikTok Shop Operations Manager (English/Mandarin)",
-      "company": "Bayland Health",
-      "url": "https://www.indeed.com/viewjob?jk=9c48a865d450847d",
-      "location": "Bellevue, WA 98004",
-      "snippet": "We are looking for a Bilingual TikTok Shop Operations Manager to oversee the daily operations, sales performance, and growth of our TikTok Shop business.",
+      "id": "703a50e9f38bb3d3",
+      "title": "Infection Preventionist (RN)",
+      "company": "Everett Post Acute",
+      "url": "https://www.indeed.com/viewjob?jk=703a50e9f38bb3d3",
+      "location": "Everett, WA 98204",
+      "snippet": "Integrate infection prevention activities into the center's Quality Assurance and Performance Improvement (QAPI) program.",
       "remote": false
     },
     {
@@ -630,15 +585,6 @@
       "url": "https://www.indeed.com/viewjob?jk=686d489ed2238571",
       "location": "Snoqualmie, WA 98065",
       "snippet": "Develop and oversee program budgets. Develop and implement program goals aligned with organizational priorities. Hours: 40 hours per week, 51 weeks per year.",
-      "remote": false
-    },
-    {
-      "id": "37d7c00d469ee8bb",
-      "title": "Education Center Manager",
-      "company": "Denise Louie Education Center",
-      "url": "https://www.indeed.com/viewjob?jk=37d7c00d469ee8bb",
-      "location": "Seattle, WA 98108",
-      "snippet": "Maintain staff to meet program and licensing requirements. Collect data on classrooms using Creative Curriculum to Fidelity and other tools used in the program.",
       "remote": false
     }
   ]
