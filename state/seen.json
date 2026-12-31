@@ -802,32 +802,36 @@
   }
  ],
  "health": {
+  "Adobe": {
+   "fails": 1,
+   "last_error": "rate-limited/blocked (HTTP 429) by adobe.wd5.myworkdayjobs.com"
+  },
   "Boeing": {
-   "fails": 34,
+   "fails": 35,
    "last_error": "rate-limited/blocked (HTTP 429) by boeing.wd1.myworkdayjobs.com"
   },
   "CrowdStrike": {
-   "fails": 21,
+   "fails": 22,
    "last_error": "rate-limited/blocked (HTTP 429) by crowdstrike.wd5.myworkdayjobs.com"
   },
   "Indeed": {
-   "fails": 2,
-   "last_error": "relay data is 20.0h old (>6h) - Olia's computer/Claude app needs to be online for this to refresh"
+   "fails": 3,
+   "last_error": "relay data is 21.1h old (>6h) - Olia's computer/Claude app needs to be online for this to refresh"
   },
   "LinkedIn": {
-   "fails": 5,
+   "fails": 6,
    "last_error": "rate-limited/blocked (HTTP 429) by www.linkedin.com"
-  },
-  "Microsoft": {
-   "fails": 2,
-   "last_error": "rate-limited/blocked (HTTP 429) by apply.careers.microsoft.com"
   },
   "Netflix": {
    "fails": 1,
    "last_error": "HTTP 403 from https://explore.jobs.netflix.net/api/pcsx/search"
   },
+  "T-Mobile": {
+   "fails": 1,
+   "last_error": "rate-limited/blocked (HTTP 429) by tmobile.wd1.myworkdayjobs.com"
+  },
   "Zillow": {
-   "fails": 17,
+   "fails": 18,
    "last_error": "rate-limited/blocked (HTTP 429) by zillow.wd5.myworkdayjobs.com"
   }
  },
@@ -2866,6 +2870,7 @@
   "Company boards (Greenhouse):robinhood-8400293": "2026-11-23T16:40:29.113176+00:00",
   "Company boards (Greenhouse):robinhood-8469362": "2026-12-14T23:12:26.020590+00:00",
   "Company boards (Greenhouse):robinhood-8469689": "2026-12-16T21:12:52.016284+00:00",
+  "Company boards (Greenhouse):robinhood-8521435": "2026-12-31T17:28:15.418198+00:00",
   "Company boards (Greenhouse):roblox-8350312": "2026-11-10T19:12:34.667575+00:00",
   "Company boards (Greenhouse):roblox-8359634": "2026-11-10T12:57:13.375824+00:00",
   "Company boards (Greenhouse):roblox-8383958": "2026-11-17T20:09:09.655155+00:00",
@@ -4380,6 +4385,7 @@
   "Starbucks:481082389734": "2026-12-22T19:12:39.569638+00:00",
   "Starbucks:481082442835": "2026-12-15T22:12:29.566437+00:00",
   "Starbucks:481082666719": "2026-12-24T02:12:32.585054+00:00",
+  "Starbucks:481082666723": "2026-12-31T17:28:15.418198+00:00",
   "T-Mobile:REQ362630": "2026-11-24T07:08:59.953724+00:00",
   "T-Mobile:REQ366092": "2026-11-25T17:10:02.372702+00:00",
   "T-Mobile:REQ370818": "2026-11-02T20:10:18.887664+00:00",
