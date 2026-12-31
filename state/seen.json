@@ -803,35 +803,39 @@
  ],
  "health": {
   "Adobe": {
-   "fails": 3,
+   "fails": 4,
    "last_error": "rate-limited/blocked (HTTP 429) by adobe.wd5.myworkdayjobs.com"
   },
   "Boeing": {
-   "fails": 37,
+   "fails": 38,
    "last_error": "rate-limited/blocked (HTTP 429) by boeing.wd1.myworkdayjobs.com"
   },
   "CrowdStrike": {
-   "fails": 24,
+   "fails": 25,
    "last_error": "rate-limited/blocked (HTTP 429) by crowdstrike.wd5.myworkdayjobs.com"
   },
   "LinkedIn": {
-   "fails": 8,
+   "fails": 9,
    "last_error": "rate-limited/blocked (HTTP 429) by www.linkedin.com"
+  },
+  "Microsoft": {
+   "fails": 1,
+   "last_error": "rate-limited/blocked (HTTP 429) by apply.careers.microsoft.com"
   },
   "Netflix": {
    "fails": 1,
    "last_error": "HTTP 403 from https://explore.jobs.netflix.net/api/pcsx/search"
   },
   "Starbucks": {
-   "fails": 1,
+   "fails": 2,
    "last_error": "rate-limited/blocked (HTTP 429) by apply.starbucks.com"
   },
   "T-Mobile": {
-   "fails": 3,
+   "fails": 4,
    "last_error": "rate-limited/blocked (HTTP 429) by tmobile.wd1.myworkdayjobs.com"
   },
   "Zillow": {
-   "fails": 20,
+   "fails": 21,
    "last_error": "rate-limited/blocked (HTTP 429) by zillow.wd5.myworkdayjobs.com"
   }
  },
@@ -3029,7 +3033,6 @@
   "Indeed:608ec4dcd945e036": "2026-12-15T07:12:18.097427+00:00",
   "Indeed:60ff58e2fde10be9": "2026-11-19T18:09:18.451565+00:00",
   "Indeed:6482458a728f3aaf": "2026-11-25T17:10:02.372702+00:00",
-  "Indeed:685592aa546dc486": "2026-11-01T20:09:31.907633+00:00",
   "Indeed:6e5529d10cc62475": "2026-12-23T09:38:04.887642+00:00",
   "Indeed:71dc1f6aff269513": "2026-12-15T16:12:16.951666+00:00",
   "Indeed:722a426d58501e0f": "2026-11-25T07:09:29.530907+00:00",
@@ -3038,7 +3041,6 @@
   "Indeed:7d00f50f33a0a855": "2026-12-18T07:12:35.315023+00:00",
   "Indeed:7e06b1fda1a58b0a": "2026-11-03T01:09:21.913654+00:00",
   "Indeed:813562800a78f510": "2026-11-12T01:15:33.749358+00:00",
-  "Indeed:842f6c022e074d13": "2026-11-01T20:09:31.907633+00:00",
   "Indeed:886ea95356a183b5": "2026-11-06T23:08:31.739102+00:00",
   "Indeed:8cda9dda0e9cd1f5": "2026-11-18T19:09:13.450380+00:00",
   "Indeed:921c785e884abb97": "2026-11-06T18:08:40.555947+00:00",
