@@ -802,48 +802,32 @@
   }
  ],
  "health": {
+  "Adobe": {
+   "fails": 1,
+   "last_error": "rate-limited/blocked (HTTP 429) by adobe.wd5.myworkdayjobs.com"
+  },
   "Boeing": {
-   "fails": 3,
+   "fails": 4,
    "last_error": "rate-limited/blocked (HTTP 429) by boeing.wd1.myworkdayjobs.com"
   },
-  "City of Seattle (gov)": {
-   "fails": 1,
-   "last_error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=seattle&sort=PostingDate&isDescendingSort=true&page=1 (Caused by"
-  },
-  "City of Tacoma (gov)": {
-   "fails": 1,
-   "last_error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=tacoma&sort=PostingDate&isDescendingSort=true&page=1 (Caused by "
-  },
   "CrowdStrike": {
-   "fails": 42,
+   "fails": 43,
    "last_error": "rate-limited/blocked (HTTP 429) by crowdstrike.wd5.myworkdayjobs.com"
   },
-  "Indeed": {
-   "fails": 3,
-   "last_error": "relay data is 20.4h old (>6h) - Olia's computer/Claude app needs to be online for this to refresh"
-  },
-  "King County (gov)": {
-   "fails": 1,
-   "last_error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=kingcounty&sort=PostingDate&isDescendingSort=true&page=1 (Caused"
-  },
   "LinkedIn": {
-   "fails": 26,
-   "last_error": "rate-limited/blocked (HTTP 429) by www.linkedin.com"
+   "fails": 27,
+   "last_error": "rate-limited/blocked (HTTP 429) by www.linkedin.com - only 10 jobs collected before the block"
   },
   "Netflix": {
    "fails": 1,
    "last_error": "HTTP 403 from https://explore.jobs.netflix.net/api/pcsx/search"
   },
-  "Snohomish County (gov)": {
-   "fails": 1,
-   "last_error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=snohomish&sort=PostingDate&isDescendingSort=true&page=1 (Caused "
-  },
   "T-Mobile": {
-   "fails": 21,
+   "fails": 22,
    "last_error": "rate-limited/blocked (HTTP 429) by tmobile.wd1.myworkdayjobs.com"
   },
   "Zillow": {
-   "fails": 5,
+   "fails": 6,
    "last_error": "rate-limited/blocked (HTTP 429) by zillow.wd5.myworkdayjobs.com"
   }
  },
@@ -2229,7 +2213,6 @@
   "Boeing:JR2026525822": "2026-11-04T22:51:38.774403+00:00",
   "Boeing:JR2026525880": "2026-11-13T18:09:39.962995+00:00",
   "Boeing:JR2026526318": "2026-11-16T23:09:11.069090+00:00",
-  "Boeing:JR2026526498": "2026-11-03T19:09:12.338549+00:00",
   "Boeing:JR2026526601": "2026-11-11T19:09:56.521236+00:00",
   "Boeing:JR2026527162": "2026-11-13T20:51:04.647848+00:00",
   "Boeing:JR2026527289": "2026-11-20T02:41:25.354841+00:00",
@@ -2516,7 +2499,6 @@
   "Company boards (Greenhouse):anthropic-5460476008": "2026-11-09T19:09:24.021354+00:00",
   "Company boards (Greenhouse):anthropic-5461190008": "2026-11-05T18:09:51.160698+00:00",
   "Company boards (Greenhouse):anthropic-5462987008": "2026-12-14T21:12:16.972985+00:00",
-  "Company boards (Greenhouse):anthropic-5463187008": "2026-11-03T19:09:12.338549+00:00",
   "Company boards (Greenhouse):anthropic-5472677008": "2026-11-04T16:09:50.571524+00:00",
   "Company boards (Greenhouse):anthropic-5473110008": "2026-11-06T00:09:15.284436+00:00",
   "Company boards (Greenhouse):anthropic-5473198008": "2026-11-06T17:54:34.410016+00:00",
@@ -3204,10 +3186,6 @@
   "LinkedIn:4485844680": "2026-11-05T18:09:51.160698+00:00",
   "LinkedIn:4485882079": "2026-11-05T23:09:08.606683+00:00",
   "LinkedIn:4485883995": "2026-11-06T11:28:20.278089+00:00",
-  "LinkedIn:4486076823": "2026-11-03T19:09:12.338549+00:00",
-  "LinkedIn:4486087499": "2026-11-03T19:09:12.338549+00:00",
-  "LinkedIn:4486092154": "2026-11-03T19:09:12.338549+00:00",
-  "LinkedIn:4486097079": "2026-11-03T19:09:12.338549+00:00",
   "LinkedIn:4486230674": "2026-11-06T16:12:37.062790+00:00",
   "LinkedIn:4486288283": "2026-11-06T22:03:41.145209+00:00",
   "LinkedIn:4486290291": "2026-11-06T23:08:31.739102+00:00",
