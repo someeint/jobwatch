@@ -803,19 +803,27 @@
  ],
  "health": {
   "Adobe": {
-   "fails": 8,
+   "fails": 9,
    "last_error": "rate-limited/blocked (HTTP 429) by adobe.wd5.myworkdayjobs.com"
   },
+  "Boeing": {
+   "fails": 1,
+   "last_error": "rate-limited/blocked (HTTP 429) by boeing.wd1.myworkdayjobs.com"
+  },
   "CrowdStrike": {
-   "fails": 39,
+   "fails": 40,
    "last_error": "rate-limited/blocked (HTTP 429) by crowdstrike.wd5.myworkdayjobs.com"
   },
+  "Indeed": {
+   "fails": 1,
+   "last_error": "relay data is 12.9h old (>6h) - Olia's computer/Claude app needs to be online for this to refresh"
+  },
   "LinkedIn": {
-   "fails": 23,
+   "fails": 24,
    "last_error": "rate-limited/blocked (HTTP 429) by www.linkedin.com"
   },
   "Microsoft": {
-   "fails": 1,
+   "fails": 2,
    "last_error": "rate-limited/blocked (HTTP 429) by apply.careers.microsoft.com"
   },
   "Netflix": {
@@ -823,11 +831,11 @@
    "last_error": "HTTP 403 from https://explore.jobs.netflix.net/api/pcsx/search"
   },
   "T-Mobile": {
-   "fails": 18,
+   "fails": 19,
    "last_error": "rate-limited/blocked (HTTP 429) by tmobile.wd1.myworkdayjobs.com"
   },
   "Zillow": {
-   "fails": 2,
+   "fails": 3,
    "last_error": "rate-limited/blocked (HTTP 429) by zillow.wd5.myworkdayjobs.com"
   }
  },
@@ -3180,10 +3188,6 @@
   "LinkedIn:4482799540": "2026-12-26T17:21:23.876352+00:00",
   "LinkedIn:4483151983": "2026-12-29T01:12:27.726147+00:00",
   "LinkedIn:4483711152": "2026-12-30T22:12:42.866957+00:00",
-  "LinkedIn:4484605882": "2026-11-03T09:52:43.640832+00:00",
-  "LinkedIn:4484621229": "2026-11-03T09:52:43.640832+00:00",
-  "LinkedIn:4484623800": "2026-11-03T09:52:43.640832+00:00",
-  "LinkedIn:4484642728": "2026-11-03T09:52:43.640832+00:00",
   "LinkedIn:4484684600": "2026-11-03T17:09:23.089175+00:00",
   "LinkedIn:4484689886": "2026-11-03T17:23:22.553534+00:00",
   "LinkedIn:4484832218": "2026-11-09T21:09:04.398359+00:00",
@@ -3198,17 +3202,11 @@
   "LinkedIn:4485090136": "2026-11-04T17:36:19.849810+00:00",
   "LinkedIn:4485092022": "2026-11-05T18:11:56.709055+00:00",
   "LinkedIn:4485579909": "2026-11-05T18:11:56.709055+00:00",
-  "LinkedIn:4485781262": "2026-11-03T09:52:43.640832+00:00",
-  "LinkedIn:4485795403": "2026-11-03T09:52:43.640832+00:00",
-  "LinkedIn:4485796346": "2026-11-03T09:52:43.640832+00:00",
-  "LinkedIn:4485798274": "2026-11-03T09:52:43.640832+00:00",
   "LinkedIn:4485813668": "2026-11-06T01:08:33.449456+00:00",
   "LinkedIn:4485844680": "2026-11-05T18:09:51.160698+00:00",
   "LinkedIn:4485882079": "2026-11-05T23:09:08.606683+00:00",
   "LinkedIn:4485883995": "2026-11-06T11:28:20.278089+00:00",
-  "LinkedIn:4486008669": "2026-11-03T09:52:43.640832+00:00",
   "LinkedIn:4486025742": "2026-11-03T15:11:10.399789+00:00",
-  "LinkedIn:4486026088": "2026-11-03T09:52:43.640832+00:00",
   "LinkedIn:4486034692": "2026-11-03T15:11:10.399789+00:00",
   "LinkedIn:4486035754": "2026-11-03T15:11:10.399789+00:00",
   "LinkedIn:4486069103": "2026-11-03T17:09:23.089175+00:00",
@@ -3230,10 +3228,6 @@
   "LinkedIn:4486373325": "2026-11-09T21:09:04.398359+00:00",
   "LinkedIn:4486376091": "2026-11-09T21:09:04.398359+00:00",
   "LinkedIn:4486391968": "2026-11-06T11:28:20.278089+00:00",
-  "LinkedIn:4486457601": "2026-11-03T09:52:43.640832+00:00",
-  "LinkedIn:4486468423": "2026-11-03T09:52:43.640832+00:00",
-  "LinkedIn:4486468625": "2026-11-03T09:52:43.640832+00:00",
-  "LinkedIn:4486491130": "2026-11-03T09:52:43.640832+00:00",
   "LinkedIn:4486519443": "2026-11-05T10:26:10.858473+00:00",
   "LinkedIn:4486525109": "2026-11-04T20:10:13.259905+00:00",
   "LinkedIn:4486625145": "2026-11-08T11:09:24.941077+00:00",
@@ -4199,8 +4193,6 @@
   "Salesforce:JR366838": "2026-11-20T07:09:20.386736+00:00",
   "Salesforce:JR366840": "2026-11-05T18:09:51.160698+00:00",
   "Salesforce:JR366841": "2026-11-20T07:09:20.386736+00:00",
-  "Salesforce:JR366864": "2026-11-03T09:52:43.640832+00:00",
-  "Salesforce:JR366866": "2026-11-03T09:52:43.640832+00:00",
   "Salesforce:JR366868": "2026-11-03T15:11:10.399789+00:00",
   "Salesforce:JR366870": "2026-11-03T15:11:10.399789+00:00",
   "Salesforce:JR366873": "2026-11-03T15:11:10.399789+00:00",
